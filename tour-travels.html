@@ -83,6 +83,30 @@ h2{text-align:center;color:#1749b5}
   header.header > nav#main-navigation a{display:block;width:100%;padding:11px 12px;border-top:1px solid #ffffff55;font-size:15px;line-height:1.35;text-align:left}
 }
 
+
+/* Consistent mobile layout hardening — desktop styles remain unchanged */
+@media screen and (max-width:760px){
+  html,body{max-width:100%;overflow-x:hidden}
+  img,iframe,video{max-width:100%}
+  header.header{width:100%;max-width:100%}
+  header.header .brand{flex:1 1 120px;min-width:0;overflow-wrap:anywhere}
+  h1{overflow-wrap:anywhere}
+  .page-hero h1,.hero:not(img) h1{font-size:clamp(24px,6vw,34px);line-height:1.2}
+  .container,.content,.wrap,.page{max-width:100%}
+  .card{min-width:0}
+  .footer-main{grid-template-columns:minmax(0,1fr);width:calc(100% - 28px);gap:14px}
+  .contact-banner{width:100%;height:auto}
+  .contact-info{min-width:0}
+  .contact-line{min-width:0;overflow-wrap:anywhere}
+  .footer-nav{width:calc(100% - 28px)}
+}
+@media screen and (max-width:480px){
+  .page-hero h1,.hero:not(img) h1{font-size:clamp(22px,7vw,28px)}
+  .page-hero p,.hero:not(img) p{font-size:16px;line-height:1.5}
+  .btn,.cta,.query-button{max-width:100%;white-space:normal;text-align:center}
+  .contact-line{font-size:clamp(20px,6vw,28px)}
+  .contact-line.email{font-size:clamp(14px,4vw,17px)}
+}
 </style>
 </head>
 <body>
