@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-const roots = [".", "slides"];
+const roots = ["."];
 const maxSide = 1600;
 let converted = 0;
 let optimized = 0;
