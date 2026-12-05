@@ -99,11 +99,95 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   .contact-line{font-size:clamp(20px,6vw,28px)}
   .contact-line.email{font-size:clamp(14px,4vw,17px)}
 }
-</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Banking Services</h1><p>Banking assistance and online service enquiries</p></section><main class="wrap content"><h2>Banking Services</h2><p>Visit or contact Devkaran Cyber Online for assistance with available banking and online service work.</p>
-<img class="wide-img" src="online-services-banner.png" alt="CSC and MP Online services">
-<section class="info-section"><h2>बैंकिंग सेवा संबंधी जानकारी</h2><p>बैंकिंग और डिजिटल सेवा से जुड़ी उपलब्ध सहायता, प्रक्रिया तथा आवश्यक दस्तावेज़ों की जानकारी के लिए पहले संपर्क करें। सेवा की उपलब्धता संबंधित बैंक या सेवा प्रदाता के नियमों पर निर्भर करती है।</p></section>
-<section class="info-section"><h2>सुरक्षित बैंकिंग के लिए सुझाव</h2><p>अपना OTP, ATM PIN, UPI PIN, CVV या नेट बैंकिंग पासवर्ड किसी के साथ साझा न करें। किसी भी लेन-देन से पहले लाभार्थी और राशि की जाँच करें।</p></section>
-<div class="note">Availability and requirements may vary by service and provider. Contact us before visiting for details.</div><a class="cta" href="tel:+919688888462">Call 96888 88462</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer>
+</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Banking Services</h1><p>Banking assistance and online service enquiries</p></section><main class="wrap content">
+<h2>बैंकिंग सेवाएँ और बैंक अकाउंट ओपनिंग सहायता</h2>
+<p>Devkaran Cyber Online पर भारत के विभिन्न बैंकों के खाते, बैंकिंग सुविधाएँ और आवेदन प्रक्रिया से जुड़ी जानकारी एवं उपलब्धतानुसार सहायता प्राप्त करें। नीचे बैंक का नाम खोजें और उसकी अलग जानकारी देखने के लिए कार्ड खोलें।</p>
+<div class="note"><strong>महत्वपूर्ण:</strong> खाता खोलने का अंतिम निर्णय, KYC सत्यापन, पात्रता, न्यूनतम बैलेंस, शुल्क और खाते की उपलब्धता संबंधित बैंक तय करता है। हमारी सहायता जानकारी/ऑनलाइन आवेदन प्रक्रिया तक सीमित है; बैंक का अधिकृत प्रतिनिधित्व होने का दावा नहीं है।</div>
+<div class="bank-directory">
+  <div class="bank-tools">
+    <input id="bankSearch" type="search" placeholder="बैंक का नाम खोजें..." aria-label="बैंक खोजें">
+    <select id="bankCategory" aria-label="बैंक श्रेणी चुनें">
+      <option value="all">सभी बैंक श्रेणियाँ</option><option value="public">सरकारी बैंक</option><option value="private">प्राइवेट बैंक</option><option value="small">स्मॉल फाइनेंस बैंक</option><option value="payment">पेमेंट बैंक</option><option value="rrb">क्षेत्रीय ग्रामीण बैंक</option><option value="foreign">विदेशी बैंक</option><option value="local">लोकल एरिया बैंक</option>
+    </select>
+    <span id="bankCount" aria-live="polite"></span>
+  </div>
+  <div id="bankGrid" class="bank-grid"></div>
+  <p id="bankEmpty" hidden>इस नाम से कोई बैंक नहीं मिला। कृपया दूसरा नाम खोजें।</p>
+</div>
+<section class="bank-general">
+<h2>बैंकों में उपलब्ध प्रमुख खाते</h2>
+<div class="cards">
+ <article class="card"><h3>सेविंग अकाउंट</h3><p>व्यक्तिगत बचत के लिए। बैंक के अनुसार नियमित, बेसिक/जीरो-बैलेंस, बच्चों, वरिष्ठ नागरिकों और महिला-केंद्रित खाते उपलब्ध हो सकते हैं।</p></article>
+ <article class="card"><h3>करंट अकाउंट</h3><p>दुकानदारों, फर्म, कंपनी और व्यवसाय के लेन-देन के लिए। पात्रता और दस्तावेज़ व्यवसाय के प्रकार पर निर्भर करते हैं।</p></article>
+ <article class="card"><h3>सैलरी अकाउंट</h3><p>नियोक्ता और बैंक की व्यवस्था के अनुसार वेतन पाने वाले कर्मचारियों के लिए विशेष खाते।</p></article>
+ <article class="card"><h3>फिक्स्ड डिपॉजिट (FD)</h3><p>निश्चित अवधि के लिए जमा योजना। ब्याज दर, अवधि और समय से पहले निकासी के नियम बैंक तय करता है।</p></article>
+ <article class="card"><h3>रिकरिंग डिपॉजिट (RD)</h3><p>नियमित अंतराल पर निश्चित राशि जमा करने की सुविधा, उपलब्धता बैंक के नियमों के अनुसार।</p></article>
+ <article class="card"><h3>जन-धन / बेसिक सेविंग अकाउंट</h3><p>पात्र ग्राहकों के लिए बेसिक बैंकिंग सुविधा। पात्रता, ओवरड्राफ्ट और अन्य लाभ सरकारी/बैंक नियमों के अनुसार।</p></article>
+</div>
+<h2 style="margin-top:28px">अन्य बैंकिंग सेवाएँ</h2>
+<p>डेबिट कार्ड, चेकबुक, पासबुक/स्टेटमेंट, UPI, IMPS, NEFT, RTGS, मोबाइल/इंटरनेट बैंकिंग, नकद जमा-निकासी, आधार-आधारित भुगतान (जहाँ उपलब्ध), FD/RD, लॉकर, होम/कार/एजुकेशन/पर्सनल/बिजनेस/कृषि ऋण और सरकारी योजनाओं की जानकारी—इनकी उपलब्धता बैंक एवं ग्राहक की पात्रता पर निर्भर है।</p>
+<h2>खाता खोलने के लिए सामान्य दस्तावेज़</h2>
+<p>आमतौर पर PAN या Form 60, मान्य पहचान/पते का प्रमाण (जैसे स्वीकार्य KYC दस्तावेज़), फोटो, मोबाइल नंबर और बैंक द्वारा मांगी गई अतिरिक्त जानकारी की जरूरत हो सकती है। संस्था/फर्म/कंपनी के खाते में अतिरिक्त दस्तावेज़ लगते हैं। सही सूची संबंधित बैंक से जाँचें।</p>
+<div class="note"><strong>सुरक्षा:</strong> OTP, ATM PIN, UPI PIN, CVV, पासवर्ड या स्क्रीन-शेयरिंग एक्सेस किसी को न दें। खाता खोलने के लिए कभी भी अपने OTP/PIN हमें न बताएं।</div>
+<a class="cta" href="tel:+919688888462">बैंकिंग जानकारी के लिए कॉल करें: 96888 88462</a>
+<a class="cta" href="https://wa.me/919688888462?text=Bank%20account%20opening%20information">WhatsApp पर पूछें</a>
+</section>
+</main>
+<style>
+.bank-directory{margin:24px 0}.bank-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0}
+.bank-tools input,.bank-tools select{font:inherit;padding:12px;border:1px solid #c8ced8;border-radius:7px;min-width:220px;flex:1;background:#fff}
+#bankCount{font-weight:700;color:#1746b5}.bank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bank-item{border:1px solid #dce2ec;border-radius:10px;padding:14px;background:#fff;box-shadow:0 2px 7px #0000000a;min-width:0}
+.bank-head{display:flex;align-items:center;gap:12px;min-height:54px}.bank-logo{width:48px;height:48px;object-fit:contain;border:1px solid #eee;border-radius:8px;padding:4px;background:#fff;flex:none}
+.bank-name{font-weight:700;color:#173f94}.bank-type{font-size:12px;color:#667085;margin-top:2px}
+.bank-item details{border-top:1px solid #edf0f4;margin-top:12px;padding-top:9px}.bank-item summary{cursor:pointer;font-weight:700;color:#2052c9}
+.bank-item p{font-size:14px;margin:9px 0}.bank-item ul{font-size:14px;padding-left:20px;margin:6px 0}.bank-official{display:inline-block;color:#1746b5;font-weight:700;font-size:13px;margin-top:6px}
+.bank-general .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:800px){.bank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bank-general .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.bank-grid,.bank-general .cards{grid-template-columns:1fr}.bank-tools input,.bank-tools select{min-width:100%;width:100%}}
+</style>
+<script>
+(function(){
+const groups=[
+["public","सरकारी बैंक",[
+["State Bank of India","sbi.bank.in"],["Bank of Baroda","bankofbaroda.bank.in"],["Bank of India","bankofindia.bank.in"],["Bank of Maharashtra","bankofmaharashtra.bank.in"],["Canara Bank","canarabank.bank.in"],["Central Bank of India","centralbank.bank.in"],["Indian Bank","indianbank.bank.in"],["Indian Overseas Bank","iob.bank.in"],["Punjab & Sind Bank","punjabandsind.bank.in"],["Punjab National Bank","pnb.bank.in"],["UCO Bank","uco.bank.in"],["Union Bank of India","unionbankonline.bank.in"]]],
+["private","प्राइवेट बैंक",[
+["Axis Bank","axis.bank.in"],["Bandhan Bank","bandhan.bank.in"],["CSB Bank","csb.bank.in"],["City Union Bank","cityunionbank.bank.in"],["DCB Bank","dcb.bank.in"],["Dhanlaxmi Bank","dhan.bank.in"],["Federal Bank","federal.bank.in"],["HDFC Bank","hdfc.bank.in"],["ICICI Bank","icici.bank.in"],["IndusInd Bank","indusind.bank.in"],["IDFC FIRST Bank","idfcfirst.bank.in"],["Jammu & Kashmir Bank","jkb.bank.in"],["Karnataka Bank","karnatakabank.bank.in"],["Karur Vysya Bank","kvb.bank.in"],["Kotak Mahindra Bank","kotak.bank.in"],["Nainital Bank","nainitalbank.bank.in"],["RBL Bank","rbl.bank.in"],["South Indian Bank","southindianbank.bank.in"],["Tamilnad Mercantile Bank","tmb.bank.in"],["YES BANK","yes.bank.in"],["IDBI Bank","idbi.bank.in"]]],
+["small","स्मॉल फाइनेंस बैंक",[
+["AU Small Finance Bank","au.bank.in"],["Capital Small Finance Bank","capital.bank.in"],["Equitas Small Finance Bank","equitas.bank.in"],["ESAF Small Finance Bank","esaf.bank.in"],["Suryoday Small Finance Bank","suryoday.bank.in"],["Ujjivan Small Finance Bank","ujjivansfb.bank.in"],["Utkarsh Small Finance Bank","utkarsh.bank.in"],["Slice Small Finance Bank","slice.bank.in"],["Jana Small Finance Bank","jana.bank.in"],["Shivalik Small Finance Bank","shivalik.bank.in"],["Unity Small Finance Bank","unity.bank.in"]]],
+["payment","पेमेंट बैंक",[
+["Airtel Payments Bank","airtelpayments.bank.in"],["India Post Payments Bank","ippbonline.bank.in"],["FINO Payments Bank","fino.bank.in"],["Paytm Payments Bank","paytm.bank.in"],["Jio Payments Bank","jiopayments.bank.in"],["NSDL Payments Bank","nsdlpayments.bank.in"]]],
+["rrb","क्षेत्रीय ग्रामीण बैंक",[
+["Andhra Pradesh Grameena Bank","apgb.bank.in"],["Assam Gramin Bank","agvb.bank.in"],["Arunachal Pradesh Rural Bank","aprb.bank.in"],["Bihar Gramin Bank","bgb.bank.in"],["Chhattisgarh Gramin Bank","cgb.bank.in"],["Gujarat Gramin Bank","ggb.bank.in"],["Haryana Gramin Bank","shgb.bank.in"],["Himachal Pradesh Gramin Bank","hpgb.bank.in"],["Jharkhand Gramin Bank","jrgbank.bank.in"],["Jammu and Kashmir Grameen Bank","jkgrameen.bank.in"],["Karnataka Grameena Bank","karnatakagb.bank.in"],["Kerala Grameena Bank","kgb.bank.in"],["Maharashtra Gramin Bank","mahagramin.bank.in"],["Madhya Pradesh Gramin Bank","mpgb.bank.in"],["Manipur Rural Bank","manipurrural.bank.in"],["Meghalaya Rural Bank","meghalayarural.bank.in"],["Mizoram Rural Bank","mrb.bank.in"],["Nagaland Rural Bank","nrb.bank.in"],["Odisha Grameen Bank","odishabank.bank.in"],["Punjab Gramin Bank","pgb.bank.in"],["Puducherry Grama Bank","pygb.bank.in"],["Rajasthan Gramin Bank","rgb.bank.in"],["Tamil Nadu Grama Bank","tngb.bank.in"],["Telangana Grameena Bank","tgb.bank.in"],["Tripura Gramin Bank","tripuragramin.bank.in"],["Uttar Pradesh Gramin Bank","upgb.bank.in"],["Uttarakhand Gramin Bank","ukgb.bank.in"],["West Bengal Gramin Bank","wbgb.bank.in"]]],
+["local","लोकल एरिया बैंक",[
+["Coastal Local Area Bank","coastal.bank.in"],["Krishna Bhima Samruddhi Local Area Bank","kbsbank.bank.in"]]],
+["foreign","भारत में कार्यरत विदेशी बैंक",[
+["AB Bank","abbl.com"],["American Express Banking Corporation","americanexpress.com"],["ANZ Bank","anz.com"],["Barclays Bank","barclays.bank.in"],["Bank of America","bofa-india.com"],["Bank of Bahrain and Kuwait","bbkindia.bank.in"],["Bank of Ceylon","boc.lk"],["Bank of China","bankofchina.com"],["Bank of Nova Scotia","scotiabank.com"],["BNP Paribas","bnpparibas.bank.in"],["Citibank","citigroup.com"],["Rabobank","rabobank.com"],["Credit Agricole CIB","ca-cib.com"],["CTBC Bank","ctbcbank.bank.in"],["DBS Bank India","dbs.bank.in"],["Deutsche Bank","deutsche.bank.in"],["Doha Bank","dohabank.co.in"],["Emirates NBD Bank","emiratesnbd.bank.in"],["First Abu Dhabi Bank","bankfab.com"],["FirstRand Bank","firstrand.co.in"],["HSBC India","hsbc.bank.in"],["ICBC","icbcindia.com"],["Industrial Bank of Korea","in.globalibk.com"],["J.P. Morgan Chase Bank","jpmorgan.com"],["VTB Bank","vtb.bank.in"],["KEB Hana Bank","global.1qbank.com"],["Kookmin Bank","kbstar.bank.in"],["Mashreq Bank","mashreq.bank.in"],["Mizuho Bank","mizuhogroup.com"],["MUFG Bank","bk.mufg.jp"],["NongHyup Bank","nonghyup.bank.in"],["NatWest Markets","natwestmarkets.bank.in"],["Maybank","maybank.co.in"],["Qatar National Bank","qnb.bank.in"],["Sberbank","sberbank.co.in"],["SBM Bank India","sbm.bank.in"],["Shinhan Bank","in.shinhanglobal.com"],["Société Générale","societegenerale.asia"],["Sonali Bank","sonalibank.in"],["Standard Chartered Bank","sc.bank.in"],["Sumitomo Mitsui Banking Corporation","smbc.co.jp"],["UBS AG","ubs.com"],["United Overseas Bank","uob.bank.in"],["Woori Bank","go.wooribank.com"]]]
+];
+const typeDetails={
+public:["सेविंग, करंट, सैलरी, बेसिक/जन-धन, FD और RD खाते (बैंक की उपलब्धता के अनुसार)।","डेबिट कार्ड, चेकबुक, UPI, NEFT/RTGS/IMPS, मोबाइल बैंकिंग, ऋण, लॉकर और सरकारी योजनाओं से जुड़ी सेवाएँ।"],
+private:["रेगुलर/डिजिटल सेविंग, करंट, सैलरी, FD और RD सहित बैंक के अनुसार विशेष खाते।","मोबाइल/इंटरनेट बैंकिंग, UPI, कार्ड, भुगतान, ऋण, निवेश/बीमा वितरण और लॉकर जैसी सेवाएँ (बैंक के अनुसार)।"],
+small:["सेविंग, करंट, FD/RD तथा छोटे व्यवसाय/वित्तीय समावेशन से जुड़े खाते, उपलब्धता के अनुसार।","डिजिटल बैंकिंग, भुगतान, माइक्रो/लघु व्यवसाय और प्राथमिकता क्षेत्र ऋण जैसी सेवाएँ; उत्पाद बैंक के अनुसार।"],
+payment:["पेमेंट/सेविंग्स वॉलेट या जमा खाते की सुविधा केवल बैंक के लाइसेंस और नियमों के दायरे में।","डिजिटल भुगतान, UPI/रिमिटेंस, बिल भुगतान और कार्ड जैसी सेवाएँ; सामान्य बैंक जैसी ऋण सुविधा पेमेंट बैंक नहीं देते।"],
+rrb:["ग्रामीण सेविंग, करंट, बेसिक/जन-धन, FD/RD और पात्र किसानों/ग्रामीण ग्राहकों के खाते।","कृषि व ग्रामीण ऋण, सरकारी DBT, पेंशन, किसान/स्वयं सहायता समूह सेवाएँ और सामान्य बैंकिंग।"],
+local:["सेविंग, करंट और टर्म डिपॉजिट खाते—स्थानीय संचालन क्षेत्र और बैंक के नियमों के अनुसार।","स्थानीय जमा, भुगतान और ऋण सेवाएँ; शाखा/क्षेत्र की उपलब्धता जाँचें।"],
+foreign:["भारत में बैंक की शाखा/व्यवसाय मॉडल के अनुसार कॉर्पोरेट, NRI, ट्रेड फाइनेंस या चुनिंदा व्यक्तिगत खाते।","ट्रेड फाइनेंस, विदेशी मुद्रा, कॉर्पोरेट बैंकिंग, रेमिटेंस और चुनिंदा वेल्थ/रिटेल सेवाएँ; हर बैंक में व्यक्तिगत खाता उपलब्ध होना जरूरी नहीं।"]
+};
+const label={public:"सरकारी बैंक",private:"प्राइवेट बैंक",small:"स्मॉल फाइनेंस बैंक",payment:"पेमेंट बैंक",rrb:"क्षेत्रीय ग्रामीण बैंक",local:"लोकल एरिया बैंक",foreign:"विदेशी बैंक"};
+const all=groups.flatMap(([cat,title,items])=>items.map(([name,domain])=>({cat,title:label[cat],name,domain})));
+const grid=document.getElementById("bankGrid"),search=document.getElementById("bankSearch"),select=document.getElementById("bankCategory"),count=document.getElementById("bankCount"),empty=document.getElementById("bankEmpty");
+function render(){
+ const q=search.value.trim().toLowerCase(),cat=select.value;
+ const list=all.filter(b=>(cat==="all"||b.cat===cat)&&(!q||b.name.toLowerCase().includes(q)||b.title.toLowerCase().includes(q)));
+ grid.innerHTML=list.map((b,i)=>{const d=typeDetails[b.cat];const safeName=b.name.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+ return '<article class="bank-item"><div class="bank-head"><img class="bank-logo" loading="lazy" src="https://www.google.com/s2/favicons?domain='+b.domain+'&sz=128" alt="'+safeName+' लोगो" onerror="this.style.visibility=\'hidden\'"><div><div class="bank-name">'+safeName+'</div><div class="bank-type">'+b.title+'</div></div></div><details><summary>खाते और सेवाएँ देखें</summary><p><strong>खाते:</strong> '+d[0]+'</p><p><strong>बैंकिंग सेवाएँ:</strong> '+d[1]+'</p><p><strong>खाता खोलने में सामान्यतः:</strong> PAN/Form 60, मान्य KYC दस्तावेज़, फोटो, मोबाइल नंबर और बैंक द्वारा मांगे गए अन्य दस्तावेज़।</p><a class="bank-official" href="https://'+b.domain+'" target="_blank" rel="noopener noreferrer">बैंक की आधिकारिक वेबसाइट ↗</a></details></article>';
+ }).join("");
+ count.textContent=list.length+" बैंक";empty.hidden=list.length!==0;
+}
+search.addEventListener("input",render);select.addEventListener("change",render);render();
+})();
+</script>
+<footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer>
 <script>
 (function(){
   var button=document.querySelector('.menu-toggle');
