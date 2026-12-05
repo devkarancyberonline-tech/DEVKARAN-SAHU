@@ -75,6 +75,30 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   header.header > nav#main-navigation a{display:block;width:100%;padding:11px 12px;border-top:1px solid #ffffff55;font-size:15px;line-height:1.35;text-align:left}
 }
 
+
+/* Consistent mobile layout hardening — desktop styles remain unchanged */
+@media screen and (max-width:760px){
+  html,body{max-width:100%;overflow-x:hidden}
+  img,iframe,video{max-width:100%}
+  header.header{width:100%;max-width:100%}
+  header.header .brand{flex:1 1 120px;min-width:0;overflow-wrap:anywhere}
+  h1{overflow-wrap:anywhere}
+  .page-hero h1,.hero:not(img) h1{font-size:clamp(24px,6vw,34px);line-height:1.2}
+  .container,.content,.wrap,.page{max-width:100%}
+  .card{min-width:0}
+  .footer-main{grid-template-columns:minmax(0,1fr);width:calc(100% - 28px);gap:14px}
+  .contact-banner{width:100%;height:auto}
+  .contact-info{min-width:0}
+  .contact-line{min-width:0;overflow-wrap:anywhere}
+  .footer-nav{width:calc(100% - 28px)}
+}
+@media screen and (max-width:480px){
+  .page-hero h1,.hero:not(img) h1{font-size:clamp(22px,7vw,28px)}
+  .page-hero p,.hero:not(img) p{font-size:16px;line-height:1.5}
+  .btn,.cta,.query-button{max-width:100%;white-space:normal;text-align:center}
+  .contact-line{font-size:clamp(20px,6vw,28px)}
+  .contact-line.email{font-size:clamp(14px,4vw,17px)}
+}
 </style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="active">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Credit Card Services</h1><p>Credit card related assistance and enquiries</p></section><main class="wrap content"><h2>Credit Card Services</h2><p>Contact us for information and assistance related to credit card services and application processes.</p>
 <div class="note">Approval, eligibility, interest rates, fees and terms are decided by the respective bank or card issuer. Please verify the latest terms with the issuer before applying.</div>
 <a class="cta" href="tel:+919688888462">Call 96888 88462</a><a class="cta" href="https://wa.me/919688888462">WhatsApp Enquiry</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer>
