@@ -158,6 +158,19 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
 .csc-safar-brand-text small{display:block;margin-top:4px;font-size:11px;font-weight:600;letter-spacing:0;color:#60748f}
 @media(max-width:480px){.csc-safar-brand{gap:8px;padding:8px 12px}.csc-safar-logo-window{width:116px;height:48px}.csc-safar-logo-window img{left:-185px;width:512px;height:512px}.csc-safar-brand-text{font-size:19px}}
 
+
+/* External travel partner link */
+.travel-partner{display:flex;align-items:center;gap:20px;margin:0 auto 30px;padding:24px 28px;max-width:940px;border:1px solid #d5e4fb;border-radius:18px;background:linear-gradient(115deg,#fff 0%,#edf4ff 55%,#e5f5ff 100%);box-shadow:0 12px 30px #173f9112}
+.partner-mark{width:72px;height:72px;display:grid;place-items:center;flex:none;border-radius:18px;background:linear-gradient(135deg,#1746b5,#1685c5);font-size:34px;box-shadow:0 8px 18px #2052c933}
+.partner-copy{min-width:0}
+.partner-label{display:inline-block;font-size:11px;letter-spacing:1.2px;font-weight:800;color:#2052c9}
+.travel-partner h2{text-align:left;margin:4px 0 6px;color:#173f91;font-size:clamp(21px,3vw,27px)}
+.travel-partner p{margin:5px 0;color:#526783}
+.partner-link{display:inline-flex;align-items:center;gap:8px;margin-top:8px;padding:11px 17px;border-radius:9px;background:linear-gradient(110deg,#1746b5,#1685c5);color:#fff;text-decoration:none;font-weight:700;box-shadow:0 5px 14px #2052c933}
+.partner-link:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.partner-url{font-size:12px!important;color:#71839c!important;overflow-wrap:anywhere}
+@media(max-width:600px){.travel-partner{align-items:flex-start;gap:13px;padding:18px 15px;margin-bottom:24px}.partner-mark{width:52px;height:52px;border-radius:13px;font-size:26px}.partner-link{font-size:14px;padding:10px 12px}}
+
 </style>
 </head>
 <body>
@@ -192,6 +205,18 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
   <span class="eyebrow">यात्रा बुकिंग सहायता • इंदौर</span>
   <h2>आपकी हर यात्रा के लिए टिकट बुकिंग सहायता</h2>
   <p>बस, ट्रेन और फ्लाइट टिकट की उपलब्धता, किराया और यात्रा विकल्पों की जानकारी प्राप्त करें। अपनी यात्रा की जानकारी भेजें—हम बुकिंग प्रक्रिया में सहायता करेंगे।</p>
+</section>
+
+
+<section class="travel-partner" aria-labelledby="travel-partner-title">
+  <div class="partner-mark" aria-hidden="true">🧭</div>
+  <div class="partner-copy">
+    <span class="partner-label">TRAVEL WEBSITE</span>
+    <h2 id="travel-partner-title">जय श्री कृष्णा टूर एंड ट्रैवल्स</h2>
+    <p>टूर एंड ट्रैवल्स से जुड़ी अधिक जानकारी और सेवाओं के लिए उनकी वेबसाइट पर जाएँ।</p>
+    <a class="partner-link" href="https://jayshrikrishnatoursandtravels.co.in/" target="_blank" rel="noopener noreferrer">जय श्री कृष्णा टूर एंड ट्रैवल्स की वेबसाइट खोलें <span aria-hidden="true">↗</span></a>
+    <p class="partner-url">jayshrikrishnatoursandtravels.co.in</p>
+  </div>
 </section>
 
 <div class="services travel-services">
