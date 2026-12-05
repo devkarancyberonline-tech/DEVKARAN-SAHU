@@ -99,7 +99,451 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   .contact-line{font-size:clamp(20px,6vw,28px)}
   .contact-line.email{font-size:clamp(14px,4vw,17px)}
 }
-</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="active">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Credit Card Services</h1><p>Credit card related assistance and enquiries</p></section><main class="wrap content"><h2>Credit Card Services</h2><p>Contact us for information and assistance related to credit card services and application processes.</p>
+
+/* Bank-wise credit card directory */
+.issuer-directory{margin:28px 0 34px;padding:22px;background:#f7f9ff;border:1px solid #dce5fb;border-radius:14px}
+.directory-heading h2{margin:0 0 8px;color:#173f9e;font-size:28px}
+.directory-heading p{margin:0 0 16px}
+.issuer-search-label{display:block;font-weight:700;margin:12px 0 6px}
+.issuer-search{display:block;width:100%;max-width:560px;padding:12px 14px;border:1px solid #b9c7e4;border-radius:8px;font-size:16px;background:#fff}
+.issuer-count{font-size:13px;color:#4b5563;margin:9px 0 14px}
+.issuer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.issuer-card{background:#fff;border:1px solid #d8dfed;border-radius:10px;overflow:hidden;min-width:0}
+.issuer-card[open]{border-color:#7e9de6;box-shadow:0 3px 12px #1d4ed812}
+.issuer-card summary{list-style:none;display:flex;align-items:center;gap:12px;padding:13px;cursor:pointer;min-height:72px}
+.issuer-card summary::-webkit-details-marker{display:none}
+.issuer-logo{width:42px;height:42px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid #edf0f5;padding:4px;flex:none}
+.issuer-name{font-size:16px;font-weight:700;color:#1f2937;flex:1;min-width:0}
+.issuer-open{font-size:12px;color:#2052c9;font-weight:700;white-space:nowrap}
+.issuer-card[open] .issuer-open:after{content:" −"}.issuer-card:not([open]) .issuer-open:after{content:" ＋"}
+.issuer-body{padding:0 14px 16px;border-top:1px solid #edf0f5}
+.issuer-body h3{font-size:17px;color:#1746b5;margin:13px 0 9px}
+.issuer-products{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}
+.issuer-products span{display:inline-block;background:#f1f5ff;border:1px solid #dce6ff;border-radius:6px;padding:6px 9px;font-size:13px;line-height:1.4}
+.issuer-link{display:inline-block;color:#1746b5;font-weight:700;text-decoration:none;font-size:14px}
+.issuer-link:hover{text-decoration:underline}
+.issuer-disclaimer{font-size:13px;color:#4b5563;margin:18px 0 0;line-height:1.65}
+.info-section{margin:22px 0;padding:16px 18px;border:1px solid #e5e7eb;border-radius:9px}
+.info-section h2{font-size:22px;margin:0 0 8px}
+.info-section p{margin:0}
+@media(max-width:650px){.issuer-directory{padding:15px 11px;margin:22px -2px}.directory-heading h2{font-size:23px}.issuer-grid{grid-template-columns:1fr;gap:9px}.issuer-card summary{min-height:64px;padding:11px}.issuer-logo{width:38px;height:38px}.issuer-name{font-size:15px}.issuer-body{padding:0 11px 13px}}
+</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="active">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Credit Card Services</h1><p>Credit card related assistance and enquiries</p></section><main class="wrap content">
+<h2>क्रेडिट कार्ड की जानकारी और बैंक-वाइज विकल्प</h2>
+<p>नीचे दिए गए बैंक के लोगो/नाम पर क्लिक करके उसके क्रेडिट कार्ड के विकल्प देखें। कार्ड की तुलना करते समय वार्षिक शुल्क, रिवॉर्ड, कैशबैक, ब्याज दर और भुगतान की शर्तें समझें।</p>
+
+<section class="issuer-directory" id="bank-credit-cards">
+ <div class="directory-heading">
+  <h2>भारत के बैंकों के क्रेडिट कार्ड</h2>
+  <p>बैंक चुनें और उसके उपलब्ध क्रेडिट कार्ड के नाम व आधिकारिक जानकारी देखें।</p>
+ </div>
+ <label class="issuer-search-label" for="issuer-search">बैंक का नाम खोजें</label>
+ <input id="issuer-search" class="issuer-search" type="search" placeholder="जैसे HDFC, SBI, ICICI, Axis..." autocomplete="off">
+ <p class="issuer-count" id="issuer-count">कुल 31 बैंक और कार्ड जारीकर्ता</p>
+ <div class="issuer-grid" id="issuer-grid">
+<details class="issuer-card" open>
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=hdfcbank.com&sz=128" alt="HDFC Bank लोगो" loading="lazy">
+  <span class="issuer-name">HDFC Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>HDFC Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Infinia Metal</span><span>Diners Club Black Metal</span><span>Regalia Gold</span><span>Millennia</span><span>MoneyBack+</span><span>Tata Neu Infinity</span><span>Tata Neu Plus</span><span>Swiggy HDFC Bank</span></p>
+  <a class="issuer-link" href="https://www.hdfcbank.com/personal/pay/cards/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=sbicard.com&sz=128" alt="SBI Card लोगो" loading="lazy">
+  <span class="issuer-name">SBI Card</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>SBI Card के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Cashback</span><span>PRIME</span><span>ELITE</span><span>SimplyCLICK</span><span>SimplySAVE</span><span>BPCL Octane</span><span>IRCTC</span><span>Tata Neu Infinity</span><span>Tata Neu Plus</span></p>
+  <a class="issuer-link" href="https://www.sbicard.com/en/personal/credit-cards.page" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=axis.bank.in&sz=128" alt="Axis Bank लोगो" loading="lazy">
+  <span class="issuer-name">Axis Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Axis Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Magnus</span><span>Reserve</span><span>Atlas</span><span>Horizon</span><span>Select</span><span>ACE</span><span>Airtel</span><span>Flipkart</span><span>My Zone</span><span>Neo</span><span>IndianOil</span><span>Scapia</span></p>
+  <a class="issuer-link" href="https://www.axis.bank.in/cards/credit-card" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=icici.bank.in&sz=128" alt="ICICI Bank लोगो" loading="lazy">
+  <span class="issuer-name">ICICI Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>ICICI Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Emeralde</span><span>Sapphiro</span><span>Rubyx</span><span>Coral</span><span>Platinum Chip</span><span>Amazon Pay</span><span>HPCL Super Saver</span><span>HPCL Coral</span><span>MakeMyTrip</span><span>Adani One</span><span>Emirates</span></p>
+  <a class="issuer-link" href="https://www.icici.bank.in/personal-banking/cards/credit-card" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=kotak.bank.in&sz=128" alt="Kotak Mahindra Bank लोगो" loading="lazy">
+  <span class="issuer-name">Kotak Mahindra Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Kotak Mahindra Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>White Reserve</span><span>White</span><span>Myntra</span><span>League</span><span>IndianOil</span><span>Mojo Platinum</span></p>
+  <a class="issuer-link" href="https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=idfcfirst.bank.in&sz=128" alt="IDFC FIRST Bank लोगो" loading="lazy">
+  <span class="issuer-name">IDFC FIRST Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>IDFC FIRST Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>FIRST Private</span><span>FIRST Wealth</span><span>FIRST Select</span><span>FIRST Classic</span><span>FIRST Millennia</span><span>FIRST WOW!</span><span>FIRST Power+</span></p>
+  <a class="issuer-link" href="https://www.idfcfirst.bank.in/credit-card" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=rbl.bank.in&sz=128" alt="RBL Bank लोगो" loading="lazy">
+  <span class="issuer-name">RBL Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>RBL Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>World Safari</span><span>ShopRite</span><span>IndianOil XTRA</span><span>Platinum Maxima</span><span>Duet</span><span>Play</span></p>
+  <a class="issuer-link" href="https://www.rbl.bank.in/personal-banking/cards/credit-cards/category" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=indusind.bank.in&sz=128" alt="IndusInd Bank लोगो" loading="lazy">
+  <span class="issuer-name">IndusInd Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>IndusInd Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Tiger</span><span>Legend</span><span>EazyDiner</span><span>Avios</span><span>Pinnacle</span><span>Platinum Aura</span></p>
+  <a class="issuer-link" href="https://www.indusind.bank.in/in/en/personal/cards/credit-card.html" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=yes.bank.in&sz=128" alt="YES BANK लोगो" loading="lazy">
+  <span class="issuer-name">YES BANK</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>YES BANK के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Marquee</span><span>Reserv</span><span>FIRST Exclusive</span><span>BYOC</span><span>Prosperity</span><span>Klick</span></p>
+  <a class="issuer-link" href="https://www.yes.bank.in/personal-banking/cards/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=au.bank.in&sz=128" alt="AU Small Finance Bank लोगो" loading="lazy">
+  <span class="issuer-name">AU Small Finance Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>AU Small Finance Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Zenith+</span><span>Zenith</span><span>Vetta</span><span>LIT</span><span>Altura Plus</span><span>Altura</span><span>Spont</span><span>CA Metal</span></p>
+  <a class="issuer-link" href="https://www.au.bank.in/personal-banking/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=bobcard.co.in&sz=128" alt="BOBCARD (Bank of Baroda) लोगो" loading="lazy">
+  <span class="issuer-name">BOBCARD (Bank of Baroda)</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>BOBCARD (Bank of Baroda) के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Eterna</span><span>Premier</span><span>Select</span><span>Easy</span><span>IRCTC</span><span>HPCL</span><span>Energie</span></p>
+  <a class="issuer-link" href="https://www.bobcard.co.in/compare-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=pnb.bank.in&sz=128" alt="Punjab National Bank लोगो" loading="lazy">
+  <span class="issuer-name">Punjab National Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Punjab National Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>PNB RuPay Platinum</span><span>PNB Visa Platinum</span><span>PNB Visa Signature</span><span>PNB RuPay Select</span><span>PNB Patanjali</span></p>
+  <a class="issuer-link" href="https://creditcard.pnb.bank.in/types.html" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=canarabank.bank.in&sz=128" alt="Canara Bank लोगो" loading="lazy">
+  <span class="issuer-name">Canara Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Canara Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Canara Visa</span><span>Mastercard and RuPay credit card variants (current variants on official page)</span></p>
+  <a class="issuer-link" href="https://www.canarabank.bank.in/Credit-Cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=federalbank.co.in&sz=128" alt="Federal Bank लोगो" loading="lazy">
+  <span class="issuer-name">Federal Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Federal Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Celesta</span><span>Imperio</span><span>Signet</span><span>Scapia Federal</span></p>
+  <a class="issuer-link" href="https://www.federalbank.co.in/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=hsbc.co.in&sz=128" alt="HSBC India लोगो" loading="lazy">
+  <span class="issuer-name">HSBC India</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>HSBC India के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Live+</span><span>TravelOne</span><span>Premier</span><span>Cashback</span><span>Visa Platinum</span></p>
+  <a class="issuer-link" href="https://www.hsbc.co.in/credit-cards/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=sc.com&sz=128" alt="Standard Chartered Bank लोगो" loading="lazy">
+  <span class="issuer-name">Standard Chartered Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Standard Chartered Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Ultimate</span><span>Smart</span><span>EaseMyTrip</span><span>Rewards</span><span>Manhattan</span></p>
+  <a class="issuer-link" href="https://www.sc.com/in/credit-cards/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=americanexpress.com&sz=128" alt="American Express लोगो" loading="lazy">
+  <span class="issuer-name">American Express</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>American Express के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Platinum Card</span><span>Platinum Travel</span><span>Gold Card</span><span>Membership Rewards Credit Card</span><span>SmartEarn</span></p>
+  <a class="issuer-link" href="https://www.americanexpress.com/in/credit-cards/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=unionbankofindia.bank.in&sz=128" alt="Union Bank of India लोगो" loading="lazy">
+  <span class="issuer-name">Union Bank of India</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Union Bank of India के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>RuPay and Visa credit card variants; see official catalogue for current names</span></p>
+  <a class="issuer-link" href="https://www.unionbankofindia.bank.in/english/credit-card.aspx" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=indianbank.bank.in&sz=128" alt="Indian Bank लोगो" loading="lazy">
+  <span class="issuer-name">Indian Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Indian Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Indian Bank credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://indianbank.bank.in/en/Credit-Cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=bankofindia.bank.in&sz=128" alt="Bank of India लोगो" loading="lazy">
+  <span class="issuer-name">Bank of India</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Bank of India के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>BOI Visa and RuPay credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://bankofindia.bank.in/credit-card/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=idbibank.in&sz=128" alt="IDBI Bank लोगो" loading="lazy">
+  <span class="issuer-name">IDBI Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>IDBI Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Euphoria</span><span>Imperium</span><span>Royale</span><span>Aspire and other current variants (check issuer page)</span></p>
+  <a class="issuer-link" href="https://www.idbibank.in/credit-card.aspx" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=iob.bank.in&sz=128" alt="Indian Overseas Bank लोगो" loading="lazy">
+  <span class="issuer-name">Indian Overseas Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Indian Overseas Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>IOB Visa and RuPay credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://www.iob.bank.in/en/credit-card" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=jkb.bank.in&sz=128" alt="Jammu & Kashmir Bank लोगो" loading="lazy">
+  <span class="issuer-name">Jammu & Kashmir Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Jammu & Kashmir Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>J&K Bank credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://www.jkb.bank.in/transactions/services/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=kvb.bank.in&sz=128" alt="Karur Vysya Bank लोगो" loading="lazy">
+  <span class="issuer-name">Karur Vysya Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Karur Vysya Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>KVB credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://www.kvb.bank.in/personal/cards/kvb-credit-cards/kvb-credit-card/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=cityunionbank.com&sz=128" alt="City Union Bank लोगो" loading="lazy">
+  <span class="issuer-name">City Union Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>City Union Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>CUB credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://www.cityunionbank.com/cards-for-your-varied-needs" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=csb.bank.in&sz=128" alt="CSB Bank लोगो" loading="lazy">
+  <span class="issuer-name">CSB Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>CSB Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>CSB credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://csb.bank.in/credit-card" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=dbs.com&sz=128" alt="DBS Bank India लोगो" loading="lazy">
+  <span class="issuer-name">DBS Bank India</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>DBS Bank India के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>DBS credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://www.dbs.com/digibank/in/cards/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=dcbbank.com&sz=128" alt="DCB Bank लोगो" loading="lazy">
+  <span class="issuer-name">DCB Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>DCB Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Check DCB Bank's official cards and current availability</span></p>
+  <a class="issuer-link" href="https://www.dcbbank.com/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=southindianbank.com&sz=128" alt="South Indian Bank लोगो" loading="lazy">
+  <span class="issuer-name">South Indian Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>South Indian Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>SIB credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://www.southindianbank.com/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=bandhan.bank.in&sz=128" alt="Bandhan Bank लोगो" loading="lazy">
+  <span class="issuer-name">Bandhan Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Bandhan Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Bandhan Bank credit card variants; current list on official page</span></p>
+  <a class="issuer-link" href="https://creditcards.bandhan.bank.in/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details>
+
+<details class="issuer-card">
+ <summary>
+  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=slice.bank&sz=128" alt="Slice Small Finance Bank लोगो" loading="lazy">
+  <span class="issuer-name">Slice Small Finance Bank</span>
+  <span class="issuer-open">कार्ड देखें</span>
+ </summary>
+ <div class="issuer-body">
+  <h3>Slice Small Finance Bank के क्रेडिट कार्ड</h3>
+  <p class="issuer-products"><span>Slice credit card and RuPay options; check current issuer information</span></p>
+  <a class="issuer-link" href="https://slice.bank/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
+ </div>
+</details></div>
+ <p class="issuer-disclaimer">महत्वपूर्ण: यहाँ लोकप्रिय कार्डों के नाम/उदाहरण दिए गए हैं, हर बैंक के सभी कार्डों की पूरी या स्थायी सूची नहीं। कार्ड की उपलब्धता, नाम, वार्षिक शुल्क, ब्याज, लाभ और पात्रता बदल सकते हैं। आवेदन से पहले संबंधित बैंक की आधिकारिक वेबसाइट पर नवीनतम जानकारी और नियम अवश्य जाँचें। Devkaran Cyber Online किसी बैंक का प्रतिनिधि नहीं है और कार्ड स्वीकृति बैंक के निर्णय पर निर्भर है।</p>
+</section>
 <section class="info-section"><h2>क्रेडिट कार्ड आवेदन में सहायता</h2><p>क्रेडिट कार्ड की जानकारी और आवेदन प्रक्रिया समझने के लिए संपर्क करें। कार्ड चुनने से पहले वार्षिक शुल्क, ब्याज दर, भुगतान की देय तिथि, रिवॉर्ड और अन्य शर्तों की तुलना करें।</p></section>
 <section class="info-section"><h2>आवेदन से पहले ध्यान दें</h2><p>बैंक या कार्ड जारीकर्ता आपकी पात्रता और आवेदन का निर्णय स्वयं करता है। किसी को भी अपना OTP, PIN, CVV या पासवर्ड साझा न करें।</p></section>
 <div class="note">Approval, eligibility, interest rates, fees and terms are decided by the respective bank or card issuer. Please verify the latest terms with the issuer before applying.</div>
@@ -132,4 +576,25 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
 })();
 </script>
 
+
+<script>
+(function(){
+ const search=document.getElementById('issuer-search');
+ const grid=document.getElementById('issuer-grid');
+ const count=document.getElementById('issuer-count');
+ if(!search||!grid||!count)return;
+ const items=Array.from(grid.querySelectorAll('.issuer-card'));
+ function filter(){
+  const q=search.value.trim().toLocaleLowerCase();
+  let shown=0;
+  items.forEach(item=>{
+   const match=item.textContent.toLocaleLowerCase().includes(q);
+   item.hidden=!match;
+   if(match)shown++;
+  });
+  count.textContent=shown+' बैंक/जारीकर्ता दिख रहे हैं';
+ }
+ search.addEventListener('input',filter);
+})();
+</script>
 </body></html>
