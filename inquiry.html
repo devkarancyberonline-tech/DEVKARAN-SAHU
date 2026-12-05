@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Devkaran Cyber Online Indore से MP Online, CSC, Aadhaar, PAN, insurance, banking और अन्य सेवाओं के लिए ऑनलाइन इंक्वायरी भेजें।">
+<title>Customer Enquiry | Devkaran Cyber Online</title>
+<meta name="theme-color" content="#12336f">
+<style>
+:root{--navy:#12336f;--blue:#2052c9;--sky:#1685c5;--pale:#edf4ff;--ink:#17366f;--muted:#60748f}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:linear-gradient(145deg,#edf4ff,#f8fbff 48%,#e7f1ff);min-height:100vh}
+header{background:linear-gradient(110deg,#102b60,#2052c9);color:white;padding:16px max(20px,calc((100% - 1100px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;box-shadow:0 8px 24px #12336f22}
+.brand{font-weight:800;font-size:20px}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav a{color:white;text-decoration:none;font-size:14px;font-weight:700}.nav a:hover{text-decoration:underline}
+main{width:min(900px,calc(100% - 30px));margin:34px auto 50px}.hero{text-align:center;color:white;background:linear-gradient(120deg,#12336f,#2052c9 65%,#1685c5);padding:32px 22px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:190px;height:190px;border:25px solid #ffffff15;border-radius:50%;right:-50px;top:-85px}.eyebrow{font-size:13px;letter-spacing:1px;color:#dceaff;font-weight:700}.hero h1{font-size:clamp(28px,5vw,40px);margin:10px 0}.hero p{margin:0 auto;max-width:650px;line-height:1.7;color:#e8f1ff}
+.panel{background:white;padding:clamp(20px,4vw,36px);border-radius:0 0 22px 22px;box-shadow:0 18px 50px #12336f18}.intro-note{background:#edf5ff;border:1px solid #d8e7ff;border-radius:13px;padding:13px 16px;margin-bottom:24px;font-size:14px;line-height:1.7}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:flex;flex-direction:column;gap:8px}.wide{grid-column:1/-1}label{font-size:14px;font-weight:700}input,select,textarea{width:100%;border:1px solid #cbdaf0;border-radius:11px;padding:13px 14px;font:inherit;color:#183768;background:#fbfdff;outline:none}input:focus,select:focus,textarea:focus{border-color:#2871db;box-shadow:0 0 0 3px #2871db1b}textarea{min-height:125px;resize:vertical}.hint{font-size:12px;color:var(--muted);line-height:1.5}.submit{grid-column:1/-1;border:0;border-radius:12px;padding:15px 18px;background:linear-gradient(100deg,#16a05d,#07864d);color:white;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 8px 18px #07864d2b}.submit:hover{filter:brightness(1.05);transform:translateY(-1px)}.privacy{grid-column:1/-1;color:#63758f;font-size:12px;line-height:1.7;margin:0}.success{display:none;grid-column:1/-1;background:#eaf8f0;color:#17633b;border:1px solid #b9e5cb;border-radius:10px;padding:12px;font-size:14px}
+footer{text-align:center;color:#647895;font-size:13px;padding:0 15px 26px}footer a{color:var(--blue);font-weight:700;text-decoration:none}
+@media(max-width:620px){header{padding:13px 16px}.nav{gap:12px}.nav a{font-size:12px}main{margin:20px auto 34px}.hero{padding:27px 18px}form{grid-template-columns:1fr;gap:15px}.wide,.submit,.privacy,.success{grid-column:1}}
+</style>
+</head>
+<body>
+<header><div class="brand">Devkaran Cyber Online</div><nav class="nav" aria-label="मुख्य नेविगेशन"><a href="index.html">होम</a><a href="services.html">हमारी सेवाएँ</a><a href="product-price.html">सेवा शुल्क</a><a href="contact.html">संपर्क करें</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">आपकी सुविधा, हमारी प्राथमिकता</div><h1>Customer Enquiry</h1><p>जिस सेवा का काम करवाना है, उसकी जानकारी नीचे भरें। आपकी इंक्वायरी WhatsApp पर भेजने के लिए मैसेज तैयार हो जाएगा।</p></section>
+<section class="panel">
+<div class="intro-note">कृपया सही जानकारी भरें ताकि हम आपसे संपर्क करके आपकी सेवा के बारे में मार्गदर्शन कर सकें। <strong>यह फॉर्म सीधे आपके WhatsApp पर मैसेज तैयार करेगा।</strong></div>
+<form id="enquiry-form">
+<div class="field"><label for="customer-name">ग्राहक का नाम *</label><input id="customer-name" name="name" autocomplete="name" placeholder="अपना पूरा नाम लिखें" required maxlength="80"></div>
+<div class="field"><label for="customer-phone">मोबाइल नंबर *</label><input id="customer-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10 अंकों का मोबाइल नंबर" pattern="[6-9][0-9]{9}" maxlength="10" required><span class="hint">कृपया 10 अंकों का सही मोबाइल नंबर लिखें।</span></div>
+<div class="field"><label for="service">किस सेवा के लिए इंक्वायरी है? *</label><select id="service" name="service" required><option value="">सेवा चुनें</option><option>MP Online / CSC</option><option>आधार कार्ड</option><option>पैन कार्ड</option><option>आयुष्मान कार्ड / ई-श्रम कार्ड</option><option>समग्र ID / e-KYC</option><option>वोटर ID कार्ड</option><option>बैंकिंग / क्रेडिट कार्ड</option><option>हेल्थ / लाइफ / जनरल / व्हीकल इंश्योरेंस</option><option>ट्रेन / बस / फ्लाइट टिकट</option><option>प्रिंटिंग / स्कैनिंग / ऑनलाइन फॉर्म</option><option>अन्य सेवा</option></select></div>
+<div class="field"><label for="city">शहर / क्षेत्र</label><input id="city" name="city" placeholder="जैसे: इंदौर" maxlength="100"></div>
+<div class="field wide"><label for="details">काम की पूरी जानकारी *</label><textarea id="details" name="details" placeholder="आपको क्या काम करवाना है? जरूरी जानकारी लिखें..." required maxlength="1500"></textarea></div>
+<div class="field wide"><label for="time">संपर्क करने का पसंदीदा समय (वैकल्पिक)</label><select id="time" name="time"><option value="">कोई भी समय</option><option>सुबह 9 बजे से दोपहर 12 बजे</option><option>दोपहर 12 बजे से शाम 4 बजे</option><option>शाम 4 बजे से रात 9 बजे</option></select></div>
+<div class="success" id="success-message" role="status">WhatsApp खुल रहा है। कृपया वहाँ मैसेज देखकर Send दबाएँ।</div>
+<p class="privacy">गोपनीयता और सुरक्षा: कृपया इस फॉर्म में OTP, UPI PIN, ATM PIN, CVV, पासवर्ड या बैंकिंग गोपनीय जानकारी न लिखें। WhatsApp खुलने के बाद मैसेज भेजने के लिए आपको स्वयं Send दबाना होगा।</p>
+<button class="submit" type="submit">WhatsApp पर इंक्वायरी भेजें ↗</button>
+</form>
+</section>
+</main>
+<footer>संपर्क: <a href="tel:9688888462">96888 88462</a> · <a href="https://wa.me/919688888462" target="_blank" rel="noopener noreferrer">WhatsApp</a><br>© Devkaran Cyber Online, Indore</footer>
+<script>
+(function(){
+const form=document.getElementById('enquiry-form');
+form.addEventListener('submit',function(event){
+ event.preventDefault();
+ if(!form.reportValidity()) return;
+ const name=document.getElementById('customer-name').value.trim();
+ const phone=document.getElementById('customer-phone').value.trim();
+ const service=document.getElementById('service').value;
+ const city=document.getElementById('city').value.trim()||'नहीं बताया';
+ const details=document.getElementById('details').value.trim();
+ const time=document.getElementById('time').value||'कोई भी समय';
+ const message='नई Customer Enquiry - Devkaran Cyber Online\n\nग्राहक का नाम: '+name+'\nमोबाइल नंबर: '+phone+'\nसेवा: '+service+'\nशहर / क्षेत्र: '+city+'\nकाम की जानकारी: '+details+'\nसंपर्क का पसंदीदा समय: '+time;
+ document.getElementById('success-message').style.display='block';
+ const url='https://wa.me/919688888462?text='+encodeURIComponent(message);
+ window.open(url,'_blank','noopener,noreferrer');
+});
+})();
+</script>
+</body></html>
