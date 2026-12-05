@@ -210,6 +210,85 @@ body{background:linear-gradient(180deg,#f4f8ff 0%,#fff 38%,#f6f9ff 100%)}
 @media(max-width:520px){.intro{grid-template-columns:62px 1fr;padding:20px 12px}.intro-logo{width:62px;height:62px}.intro h1{font-size:20px}.intro p{font-size:15px}.quick-grid{grid-template-columns:1fr}.quick-card{min-height:0}.quick-card small{margin-bottom:8px}.slides-track{height:330px}.slideshow-section{padding:24px 0 30px}}
 @media(prefers-reduced-motion:reduce){.quick-card,.insurance-grid img,.ticket-grid img,.footer-nav a{transition:none}}
 
+
+/* Unified homepage colour system: royal blue, sky blue and soft ice */
+:root{
+ --brand-navy:#12336f;
+ --brand-blue:#2052c9;
+ --brand-sky:#1685c5;
+ --brand-pale:#edf4ff;
+ --brand-border:#d7e5fb;
+ --brand-text:#17366f;
+ --brand-muted:#60748f;
+}
+html{background:#edf4ff}
+body{
+ color:#20324d;
+ background:
+  radial-gradient(ellipse at 8% 16%,#dceaff 0%,transparent 34%),
+  radial-gradient(ellipse at 94% 48%,#e0f3ff 0%,transparent 30%),
+  linear-gradient(180deg,#edf4ff 0%,#f8fbff 28%,#eef5ff 66%,#eaf3ff 100%);
+}
+.header{background:linear-gradient(100deg,#102d67 0%,#2052c9 58%,#1685c5 100%)}
+.intro{background:linear-gradient(115deg,#102d67 0%,#2052c9 56%,#1685c5 100%);border-bottom:4px solid #8fc8ff}
+.intro-copy{color:#fff}
+.intro h1,.intro p{color:#fff}
+.hero{background:linear-gradient(145deg,#fff,#eaf3ff);border-color:#d5e4fb;box-shadow:0 14px 36px #17366f1c}
+.quick-services{position:relative}
+.quick-heading h2,.section h2,.slideshow-section h2{color:#17366f}
+.quick-heading>span{background:#dceaff;color:#1746b5}
+.quick-card{background:linear-gradient(145deg,#fff 0%,#f0f6ff 100%);border-color:#d8e6fb}
+.quick-icon{background:linear-gradient(140deg,#1746b5,#168bc9)}
+.quick-card strong{color:#15376f}
+.quick-card small{color:#60748f}
+.insurance-grid img,.ticket-grid img{
+ background:linear-gradient(145deg,#fff 0%,#f1f6ff 100%);
+ border-color:#d8e6fb;
+}
+.slideshow{
+ background:linear-gradient(135deg,#e5efff 0%,#fafdff 50%,#e8f5ff 100%);
+ border-color:#cddff8;
+}
+.slide img{background:#f8fbff}
+.slide-arrow{background:#15376fe8}
+.slide-dot{background:#a9bfdf}
+.slide-dot.active{background:#2052c9}
+.slide-count{background:#12336fe8}
+.seo-services{
+ background:linear-gradient(135deg,#ffffff 0%,#f0f6ff 58%,#eaf5ff 100%);
+ border-color:#d4e3fa;
+}
+.seo-services h2{color:#17366f}
+.seo-services p{color:#405673}
+.seo-service-grid a{
+ color:#1746b5;
+ background:linear-gradient(145deg,#fff,#f5f9ff);
+ border-color:#d8e6fb;
+}
+.seo-service-grid a:hover{background:#e8f2ff}
+.address-map{
+ background:linear-gradient(135deg,#fff 0%,#f1f7ff 100%);
+ border-color:#d5e4fa;
+}
+.address{color:#17366f}
+.map{border-color:#cbdcf5}
+.footer{
+ background:linear-gradient(110deg,#dceaff 0%,#edf5ff 48%,#dff2ff 100%);
+ border-top:1px solid #c9dcf7;
+}
+.contact-line{border-top-color:#c9dcf7}
+.contact-line a{color:#1746b5}
+.footer-nav a{background:linear-gradient(105deg,#1746b5,#1685c5)}
+.footer-nav a:hover{background:linear-gradient(105deg,#12336f,#2052c9)}
+@media(max-width:760px){
+ body{background:linear-gradient(180deg,#edf4ff 0%,#f9fbff 42%,#eaf3ff 100%)}
+ .hero{background:#fff}
+ .address-map{background:linear-gradient(135deg,#fff,#eef5ff)}
+}
+@media(prefers-reduced-motion:reduce){
+ .quick-card,.insurance-grid img,.ticket-grid img,.footer-nav a{transition:none}
+}
+
 </style>
 
 <script type="application/ld+json">
