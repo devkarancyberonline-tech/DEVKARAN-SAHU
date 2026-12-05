@@ -100,6 +100,17 @@ a{color:inherit}
   header.header > nav#main-navigation a{display:block;width:100%;padding:11px 12px;border-top:1px solid #ffffff55;font-size:15px;line-height:1.35;text-align:left}
 }
 
+
+/* Force mobile navigation layout on narrow screens */
+@media only screen and (max-width:760px){
+  header.header{height:auto!important;min-height:58px!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px!important;padding:8px 12px!important;}
+  header.header > a:first-child{flex:0 0 38px!important;}
+  header.header > a.brand{flex:1 1 auto!important;min-width:0!important;white-space:normal!important;}
+  header.header > button.menu-toggle{display:flex!important;flex:0 0 42px!important;width:42px!important;height:40px!important;margin-left:auto!important;visibility:visible!important;opacity:1!important;}
+  header.header > nav#main-navigation{display:none!important;flex:0 0 100%!important;width:100%!important;order:4!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;overflow:visible!important;}
+  header.header > nav#main-navigation.is-open{display:flex!important;}
+  header.header > nav#main-navigation a{display:block!important;width:100%!important;padding:11px 12px!important;border-top:1px solid #ffffff55!important;text-align:left!important;}
+}
 </style>
 </head>
 <body id="home">
