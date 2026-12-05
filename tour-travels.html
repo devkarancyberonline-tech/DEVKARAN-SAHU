@@ -176,6 +176,12 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
 .partner-url{font-size:12px!important;color:#71839c!important;overflow-wrap:anywhere}
 @media(max-width:600px){.travel-partner{align-items:flex-start;gap:13px;padding:19px 15px 19px 19px;margin-bottom:26px}.partner-mark{width:76px;height:76px;border-radius:15px;padding:4px}.partner-link{font-size:14px;padding:10px 12px}}
 
+
+/* Shared shop photo and contact footer */
+.footer-shop-photo{display:block;width:100%;max-width:340px;margin:0 auto;border:2px solid rgba(255,255,255,.35);border-radius:14px;overflow:hidden;background:#101a2d;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.footer-shop-photo img{display:block;width:100%;height:220px;object-fit:contain;background:#101a2d}
+.footer .footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important;align-items:center}
+@media(max-width:760px){.footer .footer-main{grid-template-columns:1fr!important;gap:16px!important}.footer-shop-photo{max-width:100%;width:min(100%,420px)}.footer-shop-photo img{height:auto;max-height:320px}}
 </style>
 </head>
 <body>
@@ -308,7 +314,7 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
 
 <footer class="footer">
 <div class="footer-main">
-<img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact and service banner">
+<img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact and service banner"><a class="footer-shop-photo" href="shop-front.webp" target="_blank" rel="noopener noreferrer" aria-label="दुकान की फोटो देखें"><img src="shop-front.webp" alt="Devkaran Cyber Online की दुकान" loading="lazy"></a>
 <div class="contact-info">
 <div class="contact-line"><span aria-hidden="true">📱</span><a href="tel:+919688888462">96888 88462</a></div>
 <div class="contact-line email"><span aria-hidden="true">✉</span><a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div>
