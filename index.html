@@ -324,6 +324,24 @@ body{
 }
 </script>
 <meta name="robots" content="index,follow,max-image-preview:large">
+<style id="dco-shared-footer">
+.dco-footer{display:block!important;margin:0!important;padding:30px 20px 18px!important;background:linear-gradient(120deg,#e8f1ff 0%,#f5f9ff 52%,#e3f3ff 100%)!important;color:#102b62!important;border-top:2px solid #c5d9fa!important;text-align:center!important}
+.dco-footer-main{width:min(100%,1100px);margin:0 auto 22px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:24px;align-items:center}
+.dco-footer-business{min-width:0;display:grid;gap:14px;align-content:center}
+.dco-footer-banner{display:block;width:100%;height:auto;max-height:245px;object-fit:contain;border-radius:12px;background:#fff}
+.dco-footer-contact{display:grid;gap:7px;justify-items:center;font-size:15px;line-height:1.5}
+.dco-footer-contact strong{font-size:20px;color:#123b8c}
+.dco-footer-contact span{color:#263b5d}
+.dco-footer-contact a{color:#123b8c!important;text-decoration:none!important;font-weight:700;overflow-wrap:anywhere}
+.dco-footer-shop{display:block;width:100%;max-width:380px;margin:0 auto;overflow:hidden;border:2px solid #d0a32b;border-radius:14px;background:#102b62;box-shadow:0 7px 22px #173d7622}
+.dco-footer-shop img{display:block;width:100%;height:240px;object-fit:contain;background:#102b62}
+.dco-footer-nav{width:min(100%,1100px);margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+.dco-footer-nav a{display:flex;min-height:40px;align-items:center;justify-content:center;padding:9px 10px;border-radius:8px;background:linear-gradient(110deg,#123b8c,#1768b5);color:#fff!important;text-decoration:none!important;font-size:14px;font-weight:700;text-align:center;transition:filter .18s ease,transform .18s ease}
+.dco-footer-nav a:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.dco-footer-copy{margin:18px auto 0;color:#465b7c;font-size:13px}
+@media(max-width:760px){.dco-footer{padding:22px 14px 16px!important}.dco-footer-main{grid-template-columns:1fr;gap:16px}.dco-footer-banner{max-height:none}.dco-footer-shop{max-width:420px}.dco-footer-shop img{height:auto;max-height:300px}.dco-footer-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dco-footer-nav a{font-size:13px;min-height:38px;padding:8px 6px}.dco-footer-contact strong{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.dco-footer-nav a{transition:none}}
+</style>
 </head>
 <body id="home">
 <header class="header">
@@ -406,17 +424,35 @@ body{
 </iframe>
  </section>
 </main>
-<footer class="footer">
- <div class="footer-main">
-  <img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact and service banner" decoding="async" loading="lazy"><a class="footer-shop-photo" href="shop-front.webp" target="_blank" rel="noopener noreferrer" aria-label="दुकान की फोटो देखें"><img src="shop-front.webp" alt="Devkaran Cyber Online की दुकान" loading="lazy" decoding="async"></a>
-  <div class="contact-info">
-   <div class="contact-line"><span aria-hidden="true">📱</span><a href="tel:+919688888462">96888 88462</a></div>
-   <div class="contact-line email"><span aria-hidden="true">✉</span><a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div>
+<footer class="footer dco-footer">
+  <div class="dco-footer-main">
+    <div class="dco-footer-business">
+      <img class="dco-footer-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online की सेवाएँ और संपर्क विवरण" loading="lazy" decoding="async">
+      <div class="dco-footer-contact">
+        <strong>Devkaran Cyber Online</strong>
+        <span>95/1, Dashrath Bagh Colony, Indore, Madhya Pradesh – 452015</span>
+        <a href="tel:+919688888462">📞 96888 88462</a>
+        <a href="mailto:devkarancyberonline@gmail.com">✉ devkarancyberonline@gmail.com</a>
+      </div>
+    </div>
+    <a class="dco-footer-shop" href="shop-front.webp" target="_blank" rel="noopener noreferrer" aria-label="Devkaran Cyber Online की दुकान की फोटो देखें">
+      <img src="shop-front.webp" alt="Devkaran Cyber Online की दुकान" loading="lazy" decoding="async">
+    </a>
   </div>
- </div>
- <nav class="footer-nav" aria-label="Footer navigation">
-  <a href="https://wa.me/919688888462">Query</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a>
- </nav>
+  <nav class="dco-footer-nav" aria-label="सभी पेजों के लिंक">
+    <a href="index.html">होम</a>
+    <a href="services.html">सभी सेवाएँ</a>
+    <a href="banking.html">बैंकिंग</a>
+    <a href="insurance.html">इंश्योरेंस</a>
+    <a href="credit-card.html">क्रेडिट कार्ड</a>
+    <a href="tour-travels.html">टूर &amp; ट्रैवल्स</a>
+    <a href="product-price.html">सेवा शुल्क</a>
+    <a href="gallery.html">गैलरी</a>
+    <a href="inquiry.html">इंक्वायरी</a>
+    <a href="contact.html">संपर्क करें</a>
+    <a href="https://wa.me/919688888462" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  </nav>
+  <div class="dco-footer-copy">© Devkaran Cyber Online. सर्वाधिकार सुरक्षित।</div>
 </footer>
 
 <script>
