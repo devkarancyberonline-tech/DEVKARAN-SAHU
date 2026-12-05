@@ -99,7 +99,51 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   .contact-line{font-size:clamp(20px,6vw,28px)}
   .contact-line.email{font-size:clamp(14px,4vw,17px)}
 }
-</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Banking Services</h1><p>Banking assistance and online service enquiries</p></section><main class="wrap content">
+</style><style>
+/* Modern banking portal refresh */
+:root{--bank-navy:#10264d;--bank-blue:#1769e0;--bank-bg:#f4f7fc;--bank-ink:#17243b}
+body{background:var(--bank-bg);color:var(--bank-ink);font-family:Inter,Arial,Roboto,sans-serif}
+.header{background:linear-gradient(105deg,#0d1f42,#174e9e);min-height:68px;padding:10px max(22px,calc((100% - 1240px)/2));box-shadow:0 5px 22px #10264d25}
+.brand{font-weight:750;letter-spacing:.1px}.nav{gap:19px}.nav a{font-family:inherit;font-weight:600;font-size:14px;opacity:.94}
+.nav a:hover,.nav a.active{color:#aeeaff;text-decoration:none}
+.page-hero{position:relative;isolation:isolate;overflow:hidden;text-align:left;padding:58px max(24px,calc((100% - 1155px)/2));background:linear-gradient(115deg,#10264d 0%,#1457ad 62%,#1686b5 100%);border:0;color:#fff}
+.page-hero:before,.page-hero:after{content:"";position:absolute;z-index:-1;border:1px solid #ffffff20;border-radius:50%;width:330px;height:330px;right:8%;top:-190px}
+.page-hero:after{width:230px;height:230px;right:20%;top:15px}
+.page-hero h1{font:800 clamp(30px,4vw,46px)/1.15 Inter,Arial,sans-serif;color:#fff;font-style:normal;margin:0 0 12px;letter-spacing:-.8px}
+.page-hero p{color:#e0efff;font-size:17px;max-width:680px}
+.wrap{width:min(100% - 40px,1155px)}.content{padding:34px 0 56px}
+.content>h2,.bank-general h2{font:750 clamp(22px,2.5vw,29px)/1.25 Inter,Arial,sans-serif;color:#12294d;font-style:normal;letter-spacing:-.35px;margin:0 0 14px}
+.content>p{color:#53627a;font-size:16px;max-width:900px}
+.note{background:#edf5ff;border:1px solid #d8e8ff;border-left:4px solid #2878e5;border-radius:12px;padding:17px 20px;color:#34445f}
+.bank-directory{margin:28px 0 38px;padding:22px;background:#fff;border:1px solid #e4eaf3;border-radius:18px;box-shadow:0 12px 35px #183c7010}
+.bank-tools{gap:12px;margin:0 0 20px;padding:0 0 18px;border-bottom:1px solid #edf1f7}
+.bank-tools input,.bank-tools select{min-height:48px;border:1px solid #d8e1ee;border-radius:10px;padding:12px 15px;color:#17243b;outline:none;box-shadow:0 2px 7px #10264d08}
+.bank-tools input:focus,.bank-tools select:focus{border-color:#4285e9;box-shadow:0 0 0 3px #4285e91c}
+#bankCount{background:#eaf3ff;color:#1555aa;border-radius:30px;padding:8px 13px;font-size:13px}
+.bank-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.bank-item{border:1px solid #e3eaf4;border-radius:13px;padding:15px;background:linear-gradient(180deg,#fff,#fbfdff);box-shadow:0 4px 13px #10264d08;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.bank-item:hover{transform:translateY(-3px);border-color:#b9d3f8;box-shadow:0 10px 24px #164b9017}
+.bank-head{gap:11px;min-height:58px}.bank-logo{width:46px;height:46px;border:1px solid #e6ebf2;border-radius:12px;padding:5px;background:#fff}
+.bank-name{font-size:15px;line-height:1.3;color:#142d55}.bank-type{font-size:11px;font-weight:650;letter-spacing:.2px;color:#6b7b92}
+.bank-item details{margin-top:12px;padding-top:10px;border-color:#edf1f6}
+.bank-item summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;background:#eff6ff;border-radius:8px;color:#1456ad;font-size:13px;cursor:pointer}
+.bank-item summary::-webkit-details-marker{display:none}.bank-item summary:after{content:"＋";font-size:16px;font-weight:700}
+.bank-item details[open] summary:after{content:"−"}.bank-item p{font-size:13px;line-height:1.55;color:#526178}
+.bank-official{display:inline-flex;padding:8px 10px;border-radius:8px;background:#145bbd;color:#fff;text-decoration:none;font-size:12px}
+.bank-official:hover{background:#0e438f;color:#fff}
+.bank-general{margin-top:38px}.bank-general .cards{gap:14px}
+.bank-general .card{border:1px solid #e3eaf4;border-radius:14px;padding:20px;box-shadow:0 5px 18px #10264d09}
+.bank-general .card h3{font:700 17px/1.3 Inter,Arial,sans-serif;color:#1755a4;margin:0 0 8px}
+.bank-general .card p{font-size:14px;color:#5a687e;margin:0}
+.cta{border-radius:9px;padding:12px 18px;font-weight:700;background:linear-gradient(110deg,#1769e0,#1251ad);box-shadow:0 5px 12px #1769e033}
+.cta:hover{background:#103f8c}.footer{background:#eaf0f8;border-top:1px solid #dce5f1}
+.footer-nav a{border-radius:8px;font-family:inherit;font-weight:650}
+@media(max-width:1050px){.bank-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.header{padding:9px 14px}.page-hero{padding:42px 22px}.page-hero:before{right:-150px}.bank-directory{padding:16px;border-radius:14px}.bank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.page-hero{padding:35px 18px}.page-hero h1{font-size:30px}.wrap{width:calc(100% - 28px)}.bank-grid{grid-template-columns:1fr}.bank-tools{gap:9px}.bank-tools input,.bank-tools select{min-width:100%;width:100%}.bank-general .cards{grid-template-columns:1fr}.content{padding-top:25px}.bank-directory{margin-top:20px;padding:13px}}
+@media(prefers-reduced-motion:reduce){.bank-item{transition:none}.bank-item:hover{transform:none}}
+</style>
+</head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Banking Services</h1><p>Banking assistance and online service enquiries</p></section><main class="wrap content">
 <h2>बैंकिंग सेवाएँ और बैंक अकाउंट ओपनिंग सहायता</h2>
 <p>Devkaran Cyber Online पर भारत के विभिन्न बैंकों के खाते, बैंकिंग सुविधाएँ और आवेदन प्रक्रिया से जुड़ी जानकारी एवं उपलब्धतानुसार सहायता प्राप्त करें। नीचे बैंक का नाम खोजें और उसकी अलग जानकारी देखने के लिए कार्ड खोलें।</p>
 <div class="note"><strong>महत्वपूर्ण:</strong> खाता खोलने का अंतिम निर्णय, KYC सत्यापन, पात्रता, न्यूनतम बैलेंस, शुल्क और खाते की उपलब्धता संबंधित बैंक तय करता है। हमारी सहायता जानकारी/ऑनलाइन आवेदन प्रक्रिया तक सीमित है; बैंक का अधिकृत प्रतिनिधित्व होने का दावा नहीं है।</div>
