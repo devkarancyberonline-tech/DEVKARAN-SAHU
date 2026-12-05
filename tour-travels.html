@@ -62,6 +62,15 @@ h2{text-align:center;color:#1749b5}
 }
 @media(prefers-reduced-motion:reduce){.menu-toggle span{transition:none}}
 
+
+/* High-priority mobile menu rules */
+@media screen and (max-width:760px){
+  header.header > button.menu-toggle{display:flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:25;margin-left:auto;order:2}
+  header.header > nav#main-navigation{display:none!important;order:3;flex:0 0 100%;width:100%;height:auto;max-height:none;overflow:visible;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:7px 0 3px;white-space:normal}
+  header.header > nav#main-navigation.is-open{display:flex!important}
+  header.header > nav#main-navigation a{display:block;width:100%;padding:11px 12px;border-top:1px solid #ffffff55;font-size:15px;line-height:1.35;text-align:left}
+}
+
 </style>
 </head>
 <body>
