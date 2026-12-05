@@ -1,0 +1,3 @@
+Separate pages added for Tour & Travels, Insurance, Our Services, Product Price, Credit Card Services, Banking and Contact Us.
+Upload/replace all files and folders in this ZIP in the GitHub repository root. Keep the slides folder and all image files.
+Existing phone number in the source website was preserved. Fixed prices were not invented.
