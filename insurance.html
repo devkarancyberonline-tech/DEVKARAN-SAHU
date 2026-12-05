@@ -99,12 +99,38 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   .contact-line{font-size:clamp(20px,6vw,28px)}
   .contact-line.email{font-size:clamp(14px,4vw,17px)}
 }
-</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="active">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Insurance Facilities</h1><p>Insurance Assistance at Devkaran Cyber Online</p></section><main class="wrap content"><h2>Insurance Facilities Available</h2><div class="cards">
-<article class="card"><img src="family-insurance.jpg" alt="Family insurance"><h3>Health & Family Insurance</h3><p>Assistance with health and family insurance options.</p></article>
-<article class="card"><img src="vehicle-insurance.jpg" alt="Vehicle insurance"><h3>Vehicle Insurance</h3><p>Assistance with vehicle insurance services.</p></article></div>
-
-
-<section class="insurer-directory" aria-labelledby="insurer-directory-heading">
+</style><style>
+/* Modern insurance page refresh */
+:root{--blue:#1746b5;--blue-dark:#102f78;--light:#f2f6fc;--ink:#17233d}
+body{background:#f4f7fc;color:var(--ink);font-family:Inter,Arial,Roboto,sans-serif}
+.header{min-height:68px;padding:10px max(22px,calc((100% - 1200px)/2));background:rgba(12,35,82,.97);box-shadow:0 8px 24px #071b4530;backdrop-filter:blur(12px)}
+.logo{width:46px;height:46px;border:2px solid #ffffff70;padding:2px}
+.brand{font-weight:800;letter-spacing:.2px}.nav{gap:clamp(12px,1.7vw,24px)}.nav a{font-family:inherit;font-size:14px;font-weight:650;opacity:.92}.nav a.active,.nav a:hover{color:#b9d6ff;text-decoration:none}
+.page-hero{position:relative;isolation:isolate;overflow:hidden;padding:64px 20px 58px;border:0;text-align:center;background:radial-gradient(circle at 15% 20%,#ffffff22 0 2px,transparent 3px),radial-gradient(circle at 85% 70%,#ffffff20 0 2px,transparent 3px),linear-gradient(125deg,#10295e 0%,#1746b5 52%,#1687c9 100%);color:#fff}
+.page-hero:after{content:"";position:absolute;z-index:-1;width:340px;height:340px;border:1px solid #ffffff25;border-radius:50%;right:-90px;top:-190px;box-shadow:0 0 0 34px #ffffff0b,0 0 0 70px #ffffff08}
+.page-hero h1{font-family:inherit;font-size:clamp(30px,4vw,48px);font-style:normal;font-weight:850;letter-spacing:-1px;color:#fff;margin:0 0 12px;text-shadow:0 3px 18px #061b4a55}
+.page-hero p{font-size:clamp(15px,2vw,19px);color:#e6f2ff;max-width:720px;margin:auto}
+.content{padding:30px 0 52px}.content>h2{font-family:inherit;font-style:normal;font-size:clamp(23px,3vw,30px);font-weight:800;color:#153979;margin:30px 0 18px}
+.cards{gap:20px}.card{border:1px solid #e1e9f5;border-radius:18px;padding:16px;background:#fff;box-shadow:0 10px 28px #193a7110;transition:transform .22s,box-shadow .22s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px #193a7120}.card img{height:210px;border-radius:12px;background:#f4f7fc}.card h3{font-family:inherit;font-size:19px;color:#1746b5;font-weight:800}
+.insurer-directory{margin:0 0 36px;padding:clamp(18px,3vw,32px);background:linear-gradient(145deg,#fff 0%,#f1f6ff 100%);border:1px solid #dce7f8;border-radius:24px;box-shadow:0 16px 42px #183d7912}
+.insurer-directory h2{font-family:inherit;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.5px;color:#153979;margin:0 0 10px}
+.directory-intro{max-width:900px;color:#52627d;line-height:1.75}
+.insurer-tabs{gap:10px;margin:22px 0 18px;padding:7px;background:#e8effb;border-radius:14px;width:fit-content;max-width:100%}
+.insurer-tab{border:1px solid transparent;background:transparent;color:#29466f;padding:11px 18px;border-radius:10px;font:700 14px inherit;transition:all .2s}.insurer-tab:hover{background:#fff}.insurer-tab.is-active{background:linear-gradient(120deg,#1746b5,#167fc0);color:#fff;box-shadow:0 6px 16px #1746b53b}
+.insurer-panel h3{font-family:inherit;font-size:21px;font-weight:800;color:#183b78;margin:20px 0 14px}
+.insurer-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.insurer-card{min-height:145px;padding:17px 12px;border:1px solid #e1e9f5;border-radius:15px;box-shadow:0 5px 16px #193a7109;gap:9px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.insurer-card:hover{transform:translateY(-4px);border-color:#9dbcf2;box-shadow:0 12px 25px #1746b51a}
+.insurer-card img{width:50px;height:50px;padding:5px;border:1px solid #edf1f8;border-radius:12px;box-shadow:0 3px 8px #132b5010}
+.insurer-card span{font-size:14px;color:#1c2e4c}.insurer-card small{font-weight:700;color:#1766b7}
+.directory-footnote,.directory-note{font-size:13px;color:#61708a}.directory-note{padding:15px 17px;background:#fff;border:1px solid #e2eaf6;border-left:4px solid #2879c7;border-radius:10px}
+.insurance-seo{padding:clamp(18px,3vw,30px);background:#fff;border:1px solid #e1e9f5;border-radius:20px;box-shadow:0 10px 28px #193a710b}.insurance-seo h2{font-family:inherit;font-size:clamp(23px,3vw,30px);font-weight:850;color:#153979}.insurance-seo h3{font-family:inherit;font-weight:800}.insurance-seo-grid article{border:1px solid #e2eaf6;border-radius:13px;background:#f8faff}.insurance-seo-note{padding:12px 14px;background:#f1f6fd;border-radius:10px}
+.note{background:#edf4ff;border:1px solid #d8e6fa;border-left:4px solid #2879c7;border-radius:12px;color:#344765}.cta{background:linear-gradient(120deg,#1746b5,#1682c3);padding:12px 22px;border-radius:999px;font-weight:750;box-shadow:0 7px 18px #1746b533}.cta:hover{background:#102f78;transform:translateY(-1px)}
+.footer{background:#10264f;color:#fff;padding:32px 0 26px}.footer-nav a{background:#1b478a;border:1px solid #ffffff20;border-radius:9px;font-family:inherit;font-weight:650}.footer-nav a:hover{background:#2876bd}.contact-line{border-color:#ffffff20}.contact-line a{color:#c8e1ff}.contact-line.email{font-size:clamp(15px,2vw,22px)}
+@media(max-width:900px){.insurer-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.header{padding:9px 16px}}
+@media(max-width:760px){.page-hero{padding:46px 18px}.insurer-tabs{width:100%;display:grid;grid-template-columns:1fr;gap:6px}.insurer-tab{width:100%;text-align:center}.insurer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer{padding-top:25px}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.insurer-directory{border-radius:17px}.insurer-card{min-height:132px}.card{border-radius:15px}.card img{height:auto;max-height:280px}.footer-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="active">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Insurance Facilities</h1><p>Insurance Assistance at Devkaran Cyber Online</p></section><main class="wrap content"><section class="insurer-directory" aria-labelledby="insurer-directory-heading">
  <h2 id="insurer-directory-heading">Insurance Companies in India</h2>
  <p class="directory-intro">Explore life, health and general insurance providers. Vehicle insurance is offered by eligible general insurers. Select a category and visit the insurer's official website to verify current products, coverage and policy terms.</p>
  <div class="insurer-tabs" role="group" aria-label="Insurance company categories">
@@ -152,7 +178,12 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   panels.forEach(p=>p.classList.toggle('is-active',p.id===tab.dataset.target));
  });});
 })();
-</script>
+</script><h2>Insurance Facilities Available</h2><div class="cards">
+<article class="card"><img src="family-insurance.jpg" alt="Family insurance"><h3>Health & Family Insurance</h3><p>Assistance with health and family insurance options.</p></article>
+<article class="card"><img src="vehicle-insurance.jpg" alt="Vehicle insurance"><h3>Vehicle Insurance</h3><p>Assistance with vehicle insurance services.</p></article></div>
+
+
+
 
 <section class="insurance-seo" lang="hi" aria-labelledby="insurance-seo-heading">
  <h2 id="insurance-seo-heading">इंदौर में बीमा संबंधी जानकारी और सहायता</h2>
