@@ -18,14 +18,14 @@ a{color:inherit}
 .nav::-webkit-scrollbar{display:none}
 .nav a{font-family:Georgia,'Times New Roman',serif;font-size:15px;color:#fff;text-decoration:none}
 .nav a:hover{text-decoration:underline}
-.intro{max-width:1155px;margin:0 auto;padding:40px 0 42px;display:grid;grid-template-columns:168px 1fr;align-items:center;gap:28px;border-top:2px solid var(--blue);margin-top:8px}
+.intro{width:100%;max-width:none;margin:8px auto 0;padding:32px max(20px,calc((100% - 1155px)/2)) 38px;display:grid;grid-template-columns:168px 1fr;align-items:center;gap:28px;border-top:2px solid var(--blue);background:#eee}
 .intro-logo{width:168px;height:170px;object-fit:contain}
 .intro-copy{text-align:center;color:red;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:bold}
 .intro h1{font-size:54px;line-height:1.18;margin:0 0 24px}
 .intro p{font-size:42px;line-height:1.2;margin:0}
 .hero{display:block;width:min(100% - 40px,1155px);height:auto;margin:0 auto 24px;object-fit:contain}
 .wrap{width:min(100% - 40px,1155px);margin:0 auto}
-.section{padding:22px 0 34px;text-align:center}
+.section{padding:26px 0 38px;text-align:center}
 .section h2{font-family:Georgia,'Times New Roman',serif;font-size:30px;font-style:italic;font-weight:bold;text-align:left;margin:0 0 28px;color:#292929}
 .insurance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:center}
 .insurance-grid img{display:block;width:100%;height:405px;object-fit:contain}
@@ -55,11 +55,11 @@ a{color:inherit}
 /* Automatic service image slideshow */
 .slideshow-section{padding:26px 0 34px}
 .slideshow-section h2{font-family:Georgia,'Times New Roman',serif;font-size:30px;font-style:italic;margin:0 0 22px;color:#292929}
-.slideshow{position:relative;background:#f3f3f3;border:1px solid #ddd;overflow:hidden;min-height:260px;display:flex;align-items:center;justify-content:center}
+.slideshow{position:relative;background:#f3f3f3;border:1px solid #ddd;overflow:hidden;min-height:260px;display:flex;align-items:center;justify-content:center;border-radius:2px}
 .slides-track{width:100%;height:560px;position:relative}
 .slide{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .65s ease}
-.slide.active{opacity:1;visibility:visible}
-.slide img{width:100%;height:100%;object-fit:contain;display:block}
+.slide.active{opacity:1;visibility:visible}\n.slide:focus-within{opacity:1;visibility:visible}
+.slide img{width:100%;height:100%;object-fit:contain;display:block;background:#fff}
 .slide-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border:0;border-radius:50%;background:#333b;color:#fff;font-size:22px;cursor:pointer}
 .slide-arrow:hover{background:#2052c9}
 .slide-arrow.prev{left:14px}.slide-arrow.next{right:14px}
@@ -77,14 +77,14 @@ a{color:inherit}
  <a href="#home" aria-label="Home"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a>
  <a class="brand" href="#home">Devkaran Cyber Online</a>
  <nav class="nav" aria-label="Main navigation">
-  <a href="#home">Home</a><a href="#ticket-booking">Tour &amp; Travels</a><a href="#insurance">Insurance</a><a href="#online-works">Our Services</a><a href="#price">Product Price</a><a href="#credit-card">Credit Card Services⌄</a><a href="#contact">Contact Us</a><a href="#contact" aria-label="Search">⌕</a>
+  <a href="#home">Home</a><a href="#ticket-booking">Tour &amp; Travels</a><a href="#insurance">Insurance</a><a href="#service-slideshow">Our Services</a><a href="#price">Product Price</a><a href="#credit-card">Credit Card Services⌄</a><a href="#contact">Contact Us</a><a href="#contact" aria-label="Search">⌕</a>
  </nav>
 </header>
 <section class="intro" aria-label="Welcome">
  <img class="intro-logo" src="dco-logo.png" alt="Devkaran Cyber Online">
  <div class="intro-copy"><h1>Devkaran Cyber Online, Indore</h1><p>All Types Of Online Works Available</p></div>
 </section>
-<img class="hero anchor" id="online-works" src="online-services-banner.png" alt="CSC, MP Online and Devkaran Cyber Online services">
+<img class="hero anchor" id="home-banner" src="online-services-banner.png" alt="CSC, MP Online and Devkaran Cyber Online services">
 <main>
  <div class="wrap">
   <section class="section anchor" id="insurance"><h2>Insurance Facilities Available</h2><div class="insurance-grid"><img src="family-insurance.jpg" alt="Family insurance facilities"><img src="vehicle-insurance.jpg" alt="Vehicle insurance facilities"></div></section>
@@ -95,7 +95,7 @@ a{color:inherit}
   <h2>Our Online Services &amp; Facilities</h2>
   <div class="slideshow" data-slideshow>
    <div class="slides-track">
-    <figure class="slide" aria-hidden="false"><img src="slides/slide-01.webp" alt="Devkaran Cyber Online service image 1: unnamed" loading="eager"></figure>
+    <figure class="slide active" aria-hidden="false"><img src="slides/slide-01.webp" alt="Devkaran Cyber Online service image 1: unnamed" loading="eager"></figure>
     <figure class="slide" aria-hidden="true"><img src="slides/slide-02.webp" alt="Devkaran Cyber Online service image 2: 2026 06 12" loading="lazy"></figure>
     <figure class="slide" aria-hidden="true"><img src="slides/slide-03.webp" alt="Devkaran Cyber Online service image 3: 2026 06 12 (1)" loading="lazy"></figure>
     <figure class="slide" aria-hidden="true"><img src="slides/slide-04.webp" alt="Devkaran Cyber Online service image 4: 2026 06 12 (2)" loading="lazy"></figure>
@@ -127,7 +127,6 @@ a{color:inherit}
    <div class="slide-count" aria-live="polite">1 / 25</div>
   </div>
  </section>
- <section class="service-strip anchor" id="online-works"><img src="online-services-details.jpg" alt="Devkaran Cyber Online services, CSC, MP Online, Aadhaar, PAN and other online services"></section>
  <section class="address-map anchor" id="contact">
   <div class="address">95/1, DASHRATH BAG COLONY,<br>BEHIND<br>VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,<br>NR NANDBAG PULIYA, INDORE, M. P. - 452015</div>
   <iframe class="map" title="Devkaran Cyber Online location on Google Maps" loading="lazy" src="https://www.google.com/maps?q=95%2F1%20Dashrath%20Bag%20Colony%2C%20Nandbag%20Puliya%2C%20Indore%2C%20Madhya%20Pradesh%20452015&output=embed"></iframe>
@@ -142,7 +141,7 @@ a{color:inherit}
   </div>
  </div>
  <nav class="footer-nav" aria-label="Footer navigation">
-  <a href="https://wa.me/919688888462">Query</a><a href="#online-works">Banking</a><a href="#insurance">Insurance</a><a id="credit-card" href="#contact">Credit Card</a><a href="#online-works">Services</a><a id="price" href="#contact">Price</a>
+  <a href="https://wa.me/919688888462">Query</a><a href="#service-slideshow">Banking</a><a href="#insurance">Insurance</a><a id="credit-card" href="#contact">Credit Card</a><a href="#service-slideshow">Services</a><a id="price" href="#contact">Price</a>
  </nav>
 </footer>
 
