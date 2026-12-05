@@ -1,11 +1,11 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tour and travel booking assistance in Indore from Devkaran Cyber Online, including travel ticket booking services.">
-<title>Tour & Travels - Devkaran Cyber Online</title>
+<meta name="description" content="इंदौर में Devkaran Cyber Online द्वारा बस टिकट, ट्रेन टिकट और घरेलू एवं अंतरराष्ट्रीय फ्लाइट बुकिंग सहायता।">
+<title>बस, ट्रेन और फ्लाइट टिकट बुकिंग | Devkaran Cyber Online</title>
 <link rel="canonical" href="https://devkarancyberonline.pages.dev/tour-travels.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Devkaran Cyber Online">
@@ -107,6 +107,48 @@ h2{text-align:center;color:#1749b5}
   .contact-line{font-size:clamp(20px,6vw,28px)}
   .contact-line.email{font-size:clamp(14px,4vw,17px)}
 }
+
+/* Modern travel booking page */
+body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#19345f}
+.header{background:linear-gradient(105deg,#102d63,#2052c9 65%,#1685c5)}
+.hero{background:radial-gradient(circle at 12% 15%,#ffffff30 0 9%,transparent 10%),linear-gradient(120deg,#12336f,#2052c9 62%,#1685c5);color:#fff;padding:58px 18px}
+.hero h1{color:#fff;font-size:clamp(28px,4vw,42px);line-height:1.2}
+.hero p{margin:9px auto;max-width:760px}
+.hero .btn{background:#fff;color:#1746b5;box-shadow:0 8px 22px #071c4933}
+.travel-main{max-width:1180px;padding-top:42px;padding-bottom:48px}
+.travel-intro{text-align:center;max-width:820px;margin:0 auto 28px}
+.travel-intro h2,.booking-process h2,.travel-disclaimer h2{font-size:clamp(23px,3vw,30px);margin:8px 0 12px;color:#173f91}
+.travel-intro p{color:#5b6f8d;font-size:17px}
+.eyebrow,.service-tag{display:inline-block;color:#2052c9;background:#e7efff;border-radius:30px;padding:5px 12px;font-size:13px;font-weight:700}
+.travel-services{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:20px}
+.travel-card{border:1px solid #dce7f8;border-radius:18px;text-align:left;box-shadow:0 10px 28px #173f9110;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.travel-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #173f9120}
+.travel-icon{height:112px;display:flex;align-items:center;justify-content:center;font-size:52px;background:linear-gradient(135deg,#e9f1ff,#d9edff)}
+.bus-icon{background:linear-gradient(135deg,#e9f1ff,#d9eaff)}
+.train-icon{background:linear-gradient(135deg,#e6f5ff,#d8f0fa)}
+.flight-icon{background:linear-gradient(135deg,#e8edff,#e4eaff)}
+.travel-card-body{padding:18px 19px 20px;display:flex;flex-direction:column;flex:1}
+.travel-card h3{font-size:22px;margin:9px 0;color:#173f91}
+.travel-card p{padding:0;color:#526783;margin:6px 0 10px}
+.travel-card ul{padding-left:20px;margin:8px 0 12px;color:#344d70}
+.travel-card li{padding:4px 0}
+.travel-note{background:#f2f6ff;border-left:3px solid #4c7cda;padding:10px 12px!important;border-radius:7px;font-size:13px;margin-top:auto!important}
+.travel-card .btn{align-self:flex-start;margin:12px 0 0;border-radius:9px;background:linear-gradient(110deg,#1746b5,#1685c5);box-shadow:0 5px 12px #2052c933}
+.booking-process{margin-top:42px;padding:28px;background:#fff;border:1px solid #dce7f8;border-radius:18px;box-shadow:0 10px 28px #173f910c}
+.booking-process h2,.travel-disclaimer h2{text-align:left}
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:18px}
+.process-item{background:#f1f6ff;border:1px solid #e0eaff;border-radius:12px;padding:16px}
+.process-item b{color:#1746b5}
+.process-item p{margin:7px 0 0;color:#5b6f8d;font-size:14px}
+.privacy-note{margin:18px 0 0;padding:13px 15px;background:#fff8e8;border-radius:10px;color:#77551b;font-size:14px}
+.travel-disclaimer{margin-top:22px;padding:22px 26px;background:linear-gradient(120deg,#eaf2ff,#f3f9ff);border:1px solid #dce7f8;border-radius:16px}
+.travel-disclaimer p{color:#526783;margin-bottom:0}
+.contact{background:linear-gradient(120deg,#e7efff,#e5f5ff);padding:34px 15px}
+.contact h2{color:#173f91}
+.footer{background:#eaf1fc}
+@media(max-width:900px){.travel-services{grid-template-columns:repeat(2,minmax(0,1fr))}.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hero{padding:40px 15px}.travel-main{padding:28px 14px}.travel-services,.process-grid{grid-template-columns:1fr}.travel-card{max-width:480px;width:100%;margin:0 auto}.booking-process{padding:20px 15px}.travel-disclaimer{padding:19px 16px}.travel-intro p{font-size:15px}}
+
 </style>
 </head>
 <body>
@@ -126,46 +168,95 @@ h2{text-align:center;color:#1749b5}
 </header>
 
 <section class="hero">
-<h1>Tour & Travels Services</h1>
+<h1>बस, ट्रेन और फ्लाइट टिकट बुकिंग</h1>
 <p>आपकी यात्रा को आसान और सुविधाजनक बनाने के लिए</p>
 <p><b>Devkaran Cyber Online, Indore</b></p>
 <a class="btn" href="tel:9688888462">Call Now: 96888 88462</a>
 </section>
 
-<main class="container">
-<h2>Our Travel Booking Services</h2>
-<div class="services">
+<main class="container travel-main">
+<section class="travel-intro">
+  <span class="eyebrow">यात्रा बुकिंग सहायता • इंदौर</span>
+  <h2>आपकी हर यात्रा के लिए टिकट बुकिंग सहायता</h2>
+  <p>बस, ट्रेन और फ्लाइट टिकट की उपलब्धता, किराया और यात्रा विकल्पों की जानकारी प्राप्त करें। अपनी यात्रा की जानकारी भेजें—हम बुकिंग प्रक्रिया में सहायता करेंगे।</p>
+</section>
 
-<div class="card">
-<img src="flight-booking.png" alt="Flight Booking">
-<h3>Flight Ticket Booking</h3>
-<p>Domestic और International Flight Ticket Booking की सुविधा।</p>
-<a class="btn" href="https://wa.me/919688888462">Enquire Now</a>
+<div class="services travel-services">
+  <article class="card travel-card">
+    <div class="travel-icon bus-icon" aria-hidden="true">🚌</div>
+    <div class="travel-card-body">
+      <span class="service-tag">रोड ट्रैवल</span>
+      <h3>बस टिकट बुकिंग</h3>
+      <p>एक शहर से दूसरे शहर के लिए बस विकल्पों की जानकारी और टिकट बुकिंग सहायता।</p>
+      <ul>
+        <li>AC, Non-AC, Sleeper और Seater विकल्प (उपलब्धता अनुसार)</li>
+        <li>ऑपरेटर, बस का समय और बोर्डिंग पॉइंट की जानकारी</li>
+        <li>सीट उपलब्धता, किराया और ड्रॉप पॉइंट की जाँच</li>
+        <li>बुकिंग, टिकट विवरण और यात्रा संबंधी सहायता</li>
+      </ul>
+      <p class="travel-note">बुकिंग से पहले बोर्डिंग पॉइंट, रिपोर्टिंग समय, सामान नियम और कैंसिलेशन शर्तें अवश्य जाँचें।</p>
+      <a class="btn" href="https://wa.me/919688888462?text=मुझे%20बस%20टिकट%20बुकिंग%20की%20जानकारी%20चाहिए">बस टिकट के लिए पूछें</a>
+    </div>
+  </article>
+
+  <article class="card travel-card">
+    <div class="travel-icon train-icon" aria-hidden="true">🚆</div>
+    <div class="travel-card-body">
+      <span class="service-tag">रेल यात्रा</span>
+      <h3>ट्रेन टिकट बुकिंग</h3>
+      <p>भारतीय रेल यात्रा के लिए ट्रेन, क्लास और उपलब्धता की जानकारी तथा टिकट बुकिंग प्रक्रिया में सहायता।</p>
+      <ul>
+        <li>ट्रेन नंबर/नाम, रूट और समय की जानकारी</li>
+        <li>Sleeper, 3AC, 2AC, 1AC और अन्य उपलब्ध क्लास</li>
+        <li>सीट उपलब्धता, वेटिंग लिस्ट और किराया जाँच</li>
+        <li>ई-टिकट, PNR और यात्रा स्थिति समझने में सहायता</li>
+      </ul>
+      <p class="travel-note">ट्रेन टिकट रेलवे/IRCTC के लागू नियमों के अनुसार जारी होते हैं। कन्फर्मेशन, चार्ट और रिफंड रेलवे नियमों पर निर्भर हैं।</p>
+      <a class="btn" href="https://wa.me/919688888462?text=मुझे%20ट्रेन%20टिकट%20बुकिंग%20की%20जानकारी%20चाहिए">ट्रेन टिकट के लिए पूछें</a>
+    </div>
+  </article>
+
+  <article class="card travel-card">
+    <div class="travel-icon flight-icon" aria-hidden="true">✈️</div>
+    <div class="travel-card-body">
+      <span class="service-tag">हवाई यात्रा</span>
+      <h3>फ्लाइट टिकट बुकिंग</h3>
+      <p>भारत के अंदर और विदेश यात्रा के लिए फ्लाइट विकल्पों और टिकट बुकिंग की जानकारी।</p>
+      <ul>
+        <li>Domestic और International फ्लाइट विकल्प</li>
+        <li>एयरलाइन, उड़ान समय, स्टॉप और किराये की तुलना</li>
+        <li>यात्री नाम, यात्रा तिथि और सामान नियम की जाँच</li>
+        <li>ई-टिकट और वेब चेक-इन संबंधी मार्गदर्शन</li>
+      </ul>
+      <p class="travel-note">अंतरराष्ट्रीय यात्रा के लिए वैध पासपोर्ट, वीज़ा और अन्य प्रवेश शर्तें यात्री की जिम्मेदारी हैं। एयरलाइन के नियम अवश्य जाँचें।</p>
+      <a class="btn" href="https://wa.me/919688888462?text=मुझे%20फ्लाइट%20टिकट%20बुकिंग%20की%20जानकारी%20चाहिए">फ्लाइट टिकट के लिए पूछें</a>
+    </div>
+  </article>
 </div>
 
-<div class="card">
-<img src="travel-booking.png" alt="Travel Booking">
-<h3>Travel Booking</h3>
-<p>आपकी यात्रा से जुड़ी बुकिंग और ऑनलाइन सहायता।</p>
-<a class="btn" href="https://wa.me/919688888462">Enquire Now</a>
-</div>
+<section class="booking-process">
+  <h2>बुकिंग के लिए कौन-सी जानकारी दें?</h2>
+  <div class="process-grid">
+    <div class="process-item"><b>1. यात्रा का विवरण</b><p>कहाँ से कहाँ जाना है और यात्रा की तारीख।</p></div>
+    <div class="process-item"><b>2. यात्रियों की संख्या</b><p>वयस्क, बच्चे और आवश्यकतानुसार यात्री विवरण।</p></div>
+    <div class="process-item"><b>3. पसंदीदा विकल्प</b><p>बस/ट्रेन/फ्लाइट, क्लास या सीट और सुविधाएँ।</p></div>
+    <div class="process-item"><b>4. पुष्टि और भुगतान</b><p>किराया, उपलब्धता, नियम और कुल राशि की पुष्टि के बाद ही भुगतान करें।</p></div>
+  </div>
+  <p class="privacy-note"><b>गोपनीयता:</b> टिकट बुकिंग के लिए आवश्यक जानकारी ही साझा करें। OTP, UPI PIN, ATM PIN, CVV या पासवर्ड किसी के साथ साझा न करें।</p>
+</section>
 
-<div class="card">
-<img src="online-ticket-booking.png" alt="Online Ticket Booking">
-<h3>Online Ticket Booking</h3>
-<p>ऑनलाइन टिकट बुकिंग के लिए संपर्क करें।</p>
-<a class="btn" href="https://wa.me/919688888462">Enquire Now</a>
-</div>
-
-</div>
+<section class="travel-disclaimer">
+  <h2>महत्वपूर्ण जानकारी</h2>
+  <p>टिकट का किराया और सीट उपलब्धता समय के साथ बदल सकती है। बुकिंग की अंतिम पुष्टि संबंधित बस ऑपरेटर, रेलवे/IRCTC या एयरलाइन के सिस्टम और नियमों के अनुसार होगी। कैंसिलेशन, रिफंड, बदलाव, सामान और पहचान-पत्र संबंधी शर्तें सेवा प्रदाता के नियमों पर निर्भर करती हैं। Devkaran Cyber Online यात्रा टिकट बुकिंग में सहायता प्रदान करता है; यह किसी रेलवे, एयरलाइन या बस ऑपरेटर का आधिकारिक प्रतिनिधि होने का दावा नहीं करता।</p>
+</section>
 </main>
 
 <section class="contact">
-<h2>Booking & Enquiry</h2>
+<h2>टिकट बुकिंग एवं पूछताछ</h2>
 <p><b>Devkaran Cyber Online</b></p>
-<p>Indore, Madhya Pradesh</p>
+<p>इंदौर, मध्य प्रदेश</p>
 <p>Mobile: 96888 88462</p>
-<a class="btn" href="https://wa.me/919688888462">WhatsApp पर संपर्क करें</a>
+<a class="btn" href="https://wa.me/919688888462">WhatsApp पर टिकट पूछताछ करें</a>
 </section>
 
 <footer class="footer">
