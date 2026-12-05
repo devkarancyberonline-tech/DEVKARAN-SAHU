@@ -1,76 +1,91 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Devkaran Cyber Online, Indore — online services, insurance and ticket booking facilities.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Devkaran Cyber Online | Indore</title>
-  <style>
-    :root{--blue:#1a73e8;--ink:#202124;--muted:#5f6368;--line:#dadce0;--soft:#f8fafd;--max:1120px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;background:#fff;line-height:1.55}
-    .site-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
-    .header-inner{max-width:var(--max);min-height:78px;margin:auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:13px;color:var(--ink);text-decoration:none;font-size:22px;font-weight:500;white-space:nowrap}.brand img{width:54px;height:54px;object-fit:contain;border-radius:50%}
-    nav{display:flex;align-items:center;gap:28px}nav a,.footer a{color:var(--blue);text-decoration:none;font-size:15px}nav a:hover,.footer a:hover{text-decoration:underline}
-    .menu-btn{display:none;background:none;border:0;font-size:28px;color:var(--muted);cursor:pointer}
-    main{max-width:var(--max);margin:auto;padding:0 24px}.hero{text-align:center;padding:32px 0 18px}.hero-banner{width:100%;max-height:330px;object-fit:contain;display:block;margin:0 auto 26px;border-radius:4px}.hero h1{font-size:36px;line-height:1.25;font-weight:400;margin:12px 0;color:#202124}.hero p{font-size:21px;color:#3c4043;margin:8px 0 22px}
-    section.content{padding:24px 0 34px;text-align:center}.content h2,.contact h2{font-size:28px;line-height:1.3;font-weight:400;margin:12px 0 24px}.image-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}.image-grid.single{grid-template-columns:minmax(0,900px);justify-content:center}.photo-card{margin:0;background:#fff}.photo-card img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;border:1px solid #eceff1;border-radius:4px}.photo-card figcaption{font-size:15px;color:var(--muted);padding:8px 4px 0}
-    .contact{padding:32px 0 42px;text-align:center;border-top:1px solid #eee}.contact .address{font-size:16px;color:#3c4043;line-height:1.8;margin:0 auto 20px}.contact-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin:18px 0}.contact-links a{font-size:18px;color:var(--blue);text-decoration:none}.map{max-width:780px;height:280px;margin:22px auto;border:0;width:100%;border-radius:6px}.whatsapp{display:inline-block;background:#188038;color:#fff!important;text-decoration:none;padding:11px 22px;border-radius:5px;margin-top:4px}
-    .footer{border-top:1px solid var(--line);padding:22px 24px 30px;display:flex;justify-content:center;gap:30px;flex-wrap:wrap}.footer a{font-size:15px}
-    @media(max-width:720px){.header-inner{min-height:66px;padding:8px 16px}.brand{font-size:18px;gap:8px}.brand img{width:44px;height:44px}.menu-btn{display:block}nav{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:18px 22px 22px;box-shadow:0 8px 16px #00000014;flex-direction:column;align-items:flex-start;gap:17px}nav.open{display:flex}main{padding:0 16px}.hero{padding-top:20px}.hero-banner{max-height:230px;margin-bottom:20px}.hero h1{font-size:28px}.hero p{font-size:18px}.content h2,.contact h2{font-size:24px}.image-grid{grid-template-columns:1fr;gap:16px}.contact .address{font-size:14px}.contact-links a{font-size:16px}.map{height:230px}.footer{gap:18px;padding-left:12px;padding-right:12px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Devkaran Cyber Online, Indore — online works, insurance and ticket booking facilities.">
+<title>Devkaran Cyber Online</title>
+<style>
+:root{--text:#202124;--muted:#5f6368;--link:#1a73e8;--line:#dadce0;--content:1100px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:#fff;color:var(--text);font-family:Arial,Roboto,sans-serif;line-height:1.5}
+.site-header{height:86px;border-bottom:1px solid var(--line);background:#fff}
+.header-inner{height:100%;max-width:var(--content);margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px}
+.logo{width:54px;height:54px;object-fit:contain;flex:none}
+.site-name{font-size:22px;font-weight:400;color:#202124;text-decoration:none}
+main{max-width:var(--content);margin:0 auto;padding:0 22px}
+.intro{text-align:center;padding:38px 0 46px}
+h1{font-size:34px;font-weight:400;line-height:1.25;margin:0 0 18px}
+.tagline{font-size:21px;font-weight:400;margin:0;color:#3c4043}
+.page-section{text-align:center;padding:20px 0 38px}
+h2{font-size:28px;line-height:1.3;font-weight:400;margin:0 0 25px}
+.image-one{max-width:100%;width:auto;height:auto;max-height:680px;object-fit:contain;display:block;margin:0 auto}
+.image-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;justify-items:center}
+.image-row.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.image-row img{display:block;width:100%;height:auto;object-fit:contain}
+.address-section{text-align:center;padding:30px 0 22px}
+.address{font-size:17px;line-height:1.65;margin:0 auto 22px;max-width:760px}
+.map{display:block;width:min(100%,760px);height:280px;border:0;margin:18px auto 22px}
+.contact-image{display:block;max-width:min(100%,760px);max-height:380px;width:auto;height:auto;object-fit:contain;margin:18px auto}
+.contact-details{font-size:18px;line-height:2;margin:14px 0 26px}
+.contact-details a{color:var(--link);text-decoration:none}
+.page-links{border-top:1px solid var(--line);padding:24px 12px 30px;display:flex;justify-content:center;align-items:center;gap:30px;flex-wrap:wrap}
+.page-links a{font-size:16px;color:var(--link);text-decoration:none}
+.page-links a:hover{text-decoration:underline}
+@media(max-width:700px){.site-header{height:72px}.header-inner{padding:8px 16px;gap:10px}.logo{width:46px;height:46px}.site-name{font-size:19px}main{padding:0 16px}.intro{padding:30px 0 34px}h1{font-size:28px}.tagline{font-size:18px}.page-section{padding:18px 0 30px}h2{font-size:24px;margin-bottom:20px}.image-row,.image-row.three{grid-template-columns:1fr;gap:18px}.image-row img{max-width:100%;max-height:none}.address{font-size:15px}.map{height:230px}.contact-details{font-size:16px}.page-links{gap:18px 24px}}
+</style>
 </head>
-<body>
-<header class="site-header" id="top">
+<body id="top">
+<header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="#top"><img src="dco-logo.png" alt="DCO logo"><span>Devkaran Cyber Online</span></a>
-    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav aria-label="Main navigation">
-      <a href="#online-work">Online Works</a><a href="#insurance">Insurance</a><a href="#ticket-booking">Ticket Booking</a><a href="#contact">Contact</a>
-    </nav>
+    <img class="logo" src="dco-logo.png" alt="DCO Devkaran Cyber Online logo">
+    <a class="site-name" href="#top">Devkaran Cyber Online</a>
   </div>
 </header>
 <main>
-  <section class="hero">
-    <img class="hero-banner" src="online-services-banner.png" alt="Devkaran Cyber Online services banner">
+  <section class="intro">
     <h1>Devkaran Cyber Online, Indore</h1>
-    <p>All Types Of Online Works Available</p>
+    <p class="tagline">All Types Of Online Works Available</p>
   </section>
-  <section class="content" id="online-work">
-    <h2>Online Works Available</h2>
-    <div class="image-grid single">
-      <figure class="photo-card"><img src="online-services-details.jpg" alt="Online services and CSC facilities"><figcaption>Online Services</figcaption></figure>
-    </div>
+
+  <section class="page-section" id="banking">
+    <img class="image-one" src="online-services-details.jpg" alt="Devkaran Cyber Online services and CSC facilities">
   </section>
-  <section class="content" id="insurance">
+
+  <section class="page-section" id="insurance">
     <h2>Insurance Facilities Available</h2>
-    <div class="image-grid">
-      <figure class="photo-card"><img src="family-insurance.jpg" alt="Family insurance information"><figcaption>Family Insurance</figcaption></figure>
-      <figure class="photo-card"><img src="family-insurance.jpg" alt="Vehicle insurance information"><figcaption>Vehicle Insurance</figcaption></figure>
+    <div class="image-row">
+      <img src="family-insurance.jpg" alt="Family Insurance">
+      <img src="vehicle-insurance.jpg" alt="Vehicle Insurance">
     </div>
   </section>
-  <section class="content" id="ticket-booking">
+
+  <section class="page-section" id="ticket-booking">
     <h2>Ticket Booking Facilities Available</h2>
-    <div class="image-grid">
-      <figure class="photo-card"><img src="online-ticket-booking.png" alt="Online ticket booking service"><figcaption>Online Ticket Booking</figcaption></figure>
-      <figure class="photo-card"><img src="flight-booking.png" alt="Bus train and flight booking service"><figcaption>Bus / Train / Flight Booking</figcaption></figure>
+    <div class="image-row three">
+      <img src="online-ticket-booking.png" alt="Online Ticket Booking">
+      <img src="travel-booking.png" alt="Bus Train and Flight Booking">
+      <img src="flight-booking.png" alt="Flight Booking">
     </div>
   </section>
-  <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p class="address">95/1, Dashrath Bag Colony,<br>Near Nandbag Puliya, Indore, Madhya Pradesh – 452015</p>
-    <iframe class="map" title="Map to Devkaran Cyber Online" src="https://www.google.com/maps?q=95%2F1%20Dashrath%20Bag%20Colony%2C%20Indore%2C%20Madhya%20Pradesh%20452015&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    <div class="contact-links"><a href="tel:+919688888462">☎ 96888 88462</a><a href="mailto:devkarancyberonline@gmail.com">✉ devkarancyberonline@gmail.com</a></div>
-    <a class="whatsapp" href="https://wa.me/919688888462" target="_blank" rel="noopener">WhatsApp / Query</a>
+
+  <section class="address-section" id="contact">
+    <p class="address">95/1, DASHRATH BAG COLONY,<br>BEHIND VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,<br>NR NANDBAG PULIYA, INDORE, M. P. - 452015</p>
+    <iframe class="map" title="Map to Devkaran Cyber Online" loading="lazy" src="https://www.google.com/maps?q=95%2F1%20Dashrath%20Bag%20Colony%2C%20Nandbag%20Puliya%2C%20Indore%2C%20Madhya%20Pradesh%20452015&output=embed"></iframe>
+    <img class="contact-image" src="online-services-banner.png" alt="Devkaran Cyber Online contact and service information">
+    <div class="contact-details">
+      <div>📱 <a href="tel:+919688888462">96888 88462</a></div>
+      <div>📧 <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div>
+    </div>
   </section>
 </main>
-<footer class="footer"><a href="#online-work">Banking</a><a href="#insurance">Insurance</a><a href="#ticket-booking">Credit Card</a><a href="#online-work">Services</a><a href="#contact">Price & Contact</a></footer>
-<script>
-  const menuButton=document.querySelector('.menu-btn');
-  const navigation=document.querySelector('nav');
-  menuButton.addEventListener('click',()=>{const isOpen=navigation.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(isOpen));menuButton.setAttribute('aria-label',isOpen?'Close navigation':'Open navigation')});
-  navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navigation.classList.remove('open');menuButton.setAttribute('aria-expanded','false')}));
-</script>
+<footer class="page-links">
+  <a href="#banking">Banking</a>
+  <a href="#insurance">Insurance</a>
+  <a href="#contact">Credit Card</a>
+  <a href="#banking">Services</a>
+  <a href="#contact">Price</a>
+</footer>
 </body>
 </html>
