@@ -1,0 +1,15 @@
+DEVKARAN CYBER ONLINE — WEBSITE UPDATE
+
+अपलोड करने का तरीका:
+1. इस ZIP को अपने कंप्यूटर में Extract करें।
+2. Extract हुए फोल्डर के अंदर की सभी फाइलें और फोल्डर खोलें।
+3. GitHub पर devkarancyberonline-tech / DEVKARAN-SAHU repository खोलें।
+4. Repository की main branch के ROOT में सभी फाइलें और फोल्डर Upload करें।
+5. GitHub जब Replace/Overwrite पूछे, तो पुरानी समान नाम वाली फाइलें Replace करें।
+6. slides नाम का पूरा फोल्डर और उसके अंदर की सभी 25 तस्वीरें जरूर Upload करें।
+7. Commit changes करें। Cloudflare Pages की GitHub integration से deployment अपने-आप शुरू होना चाहिए।
+
+ध्यान दें:
+- ZIP फाइल को सीधे GitHub repository में Upload न करें।
+- index.html को किसी अलग subfolder में न रखें; यह repository के ROOT में होना चाहिए।
+- मौजूदा HTML पेजों के नाम और links बनाए रखे गए हैं।
