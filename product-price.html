@@ -34,6 +34,55 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
 .footer-nav a{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;padding:7px 5px;border-radius:2px;font-family:Georgia,'Times New Roman',serif}
 @media(max-width:900px){.header{padding:8px 14px;flex-wrap:wrap}.nav{order:3;width:100%;margin:0;gap:16px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-main{grid-template-columns:1fr 1fr;gap:18px}.contact-line{font-size:26px}.contact-line.email{font-size:17px}}
 @media(max-width:560px){.brand{font-size:17px}.nav a{font-size:13px}.page-hero h1{font-size:28px}.wrap{width:calc(100% - 28px)}.cards{grid-template-columns:1fr}.card img{height:auto;max-height:360px}.contact-layout{grid-template-columns:1fr}.footer-main{grid-template-columns:1fr;max-width:420px}.contact-line{font-size:28px}.contact-line.email{font-size:17px}.footer-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}}
-</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><nav class="nav" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="active">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Product Price</h1><p>Please contact us for current service charges</p></section><main class="wrap content"><h2>Product & Service Price Enquiry</h2><p>For the latest price, service charge, document requirements and availability, please contact Devkaran Cyber Online directly.</p>
+
+/* Accessible responsive navigation */
+.menu-toggle{display:none;align-items:center;justify-content:center;gap:5px;flex-direction:column;width:42px;height:40px;padding:8px;border:1px solid #ffffff88;border-radius:6px;background:transparent;color:#fff;cursor:pointer;flex:none}
+.menu-toggle span{display:block;width:21px;height:2px;background:#fff;border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:760px){
+ .header{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:8px 12px}
+ .logo{width:38px;height:38px}
+ .brand{font-size:clamp(15px,4.2vw,18px);white-space:normal;line-height:1.2;min-width:0}
+ .menu-toggle{display:inline-flex;margin-left:auto}
+ .nav{display:none!important;order:4;width:100%;margin:0;flex:0 0 100%;flex-direction:column;align-items:stretch;gap:0;overflow:visible;white-space:normal;padding:7px 0 3px}
+ .nav.is-open{display:flex!important}
+ .nav a{display:block;width:100%;padding:11px 12px;font-size:15px;line-height:1.35;border-top:1px solid #ffffff35;text-align:left}
+ .nav a:last-child{border-bottom:1px solid #ffffff35}
+ img{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){.menu-toggle span{transition:none}}
+
+</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="active">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Product Price</h1><p>Please contact us for current service charges</p></section><main class="wrap content"><h2>Product & Service Price Enquiry</h2><p>For the latest price, service charge, document requirements and availability, please contact Devkaran Cyber Online directly.</p>
 <div class="note"><strong>Price information:</strong> Charges may vary according to the service, government portal or provider. We have not published fixed prices here.</div>
-<a class="cta" href="tel:+919688888462">Call 96888 88462</a><a class="cta" href="https://wa.me/919688888462">WhatsApp Enquiry</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer></body></html>
+<a class="cta" href="tel:+919688888462">Call 96888 88462</a><a class="cta" href="https://wa.me/919688888462">WhatsApp Enquiry</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer>
+<script>
+(function(){
+  var button=document.querySelector('.menu-toggle');
+  var nav=document.getElementById('main-navigation');
+  if(!button||!nav)return;
+  function closeMenu(){
+    button.setAttribute('aria-expanded','false');
+    button.setAttribute('aria-label','Open navigation menu');
+    nav.classList.remove('is-open');
+  }
+  button.addEventListener('click',function(){
+    var open=button.getAttribute('aria-expanded')==='true';
+    button.setAttribute('aria-expanded',String(!open));
+    button.setAttribute('aria-label',open?'Open navigation menu':'Close navigation menu');
+    nav.classList.toggle('is-open',!open);
+  });
+  nav.addEventListener('click',function(event){
+    if(event.target.closest('a'))closeMenu();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape')closeMenu();
+  });
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>760)closeMenu();
+  });
+})();
+</script>
+
+</body></html>
