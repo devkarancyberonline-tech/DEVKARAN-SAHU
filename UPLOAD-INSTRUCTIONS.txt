@@ -1,0 +1,1 @@
+Google Sites-style layout update for Devkaran Cyber Online. Extract this ZIP and upload/replace all files in the GitHub repository root. Keep all image files beside index.html. Commit changes, wait for GitHub Pages deployment to succeed, then hard-refresh the website (Ctrl+Shift+R).
