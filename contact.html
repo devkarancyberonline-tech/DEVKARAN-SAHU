@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Contact Us - Devkaran Cyber Online, Indore"><title>Contact Us | Devkaran Cyber Online</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2052c9"><meta name="description" content="Contact Us - Devkaran Cyber Online, Indore"><title>Contact Us | Devkaran Cyber Online</title><style>
 :root{--blue:#2052c9;--blue-dark:#1746b5;--light:#f1f1f1;--ink:#202124}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Roboto,sans-serif;line-height:1.55}
@@ -33,6 +34,64 @@ a{color:inherit}.header{min-height:72px;background:var(--blue);color:#fff;displa
 .footer-nav a{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;padding:7px 5px;border-radius:2px;font-family:Georgia,'Times New Roman',serif}
 @media(max-width:900px){.header{padding:8px 14px;flex-wrap:wrap}.nav{order:3;width:100%;margin:0;gap:16px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-main{grid-template-columns:1fr 1fr;gap:18px}.contact-line{font-size:26px}.contact-line.email{font-size:17px}}
 @media(max-width:560px){.brand{font-size:17px}.nav a{font-size:13px}.page-hero h1{font-size:28px}.wrap{width:calc(100% - 28px)}.cards{grid-template-columns:1fr}.card img{height:auto;max-height:360px}.contact-layout{grid-template-columns:1fr}.footer-main{grid-template-columns:1fr;max-width:420px}.contact-line{font-size:28px}.contact-line.email{font-size:17px}.footer-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}}
-</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><nav class="nav" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="active">Contact Us</a></nav></header><section class="page-hero"><h1>Contact Us</h1><p>Visit Devkaran Cyber Online, Indore</p></section><main class="wrap content"><div class="contact-layout"><div class="address">DEVKARAN CYBER ONLINE<br>95/1, DASHRATH BAG COLONY,<br>BEHIND VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,<br>NR NANDBAG PULIYA, INDORE, M. P. - 452015<br><br><a class="cta" href="https://www.google.com/maps/place/Devkaran+Cyber+Online/@22.7496718,75.8331525,17z/data=!3m1!4b1!4m6!3m5!1s0x396303510125f709:0x2f69bdfd016475fc!8m2!3d22.7496669!4d75.8357274">Open in Google Maps</a></div>
+
+/* Shared responsive navigation polish */
+.header{height:auto;min-height:72px;flex-wrap:nowrap}
+.menu-toggle{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-left:auto;border:1px solid #ffffff70;border-radius:10px;background:#ffffff16;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.menu-toggle:focus-visible,.nav a:focus-visible{outline:3px solid #ffd76a;outline-offset:3px}
+.nav a{padding:8px 2px}
+.nav a.active{font-weight:700}
+@media(max-width:900px){
+ .header{flex-wrap:wrap;padding:8px 16px;gap:10px}
+ .menu-toggle{display:inline-flex}
+ .nav{display:none;order:4;flex:0 0 100%;width:100%;margin:0;padding:8px 0 4px;white-space:normal;overflow:visible;flex-direction:column;align-items:stretch;gap:2px;border-top:1px solid #ffffff45}
+ .nav.is-open{display:flex}
+ .nav a{display:block;padding:10px 12px;border-radius:8px;font-size:16px}
+ .nav a:hover,.nav a.active{background:#ffffff20;text-decoration:none}
+}
+@media(max-width:520px){
+ .header{padding:8px 12px}
+ .logo{width:42px;height:42px}
+ .brand{font-size:18px;white-space:normal;max-width:calc(100% - 110px);line-height:1.2}
+ .menu-toggle{min-width:42px;min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+</style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation menu">☰</button><nav class="nav" id="site-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="active">Contact Us</a></nav></header><section class="page-hero"><h1>Contact Us</h1><p>Visit Devkaran Cyber Online, Indore</p></section><main class="wrap content"><div class="contact-layout"><div class="address">DEVKARAN CYBER ONLINE<br>95/1, DASHRATH BAG COLONY,<br>BEHIND VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,<br>NR NANDBAG PULIYA, INDORE, M. P. - 452015<br><br><a class="cta" href="https://www.google.com/maps/place/Devkaran+Cyber+Online/@22.7496718,75.8331525,17z/data=!3m1!4b1!4m6!3m5!1s0x396303510125f709:0x2f69bdfd016475fc!8m2!3d22.7496669!4d75.8357274">Open in Google Maps</a></div>
 <iframe class="map" title="Devkaran Cyber Online Google Maps location" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Devkaran+Cyber+Online&ll=22.7496669,75.8357274&z=17&output=embed"></iframe></div>
-<h2 style="margin-top:32px">Contact Details</h2><p><strong>Mobile:</strong> <a href="tel:+919688888462">96888 88462</a></p><p><strong>Email:</strong> <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></p><a class="cta" href="https://wa.me/919688888462">WhatsApp Us</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer></body></html>
+<h2 style="margin-top:32px">Contact Details</h2><p><strong>Mobile:</strong> <a href="tel:+919688888462">96888 88462</a></p><p><strong>Email:</strong> <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></p><a class="cta" href="https://wa.me/919688888462">WhatsApp Us</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer>
+<script>
+(() => {
+ const button = document.querySelector('.menu-toggle');
+ const nav = document.querySelector('#site-navigation');
+ if (!button || !nav) return;
+ const closeMenu = () => {
+  nav.classList.remove('is-open');
+  button.setAttribute('aria-expanded','false');
+  button.setAttribute('aria-label','Open navigation menu');
+  button.textContent = '☰';
+ };
+ button.addEventListener('click', () => {
+  const opening = button.getAttribute('aria-expanded') !== 'true';
+  if (opening) {
+   nav.classList.add('is-open');
+   button.setAttribute('aria-expanded','true');
+   button.setAttribute('aria-label','Close navigation menu');
+   button.textContent = '×';
+  } else closeMenu();
+ });
+ nav.addEventListener('click', event => {
+  if (event.target.closest('a')) closeMenu();
+ });
+ document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeMenu();
+ });
+ window.addEventListener('resize', () => {
+  if (window.innerWidth > 900) closeMenu();
+ });
+})();
+</script>
+
+</body></html>
