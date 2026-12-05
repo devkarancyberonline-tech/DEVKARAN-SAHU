@@ -145,6 +145,12 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
 .footer-shop-photo img{display:block;width:100%;height:220px;object-fit:contain;background:#101a2d}
 .footer .footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important;align-items:center}
 @media(max-width:760px){.footer .footer-main{grid-template-columns:1fr!important;gap:16px!important}.footer-shop-photo{max-width:100%;width:min(100%,420px)}.footer-shop-photo img{height:auto;max-height:320px}}
+
+/* Keep the business name white on every page and every link state */
+.header .brand,.header .brand:link,.header .brand:visited,.header .brand:hover,.header .brand:active{
+ color:#fff!important;
+ text-decoration:none!important;
+}
 </style>
 </head><body><header class="header">
 <a href="index.html" aria-label="होम पेज"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a>
