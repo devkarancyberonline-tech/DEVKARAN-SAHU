@@ -1,1 +1,10 @@
-Google Sites-style layout update for Devkaran Cyber Online. Extract this ZIP and upload/replace all files in the GitHub repository root. Keep all image files beside index.html. Commit changes, wait for GitHub Pages deployment to succeed, then hard-refresh the website (Ctrl+Shift+R).
+DEVKARAN CYBER ONLINE - AUTOMATIC SLIDESHOW UPDATE
+
+1. Extract this ZIP on your computer.
+2. In GitHub repository DEVKARAN-SAHU, upload/replace index.html.
+3. Upload the complete slides folder too (all slide-XX.webp files).
+4. Keep existing website image files in the repository root.
+5. Commit changes. Cloudflare Pages will deploy automatically.
+6. Open https://devkarancyberonline.pages.dev/ and refresh.
+
+The slideshow contains all 25 images from your Downloads.rar archive. It changes automatically every 4 seconds. Previous/next arrows and dots are also available.
