@@ -158,6 +158,58 @@ a{color:inherit}
 .seo-services .seo-note{margin:16px 0 0;font-size:14px;color:#555}
 @media(max-width:760px){.seo-services{width:calc(100% - 28px);padding:20px 16px;margin:20px auto 8px}.seo-services h2{font-size:24px}.seo-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.seo-service-grid a{padding:11px;font-size:14px}}
 @media(max-width:420px){.seo-service-grid{grid-template-columns:1fr}}
+
+/* Homepage visual redesign */
+body{background:linear-gradient(180deg,#f4f8ff 0%,#fff 38%,#f6f9ff 100%)}
+.header{background:linear-gradient(105deg,#102d67,#2052c9 58%,#147eb9);box-shadow:0 5px 20px #102d6730}
+.intro{position:relative;isolation:isolate;overflow:hidden;grid-template-columns:150px 1fr;gap:30px;margin:0;padding:38px max(20px,calc((100% - 1155px)/2));border:0;background:radial-gradient(circle at 8% 20%,#ffffff26 0 9%,transparent 26%),radial-gradient(circle at 92% 80%,#9ed5ff38 0 12%,transparent 30%),linear-gradient(120deg,#102d67,#2052c9 58%,#1685c5);box-shadow:0 12px 32px #123b8124}
+.intro:after{content:"";position:absolute;z-index:-1;width:360px;height:360px;border:1px solid #ffffff25;border-radius:50%;right:-130px;top:-200px}
+.intro-logo{width:150px;height:150px;padding:8px;background:#fff;border:4px solid #ffffffaa;border-radius:50%;box-shadow:0 10px 28px #001c4c55}
+.intro-copy{color:#fff;text-shadow:0 3px 12px #001b4b66}
+.intro h1{font-size:clamp(30px,4.5vw,52px);margin:0 0 12px}
+.intro p{font-size:clamp(20px,3vw,34px);font-weight:600}
+.hero{width:min(100% - 40px,1155px);max-height:420px;object-fit:contain;margin:24px auto 10px;padding:10px;background:#fff;border:1px solid #e0e9fb;border-radius:18px;box-shadow:0 14px 36px #17366f18}
+.quick-services{padding:34px 0 18px}
+.quick-heading{text-align:center;margin:0 0 22px}
+.quick-heading>span{display:inline-block;color:#2052c9;background:#e7efff;padding:6px 13px;border-radius:30px;font-size:13px;font-weight:700;letter-spacing:.2px}
+.quick-heading h2{font-size:32px;color:#17366f;margin:10px 0 5px;font-family:Georgia,'Times New Roman',serif}
+.quick-heading p{margin:0;color:#60708a}
+.quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.quick-card{display:flex;min-height:172px;flex-direction:column;align-items:flex-start;padding:20px;border:1px solid #e0e9fb;border-radius:16px;background:linear-gradient(145deg,#fff,#f5f8ff);box-shadow:0 8px 22px #17366f0c;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.quick-card:hover{transform:translateY(-4px);border-color:#aac4f7;box-shadow:0 14px 28px #17366f1a}
+.quick-icon{display:grid;place-items:center;width:42px;height:42px;margin-bottom:12px;border-radius:12px;background:linear-gradient(135deg,#2052c9,#1685c5);color:#fff;font-size:23px;font-weight:700}
+.quick-card strong{font-size:18px;color:#17366f}
+.quick-card small{margin:4px 0 12px;color:#65748c;font-size:13px}
+.quick-card b{margin-top:auto;color:#2052c9;font-size:13px}
+.section{padding:32px 0 40px}
+.section h2{color:#17366f;font-style:normal;border-left:5px solid #2052c9;padding-left:14px;margin-bottom:22px}
+.insurance-grid{gap:18px}
+.insurance-grid img,.ticket-grid img{padding:10px;background:#fff;border:1px solid #e3eaf7;border-radius:16px;box-shadow:0 9px 24px #17366f12;transition:transform .2s ease,box-shadow .2s ease}
+.insurance-grid img:hover,.ticket-grid img:hover{transform:translateY(-3px);box-shadow:0 14px 30px #17366f20}
+.ticket-grid{gap:18px}
+.slideshow-section{padding:32px 0 42px}
+.slideshow-section h2{font-size:30px;color:#17366f;font-style:normal;border-left:5px solid #2052c9;padding-left:14px}
+.slideshow{border:1px solid #dce7fa;border-radius:18px;background:linear-gradient(145deg,#eaf2ff,#fff);box-shadow:0 12px 30px #17366f14}
+.slides-track{height:480px}
+.slide img{width:calc(100% - 28px);height:calc(100% - 20px);object-fit:contain;border-radius:12px}
+.slide-arrow{background:#17366fcc;box-shadow:0 5px 14px #001b4b33}
+.slide-arrow:hover{background:#2052c9}
+.slide-dot{background:#b8c7df}
+.slide-dot.active{background:#2052c9}
+.slide-count{background:#17366fdd}
+.address-map{padding:24px;border:1px solid #e0e9fb;border-radius:18px;background:#fff;box-shadow:0 10px 28px #17366f10}
+.address{color:#17366f}
+.map{border-radius:14px;border:1px solid #dce7fa}
+.seo-services{background:linear-gradient(145deg,#fff,#f2f6ff);border:1px solid #dce7fa;border-radius:18px;box-shadow:0 8px 24px #17366f0c}
+.seo-services h2{font-style:normal}
+.footer{background:linear-gradient(120deg,#e3edff,#f5f8ff 55%,#e7f5ff);border-top:1px solid #d9e5f8}
+.footer-nav{gap:14px}
+.footer-nav a{border-radius:9px;padding:9px 8px;box-shadow:0 5px 14px #1746b522;transition:transform .2s ease,box-shadow .2s ease}
+.footer-nav a:hover{transform:translateY(-2px);box-shadow:0 8px 18px #1746b533}
+@media(max-width:760px){.intro{grid-template-columns:82px 1fr;gap:14px;padding:25px 16px}.intro-logo{width:82px;height:82px;padding:5px}.intro h1{font-size:clamp(22px,5.5vw,30px)}.intro p{font-size:clamp(16px,4vw,22px)}.hero{width:calc(100% - 24px);margin:14px auto 4px;padding:6px;border-radius:13px}.quick-services{padding:24px 0 8px}.quick-heading h2{font-size:26px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.quick-card{min-height:160px;padding:15px;border-radius:13px}.quick-card strong{font-size:16px}.slides-track{height:390px}.slide img{width:calc(100% - 12px);height:calc(100% - 14px)}.section{padding:24px 0 30px}.section h2,.slideshow-section h2{font-size:24px}.address-map{padding:16px;border-radius:14px}}
+@media(max-width:520px){.intro{grid-template-columns:62px 1fr;padding:20px 12px}.intro-logo{width:62px;height:62px}.intro h1{font-size:20px}.intro p{font-size:15px}.quick-grid{grid-template-columns:1fr}.quick-card{min-height:0}.quick-card small{margin-bottom:8px}.slides-track{height:330px}.slideshow-section{padding:24px 0 30px}}
+@media(prefers-reduced-motion:reduce){.quick-card,.insurance-grid img,.ticket-grid img,.footer-nav a{transition:none}}
+
 </style>
 
 <script type="application/ld+json">
@@ -195,25 +247,18 @@ a{color:inherit}
 </section>
 <img class="hero anchor" id="home-banner" src="online-services-banner.png" alt="CSC, MP Online and Devkaran Cyber Online services">
 <main>
-
- <section class="seo-services" id="local-seo-services" aria-labelledby="local-seo-heading">
-  <h2 id="local-seo-heading">Online Services in Indore at Devkaran Cyber Online</h2>
-  <p>Devkaran Cyber Online provides convenient assistance for a range of digital and online services in Indore, Madhya Pradesh. Visit us for MP Online and CSC-related services, Aadhaar and PAN card assistance, Ayushman Card support, insurance services, banking assistance and ticket booking enquiries.</p>
-  <div class="seo-service-grid">
-   <a href="services.html">MP Online &amp; CSC Services</a>
-   <a href="services.html">Aadhaar &amp; PAN Card Assistance</a>
-   <a href="services.html">Ayushman Card Assistance</a>
-   <a href="insurance.html">Insurance Services</a>
-   <a href="banking.html">Banking Services</a>
-   <a href="tour-travels.html">Bus, Train &amp; Flight Ticket Booking</a>
+ 
+ <section class="quick-services wrap" aria-labelledby="quick-services-title">
+  <div class="quick-heading"><span>आपकी सुविधा, हमारी प्राथमिकता</span><h2 id="quick-services-title">हमारी प्रमुख सेवाएँ</h2><p>एक ही स्थान पर कई ऑनलाइन सेवाओं की जानकारी और सहायता।</p></div>
+  <div class="quick-grid">
+   <a class="quick-card" href="services.html"><span class="quick-icon">⌘</span><strong>MP Online &amp; CSC</strong><small>ऑनलाइन आवेदन एवं नागरिक सेवाएँ</small><b>सेवाएँ देखें →</b></a>
+   <a class="quick-card" href="services.html"><span class="quick-icon">▣</span><strong>आधार एवं PAN</strong><small>कार्ड संबंधी सहायता और जानकारी</small><b>सेवाएँ देखें →</b></a>
+   <a class="quick-card" href="services.html"><span class="quick-icon">✚</span><strong>आयुष्मान एवं ई-श्रम</strong><small>योजना संबंधी सहायता</small><b>सेवाएँ देखें →</b></a>
+   <a class="quick-card" href="insurance.html"><span class="quick-icon">♡</span><strong>सभी प्रकार के बीमा</strong><small>हेल्थ, लाइफ, वाहन एवं जनरल</small><b>जानकारी देखें →</b></a>
+   <a class="quick-card" href="banking.html"><span class="quick-icon">▤</span><strong>बैंकिंग सेवाएँ</strong><small>बैंक एवं खाते संबंधी जानकारी</small><b>जानकारी देखें →</b></a>
+   <a class="quick-card" href="tour-travels.html"><span class="quick-icon">✈</span><strong>टिकट बुकिंग</strong><small>बस, ट्रेन एवं फ्लाइट पूछताछ</small><b>जानकारी देखें →</b></a>
   </div>
-  <p class="seo-note">For service details, availability, required documents and applicable charges, please contact Devkaran Cyber Online.</p>
  </section>
- <div class="wrap">
-  <section class="section anchor" id="insurance"><h2>Insurance Facilities Available</h2><div class="insurance-grid"><img src="family-insurance.jpg" alt="Family insurance facilities"><img src="vehicle-insurance.jpg" alt="Vehicle insurance facilities"></div></section>
-  <section class="section anchor" id="ticket-booking"><h2>Ticket Booking Facilities Available</h2><div class="ticket-grid"><img src="online-ticket-booking.png" alt="Online ticket booking"><img src="travel-booking.png" alt="Bus, train and flight booking"><img src="flight-booking.png" alt="Flight booking"></div></section>
- </div>
-
  <section class="slideshow-section wrap" id="service-slideshow" aria-label="Devkaran Cyber Online service gallery">
   <h2>Our Online Services &amp; Facilities</h2>
   <div class="slideshow" data-slideshow>
@@ -249,6 +294,27 @@ a{color:inherit}
    <div class="slide-dots" aria-label="Choose a slide"></div>
    <div class="slide-count" aria-live="polite">1 / 25</div>
   </div>
+ </section>
+
+
+ <div class="wrap">
+  <section class="section anchor" id="insurance"><h2>Insurance Facilities Available</h2><div class="insurance-grid"><img src="family-insurance.jpg" alt="Family insurance facilities"><img src="vehicle-insurance.jpg" alt="Vehicle insurance facilities"></div></section>
+  <section class="section anchor" id="ticket-booking"><h2>Ticket Booking Facilities Available</h2><div class="ticket-grid"><img src="online-ticket-booking.png" alt="Online ticket booking"><img src="travel-booking.png" alt="Bus, train and flight booking"><img src="flight-booking.png" alt="Flight booking"></div></section>
+ </div>
+
+
+ <section class="seo-services" id="local-seo-services" aria-labelledby="local-seo-heading">
+  <h2 id="local-seo-heading">Online Services in Indore at Devkaran Cyber Online</h2>
+  <p>Devkaran Cyber Online provides convenient assistance for a range of digital and online services in Indore, Madhya Pradesh. Visit us for MP Online and CSC-related services, Aadhaar and PAN card assistance, Ayushman Card support, insurance services, banking assistance and ticket booking enquiries.</p>
+  <div class="seo-service-grid">
+   <a href="services.html">MP Online &amp; CSC Services</a>
+   <a href="services.html">Aadhaar &amp; PAN Card Assistance</a>
+   <a href="services.html">Ayushman Card Assistance</a>
+   <a href="insurance.html">Insurance Services</a>
+   <a href="banking.html">Banking Services</a>
+   <a href="tour-travels.html">Bus, Train &amp; Flight Ticket Booking</a>
+  </div>
+  <p class="seo-note">For service details, availability, required documents and applicable charges, please contact Devkaran Cyber Online.</p>
  </section>
  <section class="address-map anchor" id="contact">
   <div class="address">95/1, DASHRATH BAG COLONY,<br>BEHIND<br>VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,<br>NR NANDBAG PULIYA, INDORE, M. P. - 452015</div>
