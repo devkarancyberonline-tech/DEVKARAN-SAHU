@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Devkaran Cyber Online, Indore — online services, insurance and ticket booking.">
+<meta name="theme-color" content="#2052c9">
+<meta name="description" content="Devkaran Cyber Online, Indore — online services, PAN and Aadhaar assistance, insurance, banking and bus, train and flight ticket booking.">
 <title>Devkaran Cyber Online | Indore</title>
 <style>
 :root{--blue:#2052c9;--blue-dark:#1746b5;--light:#f1f1f1;--ink:#202124}
@@ -70,13 +71,76 @@ a{color:inherit}
 @media(max-width:760px){.slideshow-section{padding:18px 0 26px}.slideshow-section h2{font-size:25px}.slides-track{height:440px}.slide-arrow{width:38px;height:38px;font-size:18px}.slide-arrow.prev{left:8px}.slide-arrow.next{right:8px}.slide-dots{gap:6px;bottom:10px;padding:0 55px}.slide-dot{width:8px;height:8px}}
 @media(max-width:520px){.slides-track{height:390px}.slideshow{min-height:220px}}
 
+
+/* Shared responsive navigation polish */
+.header{height:auto;min-height:72px;flex-wrap:nowrap}
+.menu-toggle{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-left:auto;border:1px solid #ffffff70;border-radius:10px;background:#ffffff16;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.menu-toggle:focus-visible,.nav a:focus-visible{outline:3px solid #ffd76a;outline-offset:3px}
+.nav a{padding:8px 2px}
+.nav a.active{font-weight:700}
+@media(max-width:900px){
+ .header{flex-wrap:wrap;padding:8px 16px;gap:10px}
+ .menu-toggle{display:inline-flex}
+ .nav{display:none;order:4;flex:0 0 100%;width:100%;margin:0;padding:8px 0 4px;white-space:normal;overflow:visible;flex-direction:column;align-items:stretch;gap:2px;border-top:1px solid #ffffff45}
+ .nav.is-open{display:flex}
+ .nav a{display:block;padding:10px 12px;border-radius:8px;font-size:16px}
+ .nav a:hover,.nav a.active{background:#ffffff20;text-decoration:none}
+}
+@media(max-width:520px){
+ .header{padding:8px 12px}
+ .logo{width:42px;height:42px}
+ .brand{font-size:18px;white-space:normal;max-width:calc(100% - 110px);line-height:1.2}
+ .menu-toggle{min-width:42px;min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+/* Home page visual hierarchy */
+.intro{padding-top:34px;padding-bottom:36px;gap:28px}
+.intro-logo{width:180px;height:180px}
+.intro h1{font-size:clamp(30px,3.5vw,48px);line-height:1.16;margin-bottom:16px}
+.intro p{font-size:clamp(22px,2.35vw,34px);line-height:1.25}
+.hero{margin-top:24px;border-radius:14px}
+.section h2{font-size:clamp(26px,2.5vw,34px)}
+.slideshow-section h2{font-size:clamp(25px,2.4vw,32px)}
+.slideshow{border-radius:14px;box-shadow:0 8px 24px #152b4b12}
+.slides-track{height:460px}
+.contact-line{font-size:clamp(25px,3vw,42px)}
+.contact-line.email{font-size:clamp(16px,1.7vw,24px)}
+.footer-nav a{padding:10px 12px;border-radius:8px;font-family:Arial,Roboto,sans-serif;font-weight:600;transition:background .2s ease,transform .2s ease}
+.footer-nav a:hover{transform:translateY(-2px)}
+@media(max-width:900px){
+ .intro{grid-template-columns:130px 1fr;padding:28px 20px;gap:20px}
+ .intro-logo{width:130px;height:130px}
+ .intro h1{font-size:clamp(28px,4vw,38px)}
+ .intro p{font-size:clamp(20px,2.8vw,27px)}
+ .slides-track{height:400px}
+}
+@media(max-width:760px){
+ .intro{grid-template-columns:90px 1fr;padding:22px 14px;gap:12px}
+ .intro-logo{width:90px;height:96px}
+ .intro h1{font-size:25px}
+ .intro p{font-size:19px}
+ .slides-track{height:340px}
+}
+@media(max-width:520px){
+ .intro{grid-template-columns:68px 1fr}
+ .intro-logo{width:68px;height:74px}
+ .intro h1{font-size:21px}
+ .intro p{font-size:16px}
+ .hero{width:calc(100% - 24px);margin:14px auto 18px}
+ .slides-track{height:280px}
+ .footer-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 </style>
 </head>
 <body id="home">
 <header class="header">
  <a href="#home" aria-label="Home"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a>
  <a class="brand" href="#home">Devkaran Cyber Online</a>
- <nav class="nav" aria-label="Main navigation">
+ <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation menu">☰</button>
+ <nav class="nav" id="site-navigation" aria-label="Main navigation">
   <a href="index.html">Home</a><a href="tour-travels.html">Tour &amp; Travels</a><a href="insurance.html">Insurance</a><a href="services.html">Our Services</a><a href="product-price.html">Product Price</a><a href="credit-card.html">Credit Card Services⌄</a><a href="contact.html">Contact Us</a>
  </nav>
 </header>
@@ -192,5 +256,38 @@ a{color:inherit}
  show(0); start();
 })();
 </script>
+
+<script>
+(() => {
+ const button = document.querySelector('.menu-toggle');
+ const nav = document.querySelector('#site-navigation');
+ if (!button || !nav) return;
+ const closeMenu = () => {
+  nav.classList.remove('is-open');
+  button.setAttribute('aria-expanded','false');
+  button.setAttribute('aria-label','Open navigation menu');
+  button.textContent = '☰';
+ };
+ button.addEventListener('click', () => {
+  const opening = button.getAttribute('aria-expanded') !== 'true';
+  if (opening) {
+   nav.classList.add('is-open');
+   button.setAttribute('aria-expanded','true');
+   button.setAttribute('aria-label','Close navigation menu');
+   button.textContent = '×';
+  } else closeMenu();
+ });
+ nav.addEventListener('click', event => {
+  if (event.target.closest('a')) closeMenu();
+ });
+ document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeMenu();
+ });
+ window.addEventListener('resize', () => {
+  if (window.innerWidth > 900) closeMenu();
+ });
+})();
+</script>
+
 </body>
 </html>
