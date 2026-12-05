@@ -54,6 +54,15 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
 }
 @media(prefers-reduced-motion:reduce){.menu-toggle span{transition:none}}
 
+
+/* High-priority mobile menu rules */
+@media screen and (max-width:760px){
+  header.header > button.menu-toggle{display:flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:25;margin-left:auto;order:2}
+  header.header > nav#main-navigation{display:none!important;order:3;flex:0 0 100%;width:100%;height:auto;max-height:none;overflow:visible;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:7px 0 3px;white-space:normal}
+  header.header > nav#main-navigation.is-open{display:flex!important}
+  header.header > nav#main-navigation a{display:block;width:100%;padding:11px 12px;border-top:1px solid #ffffff55;font-size:15px;line-height:1.35;text-align:left}
+}
+
 </style></head><body><header class="header"><a href="index.html"><img class="logo" src="dco-logo.png" alt="Devkaran Cyber Online logo"></a><a class="brand" href="index.html">Devkaran Cyber Online</a><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="tour-travels.html" class="">Tour &amp; Travels</a><a href="insurance.html" class="">Insurance</a><a href="services.html" class="">Our Services</a><a href="product-price.html" class="active">Product Price</a><a href="credit-card.html" class="">Credit Card Services⌄</a><a href="contact.html" class="">Contact Us</a></nav></header><section class="page-hero"><h1>Product Price</h1><p>Please contact us for current service charges</p></section><main class="wrap content"><h2>Product & Service Price Enquiry</h2><p>For the latest price, service charge, document requirements and availability, please contact Devkaran Cyber Online directly.</p>
 <div class="note"><strong>Price information:</strong> Charges may vary according to the service, government portal or provider. We have not published fixed prices here.</div>
 <a class="cta" href="tel:+919688888462">Call 96888 88462</a><a class="cta" href="https://wa.me/919688888462">WhatsApp Enquiry</a></main><footer class="footer"><div class="footer-main"><img class="contact-banner" src="online-services-details.jpg" alt="Devkaran Cyber Online contact banner"><div><div class="contact-line">📱 <a href="tel:+919688888462">96888 88462</a></div><div class="contact-line email">✉ <a href="mailto:devkarancyberonline@gmail.com">devkarancyberonline@gmail.com</a></div></div></div><nav class="footer-nav"><a href="https://wa.me/919688888462">Query</a><a href="banking.html">Banking</a><a href="insurance.html">Insurance</a><a href="credit-card.html">Credit Card</a><a href="services.html">Services</a><a href="product-price.html">Price</a></nav></footer>
