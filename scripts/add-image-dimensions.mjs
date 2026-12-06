@@ -22,8 +22,8 @@ for (const file of htmlFiles) {
       const meta = await sharp(imagePath).metadata();
       if (!meta.width || !meta.height) { skipped++; continue; }
       let replacement = tag;
-      if (!/\bwidth=["']\d+["']/i.test(replacement)) replacement = replacement.replace(/\s*\/?>$/, (ending) => \` width="\${meta.width}"\${ending}\`);
-      if (!/\bheight=["']\d+["']/i.test(replacement)) replacement = replacement.replace(/\s*\/?>$/, (ending) => \` height="\${meta.height}"\${ending}\`);
+      if (!/\bwidth=["']\d+["']/i.test(replacement)) replacement = replacement.replace(/\s*\/?>$/, (ending) => " width=\"" + meta.width + "\"" + ending);
+      if (!/\bheight=["']\d+["']/i.test(replacement)) replacement = replacement.replace(/\s*\/?>$/, (ending) => " height=\"" + meta.height + "\"" + ending);
       html = html.replace(tag, replacement);
       updated++;
     } catch { skipped++; }
