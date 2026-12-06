@@ -75,6 +75,42 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
   header.header > nav#main-navigation a{display:block;width:100%;padding:11px 12px;border-top:1px solid #ffffff55;font-size:15px;line-height:1.35;text-align:left}
 }
 
+
+/* Refined Services page intro: distinct from the service catalogue heading */
+.page-hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ padding:54px 20px 48px;
+ border:0;text-align:center;color:#fff;
+ background:radial-gradient(ellipse at 12% 12%,rgba(92,171,255,.38),transparent 34%),
+            radial-gradient(ellipse at 88% 88%,rgba(54,211,190,.20),transparent 30%),
+            linear-gradient(125deg,#102653 0%,#1746a5 52%,#246ed0 100%);
+}
+.page-hero:before,.page-hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.13);border-radius:50%;pointer-events:none}
+.page-hero:before{width:310px;height:310px;right:-105px;top:-205px;box-shadow:0 0 0 24px rgba(255,255,255,.035),0 0 0 52px rgba(255,255,255,.025)}
+.page-hero:after{width:230px;height:230px;left:-125px;bottom:-175px;box-shadow:0 0 0 22px rgba(255,255,255,.035)}
+.hero-inner{width:min(100%,850px);margin:0 auto}
+.hero-kicker{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.10);color:#e7f1ff;font-size:11px;font-weight:800;letter-spacing:1.35px;backdrop-filter:blur(8px)}
+.hero-kicker i{font-style:normal;color:#79e2d1}
+.page-hero h1{margin:17px 0 9px;color:#fff;font-family:Arial,Roboto,sans-serif;font-size:clamp(29px,5vw,43px);font-style:normal;font-weight:800;letter-spacing:-.6px;line-height:1.22;text-shadow:0 3px 18px rgba(0,0,0,.16)}
+.page-hero p{max-width:650px;margin:0 auto;color:#e4edff;font-size:clamp(14px,2vw,17px);line-height:1.7}
+.hero-points{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:23px}
+.hero-points span{padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.19);color:#f4f8ff;font-size:12px;font-weight:600}
+.services-showcase{margin-top:30px}
+.showcase-heading{position:relative;max-width:800px;margin:0 auto 25px;padding:0 12px 18px}
+.showcase-heading:after{content:"";display:block;width:66px;height:3px;margin:16px auto 0;border-radius:10px;background:linear-gradient(90deg,#2052c9,#47c8b5)}
+.showcase-heading .eyebrow{background:#edf3ff;color:#2453ae;letter-spacing:1.05px}
+.showcase-heading h2{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.35px;margin:11px 0 7px}
+.showcase-heading p{font-size:14px}
+.showcase-heading .service-identity-note{max-width:760px}
+@media(max-width:560px){
+ .page-hero{padding:38px 16px 34px}
+ .page-hero h1{font-size:clamp(27px,7.4vw,34px);margin-top:14px}
+ .hero-points{gap:7px;margin-top:18px}
+ .hero-points span{font-size:11px;padding:6px 10px}
+ .services-showcase{margin-top:24px}
+ .showcase-heading{margin-bottom:19px;padding-bottom:15px}
+}
+
 </style>
 <script type="application/ld+json">
 {
@@ -581,7 +617,7 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
       <a href="inquiry.html">Enquiry</a>
       <a href="contact.html">Contact Us</a>
     </nav>
-</header><section class="page-hero"><h1>हमारी ऑनलाइन सेवाएँ एवं सुविधाएँ</h1><p>विभिन्न प्रकार के ऑनलाइन कार्यों के लिए सहायता उपलब्ध</p></section><main class="wrap content"><section class="services-showcase" aria-labelledby="services-catalog-title">
+</header><section class="page-hero"><div class="hero-inner"><span class="hero-kicker">DEVKARAN CYBER ONLINE <i>•</i> INDORE</span><h1>ऑनलाइन काम, अब एक ही जगह</h1><p>सरकारी पोर्टल, दस्तावेज़ और डिजिटल सेवाओं में आसान सहायता</p><div class="hero-points" aria-label="सेवा के प्रकार"><span>सरकारी सेवाएँ</span><span>डिजिटल सहायता</span><span>दस्तावेज़ एवं आवेदन</span></div></div></section><main class="wrap content"><section class="services-showcase" aria-labelledby="services-catalog-title">
  <div class="showcase-heading"><span class="eyebrow">DEVKARAN CYBER ONLINE • INDORE</span><h2 id="services-catalog-title">हमारी प्रमुख ऑनलाइन सेवाएँ</h2><p>सेवा का नाम, उसका उपयोग और उपलब्ध सहायता एक ही जगह आसानी से पहचानें।</p><p class="service-identity-note">हर सेवा के साथ उसका पहचानने योग्य चित्र-चिह्न दिया गया है। ये चित्र केवल सेवा पहचानने में मदद करते हैं; सरकारी विभागों के आधिकारिक लोगो नहीं हैं।</p></div>
  <div class="service-cards">
   <article class="service-card" id="service-mponline"><div class="service-symbol blue" aria-hidden="true">🖥️</div><div class="service-card-body"><span class="service-tag">सरकारी ऑनलाइन पोर्टल</span><h3>एमपी ऑनलाइन</h3><p>मध्य प्रदेश की उपलब्ध ऑनलाइन सेवाओं, आवेदन फॉर्म, प्रमाण-पत्र और विभागीय प्रक्रियाओं की जानकारी व आवेदन भरने में सहायता।</p><small>आवश्यक दस्तावेज़: सेवा के अनुसार पहचान, पता, शैक्षणिक या अन्य प्रमाण।</small></div></article>
