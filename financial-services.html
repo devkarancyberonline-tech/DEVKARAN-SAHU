@@ -267,7 +267,7 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
   <div class="bank-tools">
     <input id="bankSearch" type="search" placeholder="बैंक का नाम खोजें..." aria-label="बैंक खोजें">
     <select id="bankCategory" aria-label="बैंक श्रेणी चुनें">
-      <option value="all">सभी बैंक श्रेणियाँ</option><option value="public">सरकारी बैंक</option><option value="private">प्राइवेट बैंक</option><option value="small">स्मॉल फाइनेंस बैंक</option><option value="payment">पेमेंट बैंक</option><option value="rrb">क्षेत्रीय ग्रामीण बैंक</option><option value="foreign">विदेशी बैंक</option><option value="local">लोकल एरिया बैंक</option>
+      <option value="all">सभी बैंक श्रेणियाँ</option><option value="public">सरकारी बैंक</option><option value="private">प्राइवेट बैंक</option><option value="small">स्मॉल फाइनेंस बैंक</option><option value="payment">पेमेंट बैंक</option><option value="rrb">क्षेत्रीय ग्रामीण बैंक</option><option value="local">लोकल एरिया बैंक</option>
     </select>
     <span id="bankCount" aria-live="polite"></span>
   </div>
@@ -281,7 +281,7 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
  </div>
  <label class="issuer-search-label" for="issuer-search">बैंक का नाम खोजें</label>
  <input id="issuer-search" class="issuer-search" type="search" placeholder="जैसे HDFC, SBI, ICICI, Axis..." autocomplete="off">
- <p class="issuer-count" id="issuer-count">कुल 31 बैंक और कार्ड जारीकर्ता</p>
+ <p class="issuer-count" id="issuer-count">कुल 28 भारतीय बैंक और कार्ड जारीकर्ता</p>
  <div class="issuer-grid" id="issuer-grid">
 <details class="issuer-card">
  <summary>
@@ -462,45 +462,6 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
   <h3>Federal Bank के क्रेडिट कार्ड</h3>
   <p class="issuer-products"><span>Celesta</span><span>Imperio</span><span>Signet</span><span>Scapia Federal</span></p>
   <a class="issuer-link" href="https://www.federalbank.co.in/credit-cards" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
- </div>
-</details>
-
-<details class="issuer-card">
- <summary>
-  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=hsbc.co.in&sz=128" alt="HSBC India लोगो" loading="lazy" decoding="async">
-  <span class="issuer-name">HSBC India</span>
-  <span class="issuer-open">कार्ड देखें</span>
- </summary>
- <div class="issuer-body">
-  <h3>HSBC India के क्रेडिट कार्ड</h3>
-  <p class="issuer-products"><span>Live+</span><span>TravelOne</span><span>Premier</span><span>Cashback</span><span>Visa Platinum</span></p>
-  <a class="issuer-link" href="https://www.hsbc.co.in/credit-cards/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
- </div>
-</details>
-
-<details class="issuer-card">
- <summary>
-  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=sc.com&sz=128" alt="Standard Chartered Bank लोगो" loading="lazy" decoding="async">
-  <span class="issuer-name">Standard Chartered Bank</span>
-  <span class="issuer-open">कार्ड देखें</span>
- </summary>
- <div class="issuer-body">
-  <h3>Standard Chartered Bank के क्रेडिट कार्ड</h3>
-  <p class="issuer-products"><span>Ultimate</span><span>Smart</span><span>EaseMyTrip</span><span>Rewards</span><span>Manhattan</span></p>
-  <a class="issuer-link" href="https://www.sc.com/in/credit-cards/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
- </div>
-</details>
-
-<details class="issuer-card">
- <summary>
-  <img class="issuer-logo" src="https://www.google.com/s2/favicons?domain=americanexpress.com&sz=128" alt="American Express लोगो" loading="lazy" decoding="async">
-  <span class="issuer-name">American Express</span>
-  <span class="issuer-open">कार्ड देखें</span>
- </summary>
- <div class="issuer-body">
-  <h3>American Express के क्रेडिट कार्ड</h3>
-  <p class="issuer-products"><span>Platinum Card</span><span>Platinum Travel</span><span>Gold Card</span><span>Membership Rewards Credit Card</span><span>SmartEarn</span></p>
-  <a class="issuer-link" href="https://www.americanexpress.com/in/credit-cards/" target="_blank" rel="noopener noreferrer">आधिकारिक वेबसाइट पर सभी कार्ड और शर्तें देखें ↗</a>
  </div>
 </details>
 
@@ -750,8 +711,7 @@ const groups=[
 ["Andhra Pradesh Grameena Bank","apgb.bank.in"],["Assam Gramin Bank","agvb.bank.in"],["Arunachal Pradesh Rural Bank","aprb.bank.in"],["Bihar Gramin Bank","bgb.bank.in"],["Chhattisgarh Gramin Bank","cgb.bank.in"],["Gujarat Gramin Bank","ggb.bank.in"],["Haryana Gramin Bank","shgb.bank.in"],["Himachal Pradesh Gramin Bank","hpgb.bank.in"],["Jharkhand Gramin Bank","jrgbank.bank.in"],["Jammu and Kashmir Grameen Bank","jkgrameen.bank.in"],["Karnataka Grameena Bank","karnatakagb.bank.in"],["Kerala Grameena Bank","kgb.bank.in"],["Maharashtra Gramin Bank","mahagramin.bank.in"],["Madhya Pradesh Gramin Bank","mpgb.bank.in"],["Manipur Rural Bank","manipurrural.bank.in"],["Meghalaya Rural Bank","meghalayarural.bank.in"],["Mizoram Rural Bank","mrb.bank.in"],["Nagaland Rural Bank","nrb.bank.in"],["Odisha Grameen Bank","odishabank.bank.in"],["Punjab Gramin Bank","pgb.bank.in"],["Puducherry Grama Bank","pygb.bank.in"],["Rajasthan Gramin Bank","rgb.bank.in"],["Tamil Nadu Grama Bank","tngb.bank.in"],["Telangana Grameena Bank","tgb.bank.in"],["Tripura Gramin Bank","tripuragramin.bank.in"],["Uttar Pradesh Gramin Bank","upgb.bank.in"],["Uttarakhand Gramin Bank","ukgb.bank.in"],["West Bengal Gramin Bank","wbgb.bank.in"]]],
 ["local","लोकल एरिया बैंक",[
 ["Coastal Local Area Bank","coastal.bank.in"],["Krishna Bhima Samruddhi Local Area Bank","kbsbank.bank.in"]]],
-["foreign","भारत में कार्यरत विदेशी बैंक",[
-["AB Bank","abbl.com"],["American Express Financial Services Corporation","americanexpress.com"],["ANZ Bank","anz.com"],["Barclays Bank","barclays.bank.in"],["Bank of America","bofa-india.com"],["Bank of Bahrain and Kuwait","bbkindia.bank.in"],["Bank of Ceylon","boc.lk"],["Bank of China","bankofchina.com"],["Bank of Nova Scotia","scotiabank.com"],["BNP Paribas","bnpparibas.bank.in"],["Citibank","citigroup.com"],["Rabobank","rabobank.com"],["Credit Agricole CIB","ca-cib.com"],["CTBC Bank","ctbcbank.bank.in"],["DBS Bank India","dbs.bank.in"],["Deutsche Bank","deutsche.bank.in"],["Doha Bank","dohabank.co.in"],["Emirates NBD Bank","emiratesnbd.bank.in"],["First Abu Dhabi Bank","bankfab.com"],["FirstRand Bank","firstrand.co.in"],["HSBC India","hsbc.bank.in"],["ICBC","icbcindia.com"],["Industrial Bank of Korea","in.globalibk.com"],["J.P. Morgan Chase Bank","jpmorgan.com"],["VTB Bank","vtb.bank.in"],["KEB Hana Bank","global.1qbank.com"],["Kookmin Bank","kbstar.bank.in"],["Mashreq Bank","mashreq.bank.in"],["Mizuho Bank","mizuhogroup.com"],["MUFG Bank","bk.mufg.jp"],["NongHyup Bank","nonghyup.bank.in"],["NatWest Markets","natwestmarkets.bank.in"],["Maybank","maybank.co.in"],["Qatar National Bank","qnb.bank.in"],["Sberbank","sberbank.co.in"],["SBM Bank India","sbm.bank.in"],["Shinhan Bank","in.shinhanglobal.com"],["Société Générale","societegenerale.asia"],["Sonali Bank","sonalibank.in"],["Standard Chartered Bank","sc.bank.in"],["Sumitomo Mitsui Financial Services Corporation","smbc.co.jp"],["UBS AG","ubs.com"],["United Overseas Bank","uob.bank.in"],["Woori Bank","go.wooribank.com"]]]
+]
 ];
 const typeDetails={
 public:["सेविंग, करंट, सैलरी, बेसिक/जन-धन, FD और RD खाते (बैंक की उपलब्धता के अनुसार)।","डेबिट कार्ड, चेकबुक, UPI, NEFT/RTGS/IMPS, मोबाइल बैंकिंग, ऋण, लॉकर और सरकारी योजनाओं से जुड़ी सेवाएँ।"],
@@ -762,7 +722,7 @@ rrb:["ग्रामीण सेविंग, करंट, बेसिक/�
 local:["सेविंग, करंट और टर्म डिपॉजिट खाते—स्थानीय संचालन क्षेत्र और बैंक के नियमों के अनुसार।","स्थानीय जमा, भुगतान और ऋण सेवाएँ; शाखा/क्षेत्र की उपलब्धता जाँचें।"],
 foreign:["भारत में बैंक की शाखा/व्यवसाय मॉडल के अनुसार कॉर्पोरेट, NRI, ट्रेड फाइनेंस या चुनिंदा व्यक्तिगत खाते।","ट्रेड फाइनेंस, विदेशी मुद्रा, कॉर्पोरेट बैंकिंग, रेमिटेंस और चुनिंदा वेल्थ/रिटेल सेवाएँ; हर बैंक में व्यक्तिगत खाता उपलब्ध होना जरूरी नहीं।"]
 };
-const label={public:"सरकारी बैंक",private:"प्राइवेट बैंक",small:"स्मॉल फाइनेंस बैंक",payment:"पेमेंट बैंक",rrb:"क्षेत्रीय ग्रामीण बैंक",local:"लोकल एरिया बैंक",foreign:"विदेशी बैंक"};
+const label={public:"सरकारी बैंक",private:"प्राइवेट बैंक",small:"स्मॉल फाइनेंस बैंक",payment:"पेमेंट बैंक",rrb:"क्षेत्रीय ग्रामीण बैंक",local:"लोकल एरिया बैंक"};
 const all=groups.flatMap(([cat,title,items])=>items.map(([name,domain])=>({cat,title:label[cat],name,domain})));
 const grid=document.getElementById("bankGrid"),search=document.getElementById("bankSearch"),select=document.getElementById("bankCategory"),count=document.getElementById("bankCount"),empty=document.getElementById("bankEmpty");
 function render(){
