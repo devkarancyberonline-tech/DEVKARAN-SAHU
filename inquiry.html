@@ -437,7 +437,7 @@ renderSelection();
 <script>(function(){var b=document.querySelector('.menu-toggle'),n=document.getElementById('main-navigation');if(!b||!n)return;function close(){b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','मेन्यू खोलें');n.classList.remove('is-open')}b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));b.setAttribute('aria-label',open?'मेन्यू खोलें':'मेन्यू बंद करें');n.classList.toggle('is-open',!open)});n.addEventListener('click',function(e){if(e.target.closest('a'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});window.addEventListener('resize',function(){if(window.innerWidth>760)close()})})();</script>
 
 <style id="dco-footer-layout-final">
-/* Footer: identical card/photo dimensions and clean edge-to-edge shop photo */
+/* Keep full shop photo visible without cropping; preserve aligned equal-size frames */
 footer.dco-footer .dco-footer-main{
   width:min(calc(100% - 40px),1155px)!important;
   margin:0 auto 22px!important;
@@ -462,21 +462,20 @@ footer.dco-footer .dco-footer-contact{
 }
 footer.dco-footer .dco-footer-shop{
   grid-column:2!important;grid-row:1!important;
-  display:block!important;width:100%!important;max-width:none!important;
-  height:auto!important;aspect-ratio:1.65!important;
-  padding:0!important;margin:0!important;align-self:start!important;
-  justify-self:stretch!important;overflow:hidden!important;
-  box-sizing:border-box!important;
-  border:2px solid #bfc5cc!important;border-radius:14px!important;
-  background:transparent!important;box-shadow:0 5px 16px #173d7620!important;
-  line-height:0!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;max-width:none!important;height:auto!important;
+  aspect-ratio:1.65!important;padding:0!important;margin:0!important;
+  align-self:start!important;justify-self:stretch!important;overflow:hidden!important;
+  box-sizing:border-box!important;border:2px solid #bfc5cc!important;
+  border-radius:14px!important;background:#f4f7fb!important;
+  box-shadow:0 5px 16px #173d7620!important;line-height:0!important;
 }
 footer.dco-footer .dco-footer-shop img{
   display:block!important;width:100%!important;height:100%!important;
-  min-height:100%!important;max-height:none!important;
-  object-fit:cover!important;object-position:center!important;
+  min-height:0!important;max-height:100%!important;
+  object-fit:contain!important;object-position:center!important;
   padding:0!important;margin:0!important;border:0!important;outline:0!important;
-  background:transparent!important;vertical-align:top!important;
+  background:transparent!important;vertical-align:middle!important;
 }
 footer.dco-footer .dco-footer-nav{
   width:min(calc(100% - 40px),1155px)!important;margin:0 auto!important;
@@ -490,8 +489,7 @@ footer.dco-footer .dco-footer-nav{
   }
   footer.dco-footer .dco-footer-business{grid-column:1!important;grid-row:1!important}
   footer.dco-footer .dco-footer-shop{
-    grid-column:1!important;grid-row:2!important;
-    width:100%!important;max-width:none!important;
+    grid-column:1!important;grid-row:2!important;width:100%!important;max-width:none!important;
   }
   footer.dco-footer .dco-footer-nav{
     width:calc(100% - 28px)!important;
