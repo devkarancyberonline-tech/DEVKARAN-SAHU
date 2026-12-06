@@ -716,6 +716,27 @@ h3{font-size:clamp(18px,1.8vw,22px)!important;line-height:1.35!important;font-we
  .header .menu-toggle span{transition:none}
 }
 </style>
+
+<style id="services-page-visual-fix">
+/* Services page: restore the shared two-column footer layout */
+.footer .dco-footer-main{
+  grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr)!important;
+  align-items:center!important;
+  gap:24px!important;
+}
+.footer .dco-footer-business{grid-column:1!important;grid-row:1!important}
+.footer .dco-footer-shop{grid-column:2!important;grid-row:1!important}
+@media(max-width:760px){
+  .footer .dco-footer-main{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
+  .footer .dco-footer-business,.footer .dco-footer-shop{grid-column:1!important;grid-row:auto!important}
+}
+/* Keep the main hero heading clearly visible on the blue background */
+.page-hero h1,.page-hero .hero-inner h1{
+  color:#fff!important;
+  text-shadow:0 2px 9px rgba(0,18,55,.42)!important;
+}
+</style>
+
 </head><body><header class="header">
 <a href="/" aria-label="होम पेज"><img class="logo" src="dco-logo.webp" alt="Devkaran Cyber Online logo" width="42" height="42" decoding="async" fetchpriority="high" loading="eager"></a>
 <a class="brand" href="/">Devkaran Cyber Online</a>
