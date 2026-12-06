@@ -42,7 +42,7 @@ a{color:inherit}.header{min-height:56px;background:var(--blue);color:#fff;displa
 .contact-banner{width:100%;height:auto;display:block}
 .contact-line{display:flex;align-items:center;gap:12px;border-top:4px solid #fff;padding:12px 0;margin-bottom:10px;font-family:Georgia,'Times New Roman',serif;font-size:38px;overflow-wrap:anywhere}
 .contact-line a{color:#2052c9;text-decoration:none}.contact-line.email{font-size:25px}
-.footer-nav{width:min(100% - 40px,1155px);margin:22px auto 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.footer-nav{width:min(100% - 40px,1155px);margin:22px auto 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:18px}
 .footer-nav a{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;padding:7px 5px;border-radius:2px;font-family:Georgia,'Times New Roman',serif}
 @media(max-width:900px){.header{padding:8px 14px;flex-wrap:wrap}.nav{order:3;width:100%;margin:0;gap:16px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-main{grid-template-columns:1fr 1fr;gap:18px}.contact-line{font-size:26px}.contact-line.email{font-size:17px}}
 @media(max-width:560px){.brand{font-size:17px}.nav a{font-size:13px}.page-hero h1{font-size:28px}.wrap{width:calc(100% - 28px)}.cards{grid-template-columns:1fr}.card img{height:auto;max-height:360px}.contact-layout{grid-template-columns:1fr}.footer-main{grid-template-columns:1fr;max-width:420px}.contact-line{font-size:28px}.contact-line.email{font-size:17px}.footer-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}}
@@ -157,7 +157,7 @@ body{background:var(--bank-bg);color:var(--bank-ink);font-family:Inter,Arial,Rob
 .dco-footer-contact a{color:#123b8c!important;text-decoration:none!important;font-weight:700;overflow-wrap:anywhere}
 .dco-footer-shop{display:block;width:100%;max-width:380px;margin:0 auto;overflow:hidden;border:2px solid #d0a32b;border-radius:14px;background:#102b62;box-shadow:0 7px 22px #173d7622}
 .dco-footer-shop img{display:block;width:100%;height:240px;object-fit:contain;background:#102b62}
-.dco-footer-nav{width:min(100%,1100px);margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+.dco-footer-nav{width:min(100%,1100px);margin:0 auto;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
 .dco-footer-nav a{display:flex;min-height:40px;align-items:center;justify-content:center;padding:9px 10px;border-radius:8px;background:linear-gradient(110deg,#123b8c,#1768b5);color:#fff!important;text-decoration:none!important;font-size:14px;font-weight:700;text-align:center;transition:filter .18s ease,transform .18s ease}
 .dco-footer-nav a:hover{filter:brightness(1.12);transform:translateY(-1px)}
 .dco-footer-copy{margin:18px auto 0;color:#465b7c;font-size:13px}
@@ -259,7 +259,15 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
 <a href="index.html" aria-label="होम पेज"><img class="logo" src="dco-logo.webp" alt="Devkaran Cyber Online logo" decoding="async" loading="eager"></a>
 <a class="brand" href="index.html">Devkaran Cyber Online</a>
 <button class="menu-toggle" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button>
-<nav class="nav" id="main-navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="tour-travels.html">Tour &amp; Travels</a><a href="insurance.html">Insurance</a><a href="services.html">Services</a><a href="inquiry.html">Enquiry</a><a href="financial-services.html" class="active">Financial Services</a><a href="contact.html">Contact Us</a></nav>
+<nav class="nav" id="main-navigation" aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="tour-travels.html">Tour &amp; Travels</a>
+<a href="insurance.html">Insurance</a>
+<a href="services.html">Services</a>
+<a href="inquiry.html">Enquiry</a>
+<a href="financial-services.html">Financial Services</a>
+<a href="contact.html">Contact Us</a>
+</nav>
 </header><section class="page-hero"><h1>Financial Services</h1><p>Financial Services, account and credit card assistance</p></section><main class="wrap content">
 <h2>बैंकिंग, बैंक अकाउंट और क्रेडिट कार्ड सेवाएँ</h2>
 <p>Devkaran Cyber Online पर बैंक खाते, बैंकिंग सुविधाएँ, विभिन्न बैंकों के क्रेडिट कार्ड और आवेदन प्रक्रिया से जुड़ी जानकारी एवं उपलब्धतानुसार सहायता प्राप्त करें। नीचे बैंक या कार्ड जारीकर्ता का नाम खोजें और संबंधित जानकारी देखें।</p>
@@ -751,19 +759,15 @@ search.addEventListener("input",render);select.addEventListener("change",render)
       <img src="shop-front.webp" alt="Devkaran Cyber Online की दुकान" loading="lazy" decoding="async">
     </a>
   </div>
-  <nav class="dco-footer-nav" aria-label="सभी पेजों के लिंक">
-    <a href="index.html">होम</a>
-    <a href="services.html">Services</a>
-    <a href="financial-services.html">वित्तीय सेवाएँ</a>
-    <a href="insurance.html">इंश्योरेंस</a>
-    
-    <a href="tour-travels.html">टूर &amp; ट्रैवल्स</a>
-    
-    
-    <a href="inquiry.html">इंक्वायरी</a>
-    <a href="contact.html">संपर्क करें</a>
-    <a href="https://wa.me/919688888462" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  </nav>
+  <nav class="dco-footer-nav" aria-label="Footer navigation">
+<a href="index.html">Home</a>
+<a href="tour-travels.html">Tour &amp; Travels</a>
+<a href="insurance.html">Insurance</a>
+<a href="services.html">Services</a>
+<a href="inquiry.html">Enquiry</a>
+<a href="financial-services.html">Financial Services</a>
+<a href="contact.html">Contact Us</a>
+</nav>
   <div class="dco-footer-copy">© Devkaran Cyber Online. सर्वाधिकार सुरक्षित।</div>
 </footer>
 <script>
