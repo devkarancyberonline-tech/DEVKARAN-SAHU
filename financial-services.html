@@ -254,6 +254,16 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
  text-decoration:none!important;
 }
 
+
+/* Numbered two-column credit-card document checklist */
+.credit-documents{margin:24px 0;padding:22px;background:#fff;border:1px solid #dce5f1;border-radius:14px;box-shadow:0 5px 18px #10264d09}
+.credit-documents h2{margin:0 0 8px;color:#173f9e;font-size:26px}
+.credit-documents>p{margin:0 0 16px;color:#526178}
+.credit-doc-list{list-style:none;counter-reset:creditdoc;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;padding:0;margin:0}
+.credit-doc-list li{counter-increment:creditdoc;position:relative;min-height:58px;padding:12px 12px 12px 48px;background:#f5f8ff;border:1px solid #e0e9f8;border-radius:10px;color:#263650;font-size:14px;line-height:1.5}
+.credit-doc-list li:before{content:counter(creditdoc);position:absolute;left:12px;top:12px;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#1769e0;color:#fff;font-weight:800;font-size:13px}
+.credit-documents .credit-doc-note{margin:15px 0 0;padding:12px 14px;background:#fff8e8;border-left:4px solid #e2a52b;border-radius:7px;color:#5c4a23;font-size:13px;line-height:1.6}
+@media(max-width:600px){.credit-documents{padding:16px}.credit-doc-list{grid-template-columns:1fr;gap:8px}.credit-documents h2{font-size:22px}}
 </style>
 </head><body><header class="header">
 <a href="index.html" aria-label="होम पेज"><img class="logo" src="dco-logo.webp" alt="Devkaran Cyber Online logo" decoding="async" loading="eager"></a>
@@ -674,6 +684,21 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
  </div>
 </details></div>
  <p class="issuer-disclaimer">महत्वपूर्ण: यहाँ लोकप्रिय कार्डों के नाम/उदाहरण दिए गए हैं, हर बैंक के सभी कार्डों की पूरी या स्थायी सूची नहीं। कार्ड की उपलब्धता, नाम, वार्षिक शुल्क, ब्याज, लाभ और पात्रता बदल सकते हैं। आवेदन से पहले संबंधित बैंक की आधिकारिक वेबसाइट पर नवीनतम जानकारी और नियम अवश्य जाँचें। Devkaran Cyber Online किसी बैंक का प्रतिनिधि नहीं है और कार्ड स्वीकृति बैंक के निर्णय पर निर्भर है।</p>
+</section>
+<section class="credit-documents" aria-labelledby="credit-documents-title">
+ <h2 id="credit-documents-title">क्रेडिट कार्ड के लिए आवश्यक दस्तावेज़</h2>
+ <p>क्रेडिट कार्ड आवेदन के समय सामान्यतः नीचे दिए गए दस्तावेज़ मांगे जा सकते हैं। सही सूची बैंक, कार्ड और आवेदक की प्रोफाइल के अनुसार अलग हो सकती है।</p>
+ <ol class="credit-doc-list">
+  <li><strong>PAN कार्ड:</strong> आवेदक का वैध PAN कार्ड।</li>
+  <li><strong>पहचान और पते का प्रमाण:</strong> आधार, पासपोर्ट, वोटर ID या बैंक द्वारा स्वीकार अन्य KYC दस्तावेज़।</li>
+  <li><strong>फोटो:</strong> हाल की पासपोर्ट साइज फोटो, यदि बैंक मांगे।</li>
+  <li><strong>मोबाइल नंबर और ईमेल:</strong> OTP और आवेदन अपडेट के लिए चालू मोबाइल नंबर व ईमेल ID।</li>
+  <li><strong>वेतन प्रमाण (नौकरीपेशा):</strong> हाल की 2–3 महीने की सैलरी स्लिप या बैंक द्वारा स्वीकार वेतन प्रमाण।</li>
+  <li><strong>बैंक स्टेटमेंट:</strong> सामान्यतः पिछले 3–6 महीने का बैंक स्टेटमेंट, यदि मांगा जाए।</li>
+  <li><strong>आय प्रमाण (स्वरोज़गार/व्यवसाय):</strong> ITR, आय/व्यवसाय का प्रमाण, GST या अन्य दस्तावेज़—बैंक की मांग के अनुसार।</li>
+  <li><strong>रोज़गार/व्यवसाय प्रमाण:</strong> कर्मचारी ID/नियुक्ति विवरण या व्यवसाय पंजीकरण/प्रमाण, जहाँ आवश्यक हो।</li>
+ </ol>
+ <p class="credit-doc-note"><strong>ध्यान दें:</strong> सभी आवेदकों से हर दस्तावेज़ जरूरी नहीं होता। बैंक अतिरिक्त दस्तावेज़ मांग सकता है और KYC/आय सत्यापन के बाद ही आवेदन पर निर्णय लेता है। आवेदन से पहले संबंधित बैंक की नवीनतम सूची जाँचें। OTP, PIN, CVV या पासवर्ड किसी के साथ साझा न करें।</p>
 </section>
 <section class="info-section"><h2>क्रेडिट कार्ड आवेदन में सहायता</h2><p>क्रेडिट कार्ड की जानकारी और आवेदन प्रक्रिया समझने के लिए संपर्क करें। कार्ड चुनने से पहले वार्षिक शुल्क, ब्याज दर, भुगतान की देय तिथि, रिवॉर्ड और अन्य शर्तों की तुलना करें।</p></section>
 <section class="info-section"><h2>आवेदन से पहले ध्यान दें</h2><p>बैंक या कार्ड जारीकर्ता आपकी पात्रता और आवेदन का निर्णय स्वयं करता है। किसी को भी अपना OTP, PIN, CVV या पासवर्ड साझा न करें।</p></section>
