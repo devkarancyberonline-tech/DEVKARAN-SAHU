@@ -29,6 +29,8 @@ jobs:
         run: node scripts/optimize-images.mjs
       - name: Generate responsive homepage images and reserve layout space
         run: node scripts/responsive-home-images.mjs
+      - name: Add intrinsic dimensions to local images across all pages
+        run: node scripts/add-image-dimensions.mjs
       - name: Commit optimized assets
         run: |
           git config user.name "github-actions[bot]"
