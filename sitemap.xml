@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://devkarancyberonline.com/</loc></url>
-  <url><loc>https://devkarancyberonline.com/services.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/inquiry.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/insurance.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/contact.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/tour-travels.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/financial-services.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://devkarancyberonline.com/services</loc></url>
+  <url><loc>https://devkarancyberonline.com/inquiry</loc></url>
+  <url><loc>https://devkarancyberonline.com/insurance</loc></url>
+  <url><loc>https://devkarancyberonline.com/contact</loc></url>
+  <url><loc>https://devkarancyberonline.com/tour-travels</loc></url>
+  <url><loc>https://devkarancyberonline.com/financial-services</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
