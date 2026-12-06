@@ -95,6 +95,25 @@ input:focus,select:focus,textarea:focus{border-color:#2871db;box-shadow:0 0 0 3p
 .thankyou-send{display:block;width:100%;padding:13px 16px;border:0;border-radius:11px;background:linear-gradient(100deg,#16a05d,#07864d);color:#fff;font:inherit;font-weight:800;cursor:pointer}
 .thankyou-close{display:block;width:100%;padding:10px;border:1px solid #cbdaf0;border-radius:11px;background:#fff;color:#345071;font:inherit;font-weight:700;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.thankyou-dialog{animation:none}}
+
+/* Shared primary action buttons */
+.cta,.btn,.price-btn.primary,.submit,.home-btn,.address-map-button{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ gap:8px!important;min-height:42px!important;padding:10px 18px!important;
+ border:1px solid #1746b5!important;border-radius:10px!important;
+ background:linear-gradient(105deg,#1746b5,#1685c5)!important;color:#fff!important;
+ font-family:Arial,Roboto,"Noto Sans Devanagari",sans-serif!important;
+ font-size:14px!important;font-weight:700!important;line-height:1.35!important;
+ text-decoration:none!important;box-shadow:0 4px 12px rgba(23,70,181,.16)!important;
+ cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.cta:hover,.btn:hover,.price-btn.primary:hover,.submit:hover,.home-btn:hover,.address-map-button:hover{
+ background:linear-gradient(105deg,#12336f,#2052c9)!important;
+ transform:translateY(-1px);box-shadow:0 7px 16px rgba(23,70,181,.2)!important;
+}
+@media(prefers-reduced-motion:reduce){
+ .cta,.btn,.price-btn.primary,.submit,.home-btn,.address-map-button{transition:none}
+}
 </style>
 
 <script type="application/ld+json">
