@@ -360,6 +360,7 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
   </div>
   <div id="bankGrid" class="bank-grid"></div>
   <p id="bankEmpty" hidden>इस नाम से कोई बैंक नहीं मिला। कृपया दूसरा नाम खोजें।</p>
+  <p class="bank-logo-credit" style="font-size:11px;color:#738096;margin-top:10px">लोगो स्रोत: संबंधित बैंकों के प्रकाशित ब्रांड लोगो और Wikimedia Commons (मध्य प्रदेश ग्रामीण बैंक)।</p>
   <p style="margin:16px 0 0;color:#66758d;font-size:12px;line-height:1.6">बैंक श्रेणियाँ और आधिकारिक वेबसाइट पते भारतीय रिज़र्व बैंक की <a href="https://www.rbi.org.in/scripts/banklinks.aspx" target="_blank" rel="noopener noreferrer">बैंकों की आधिकारिक निर्देशिका</a> तथा क्षेत्रीय ग्रामीण बैंकों के लिए वित्त मंत्रालय की <a href="https://financialservices.gov.in/list-rrbs-functioning-country" target="_blank" rel="noopener noreferrer">आधिकारिक RRB सूची</a> के अनुसार संकलित हैं।</p>
 </div>
 <section class="issuer-directory" id="bank-credit-cards">
@@ -812,13 +813,28 @@ local:["सेविंग, करंट और टर्म डिपॉजि�
 foreign:["भारत में बैंक की शाखा/व्यवसाय मॉडल के अनुसार कॉर्पोरेट, NRI, ट्रेड फाइनेंस या चुनिंदा व्यक्तिगत खाते।","ट्रेड फाइनेंस, विदेशी मुद्रा, कॉर्पोरेट बैंकिंग, रेमिटेंस और चुनिंदा वेल्थ/रिटेल सेवाएँ; हर बैंक में व्यक्तिगत खाता उपलब्ध होना जरूरी नहीं।"]
 };
 const label={public:"सरकारी बैंक",private:"प्राइवेट बैंक",rrb:"क्षेत्रीय ग्रामीण बैंक"};
+const logoSources={
+ "State Bank of India (SBI)":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/sbin/logo.svg",
+ "Punjab National Bank (PNB)":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/punb/logo.svg",
+ "Bank of Baroda":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/barb/logo.svg",
+ "Bank of India":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/bkid/logo.svg",
+ "UCO Bank":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/ucba/logo.svg",
+ "Indian Bank (पूर्ववर्ती Allahabad Bank)":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/idib/logo.svg",
+ "Axis Bank":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/utib/logo.svg",
+ "HDFC Bank":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/hdfc/logo.svg",
+ "ICICI Bank":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/icic/logo.svg",
+ "IDFC FIRST Bank":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/idfb/logo.svg",
+ "Kotak Mahindra Bank":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/kkbk/logo.svg",
+ "YES BANK":"https://cdn.jsdelivr.net/gh/praveenpuglia/indian-banks/assets/logos/yesb/logo.svg",
+ "Madhya Pradesh Gramin Bank (पूर्ववर्ती झाबुआ-धार क्षेत्रीय ग्रामीण बैंक)":"https://commons.wikimedia.org/wiki/Special:FilePath/Mpgb_logo.png"
+};
 const all=groups.flatMap(([cat,title,items])=>items.map(([name,domain])=>({cat,title:label[cat],name,domain})));
 const grid=document.getElementById("bankGrid"),search=document.getElementById("bankSearch"),select=document.getElementById("bankCategory"),count=document.getElementById("bankCount"),empty=document.getElementById("bankEmpty");
 function render(){
  const q=search.value.trim().toLowerCase(),cat=select.value;
  const list=all.filter(b=>(cat==="all"||b.cat===cat)&&(!q||b.name.toLowerCase().includes(q)||b.title.toLowerCase().includes(q)));
  grid.innerHTML=list.map((b,i)=>{const d=typeDetails[b.cat];const safeName=b.name.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
- return '<article class="bank-item"><div class="bank-head"><span class="bank-logo-wrap"><span class="bank-logo-fallback" aria-hidden="true">'+safeName.slice(0,2)+'</span><img class="bank-logo" loading="lazy" src="https://www.google.com/s2/favicons?domain='+b.domain+'&sz=128" alt="'+safeName+' लोगो" onerror="this.style.display=\'none\'" decoding="async"></span><div><div class="bank-name">'+safeName+'</div><div class="bank-type">'+b.title+'</div></div></div><details><summary>खाते और सेवाएँ देखें</summary><p><strong>खाते:</strong> '+d[0]+'</p><p><strong>बैंकिंग सेवाएँ:</strong> '+d[1]+'</p><p><strong>खाता खोलने में सामान्यतः:</strong> PAN/Form 60, मान्य KYC दस्तावेज़, फोटो, मोबाइल नंबर और बैंक द्वारा मांगे गए अन्य दस्तावेज़।</p><a class="bank-official" href="https://'+b.domain+'" target="_blank" rel="noopener noreferrer">बैंक की आधिकारिक वेबसाइट ↗</a></details></article>';
+ return '<article class="bank-item"><div class="bank-head"><span class="bank-logo-wrap"><span class="bank-logo-fallback" aria-hidden="true">'+safeName.slice(0,2)+'</span><img class="bank-logo" loading="lazy" src="'+(logoSources[b.name]||("https://www.google.com/s2/favicons?domain="+b.domain+"&sz=128"))+'" alt="'+safeName+' लोगो" onerror="this.style.display=\'none\'" decoding="async"></span><div><div class="bank-name">'+safeName+'</div><div class="bank-type">'+b.title+'</div></div></div><details><summary>खाते और सेवाएँ देखें</summary><p><strong>खाते:</strong> '+d[0]+'</p><p><strong>बैंकिंग सेवाएँ:</strong> '+d[1]+'</p><p><strong>खाता खोलने में सामान्यतः:</strong> PAN/Form 60, मान्य KYC दस्तावेज़, फोटो, मोबाइल नंबर और बैंक द्वारा मांगे गए अन्य दस्तावेज़।</p><a class="bank-official" href="https://'+b.domain+'" target="_blank" rel="noopener noreferrer">बैंक की आधिकारिक वेबसाइट ↗</a></details></article>';
  }).join("");
  count.textContent=list.length+" बैंक";empty.hidden=list.length!==0;
 }
