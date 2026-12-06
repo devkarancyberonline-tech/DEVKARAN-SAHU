@@ -264,6 +264,19 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
 .credit-doc-list li:before{content:counter(creditdoc);position:absolute;left:12px;top:12px;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#1769e0;color:#fff;font-weight:800;font-size:13px}
 .credit-documents .credit-doc-note{margin:15px 0 0;padding:12px 14px;background:#fff8e8;border-left:4px solid #e2a52b;border-radius:7px;color:#5c4a23;font-size:13px;line-height:1.6}
 @media(max-width:600px){.credit-documents{padding:16px}.credit-doc-list{grid-template-columns:1fr;gap:8px}.credit-documents h2{font-size:22px}}
+
+/* Separate numbered document lists for banking services */
+.bank-documents{margin:24px 0;padding:22px;background:#fff;border:1px solid #dce5f1;border-radius:14px;box-shadow:0 5px 18px #10264d09}
+.bank-documents h2{margin:0 0 8px;color:#173f9e;font-size:25px}
+.bank-documents>p{margin:0 0 14px;color:#526178}
+.bank-doc-group{padding:17px 0;border-top:1px solid #e8edf5}
+.bank-doc-group:first-of-type{border-top:0;padding-top:4px}
+.bank-doc-group h3{margin:0 0 11px;color:#1755a4;font-size:18px}
+.bank-doc-list{list-style:none;counter-reset:bankdoc;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 16px;padding:0;margin:0}
+.bank-doc-list li{counter-increment:bankdoc;position:relative;min-height:52px;padding:11px 12px 11px 46px;background:#f5f8ff;border:1px solid #e0e9f8;border-radius:9px;color:#263650;font-size:14px;line-height:1.5}
+.bank-doc-list li:before{content:counter(bankdoc);position:absolute;left:11px;top:11px;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#1769e0;color:#fff;font-weight:800;font-size:12px}
+.bank-documents .bank-doc-note{margin:14px 0 0;padding:12px 14px;background:#fff8e8;border-left:4px solid #e2a52b;border-radius:7px;color:#5c4a23;font-size:13px;line-height:1.6}
+@media(max-width:600px){.bank-documents{padding:16px}.bank-doc-list{grid-template-columns:1fr;gap:8px}.bank-documents h2{font-size:22px}}
 </style>
 </head><body><header class="header">
 <a href="index.html" aria-label="होम पेज"><img class="logo" src="dco-logo.webp" alt="Devkaran Cyber Online logo" decoding="async" loading="eager"></a>
@@ -293,11 +306,49 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
 </div>
 <h2 style="margin-top:28px">अन्य बैंकिंग सेवाएँ</h2>
 <p>डेबिट कार्ड, चेकबुक, पासबुक/स्टेटमेंट, UPI, IMPS, NEFT, RTGS, मोबाइल/इंटरनेट बैंकिंग, नकद जमा-निकासी, आधार-आधारित भुगतान (जहाँ उपलब्ध), FD/RD, लॉकर, होम/कार/एजुकेशन/पर्सनल/बिजनेस/कृषि ऋण और सरकारी योजनाओं की जानकारी—इनकी उपलब्धता बैंक एवं ग्राहक की पात्रता पर निर्भर है।</p>
-<h2>खाता खोलने के लिए सामान्य दस्तावेज़</h2>
-<p>आमतौर पर PAN या Form 60, मान्य पहचान/पते का प्रमाण (जैसे स्वीकार्य KYC दस्तावेज़), फोटो, मोबाइल नंबर और बैंक द्वारा मांगी गई अतिरिक्त जानकारी की जरूरत हो सकती है। संस्था/फर्म/कंपनी के खाते में अतिरिक्त दस्तावेज़ लगते हैं। सही सूची संबंधित बैंक से जाँचें।</p>
+<p>अलग-अलग बैंकिंग कार्यों के लिए आवश्यक दस्तावेज़ों की सूची नीचे दी गई है। कृपया अपने काम के अनुसार संबंधित सूची देखें।</p>
 <div class="note"><strong>सुरक्षा:</strong> OTP, ATM PIN, UPI PIN, CVV, पासवर्ड या स्क्रीन-शेयरिंग एक्सेस किसी को न दें। खाता खोलने के लिए कभी भी अपने OTP/PIN हमें न बताएं।</div>
 <a class="cta" href="tel:+919688888462">बैंकिंग जानकारी के लिए कॉल करें: 96888 88462</a>
 <a class="cta" href="https://wa.me/919688888462?text=Bank%20account%20opening%20information">WhatsApp पर पूछें</a>
+</section>
+<section class="bank-documents" aria-labelledby="bank-documents-title">
+ <h2 id="bank-documents-title">बैंक अकाउंट और अन्य बैंकिंग कार्यों के आवश्यक दस्तावेज़</h2>
+ <p>बैंक में खाता खुलवाने, व्यवसायिक खाता खोलने और अन्य बैंकिंग सेवाओं के लिए अलग-अलग दस्तावेज़ नीचे क्रमांक के साथ दिए गए हैं।</p>
+ <div class="bank-doc-group">
+  <h3>1. सेविंग / पर्सनल बैंक अकाउंट खोलने के दस्तावेज़</h3>
+  <ol class="bank-doc-list">
+   <li>आवेदक का PAN कार्ड या पात्र स्थिति में Form 60</li>
+   <li>पहचान और पते का प्रमाण—आधार, पासपोर्ट, वोटर ID या बैंक द्वारा स्वीकार KYC दस्तावेज़</li>
+   <li>हाल की पासपोर्ट साइज फोटो</li>
+   <li>चालू मोबाइल नंबर</li>
+   <li>ईमेल ID, यदि उपलब्ध/बैंक द्वारा मांगी जाए</li>
+   <li>नॉमिनी का नाम और विवरण, यदि देना चाहें</li>
+  </ol>
+ </div>
+ <div class="bank-doc-group">
+  <h3>2. करंट / फर्म / व्यवसायिक बैंक अकाउंट के दस्तावेज़</h3>
+  <ol class="bank-doc-list">
+   <li>मालिक/साझेदार/अधिकृत हस्ताक्षरकर्ता का PAN कार्ड और KYC</li>
+   <li>व्यवसाय का प्रमाण—Udyam, GST, Shop Act या अन्य मान्य पंजीकरण, जैसा लागू हो</li>
+   <li>फर्म/कंपनी का PAN, जहाँ लागू हो</li>
+   <li>व्यवसाय के पते का प्रमाण</li>
+   <li>Partnership Deed या कंपनी के Incorporation दस्तावेज़, जहाँ लागू हों</li>
+   <li>Authorization Letter / Board Resolution, जहाँ आवश्यक हो</li>
+   <li>व्यवसाय से जुड़े मोबाइल नंबर, ईमेल और फोटो, बैंक की मांग के अनुसार</li>
+  </ol>
+ </div>
+ <div class="bank-doc-group">
+  <h3>3. लोन / अन्य बैंकिंग सेवाओं के लिए दस्तावेज़</h3>
+  <ol class="bank-doc-list">
+   <li>PAN कार्ड और पहचान/पते का मान्य KYC प्रमाण</li>
+   <li>हाल के 3–6 महीने के बैंक स्टेटमेंट, बैंक की मांग के अनुसार</li>
+   <li>नौकरीपेशा के लिए सैलरी स्लिप या Form 16</li>
+   <li>स्वरोज़गार/व्यवसाय के लिए ITR और आय/व्यवसाय का प्रमाण</li>
+   <li>लोन के प्रकार के अनुसार संपत्ति, वाहन या अन्य संबंधित दस्तावेज़</li>
+   <li>FD/RD, चेकबुक, डेबिट कार्ड या लॉकर सेवा के लिए मौजूदा खाते की जानकारी और अतिरिक्त फॉर्म, जहाँ लागू हो</li>
+  </ol>
+ </div>
+ <p class="bank-doc-note"><strong>महत्वपूर्ण:</strong> ये सामान्य चेकलिस्ट हैं, हर काम में सभी दस्तावेज़ जरूरी नहीं होते। बैंक, खाते के प्रकार, ग्राहक की KYC स्थिति और सेवा के अनुसार अतिरिक्त दस्तावेज़ मांगे जा सकते हैं। मूल दस्तावेज़ सत्यापन के लिए साथ रखें और आवेदन से पहले संबंधित बैंक से नवीनतम सूची की पुष्टि करें। OTP, PIN, CVV या पासवर्ड किसी के साथ साझा न करें।</p>
 </section>
 <div class="bank-directory">
   <div class="bank-tools">
