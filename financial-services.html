@@ -354,7 +354,7 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
   <div class="bank-tools">
     <input id="bankSearch" type="search" placeholder="बैंक का नाम खोजें..." aria-label="बैंक खोजें">
     <select id="bankCategory" aria-label="बैंक श्रेणी चुनें">
-      <option value="all">सभी बैंक श्रेणियाँ</option><option value="public">सरकारी बैंक</option><option value="private">प्राइवेट बैंक</option><option value="small">स्मॉल फाइनेंस बैंक</option><option value="payment">पेमेंट बैंक</option><option value="rrb">क्षेत्रीय ग्रामीण बैंक</option><option value="local">लोकल एरिया बैंक</option>
+      <option value="all">सभी चयनित बैंक</option><option value="public">सरकारी बैंक</option><option value="private">प्राइवेट बैंक</option><option value="rrb">क्षेत्रीय ग्रामीण बैंक</option>
     </select>
     <span id="bankCount" aria-live="polite"></span>
   </div>
@@ -785,19 +785,21 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
 <script>
 (function(){
 const groups=[
-["public","सरकारी बैंक",[
-["State Bank of India","sbi.bank.in"],["Bank of Baroda","bankofbaroda.bank.in"],["Bank of India","bankofindia.bank.in"],["Bank of Maharashtra","bankofmaharashtra.bank.in"],["Canara Bank","www.canarabank.bank.in"],["Central Bank of India","centralbank.bank.in"],["Indian Bank","indianbank.bank.in"],["Indian Overseas Bank","www.iob.bank.in"],["Punjab & Sind Bank","punjabandsind.bank.in"],["Punjab National Bank","pnb.bank.in"],["UCO Bank","www.uco.bank.in"],["Union Bank of India","www.unionbankonline.bank.in"]]],
-["private","प्राइवेट बैंक",[
-["Axis Bank","www.axis.bank.in"],["Bandhan Bank","www.bandhan.bank.in"],["CSB Bank","www.csb.bank.in"],["City Union Bank","cityunionbank.bank.in"],["DCB Bank","www.dcb.bank.in"],["Dhanlaxmi Bank","www.dhan.bank.in"],["Federal Bank","www.federal.bank.in"],["HDFC Bank","www.hdfc.bank.in"],["ICICI Bank","www.icici.bank.in"],["IndusInd Bank","www.indusind.bank.in"],["IDFC FIRST Bank","www.idfcfirst.bank.in"],["Jammu & Kashmir Bank","jkb.bank.in"],["Karnataka Bank","www.karnatakabank.bank.in"],["Karur Vysya Bank","www.kvb.bank.in"],["Kotak Mahindra Bank","www.kotak.bank.in"],["Nainital Bank","www.nainitalbank.bank.in"],["RBL Bank","www.rbl.bank.in"],["South Indian Bank","www.southindianbank.bank.in"],["Tamilnad Mercantile Bank","www.tmb.bank.in"],["YES BANK","www.yes.bank.in"],["IDBI Bank","www.idbi.bank.in"]]],
-["small","स्मॉल फाइनेंस बैंक",[
-["AU Small Finance Bank","www.au.bank.in"],["Capital Small Finance Bank","www.capital.bank.in"],["Equitas Small Finance Bank","equitas.bank.in"],["ESAF Small Finance Bank","www.esaf.bank.in"],["Suryoday Small Finance Bank","suryoday.bank.in"],["Ujjivan Small Finance Bank","www.ujjivansfb.bank.in"],["Utkarsh Small Finance Bank","www.utkarsh.bank.in"],["Slice Small Finance Bank","slice.bank.in"],["Jana Small Finance Bank","www.jana.bank.in"],["Shivalik Small Finance Bank","shivalik.bank.in"],["Unity Small Finance Bank","unity.bank.in"]]],
-["payment","पेमेंट बैंक",[
-["Airtel Payments Bank","www.airtelpayments.bank.in"],["India Post Payments Bank","ippbonline.bank.in"],["FINO Payments Bank","fino.bank.in"],["Paytm Payments Bank","www.paytm.bank.in"],["Jio Payments Bank","www.jiopayments.bank.in"],["NSDL Payments Bank","nsdlpayments.bank.in"]]],
-["rrb","क्षेत्रीय ग्रामीण बैंक",[
-["Andhra Pradesh Grameena Bank","apgb.bank.in"],["Arunachal Pradesh Rural Bank","aprb.bank.in"],["Assam Gramin Bank","www.agvb.bank.in"],["Bihar Gramin Bank","bgb.bank.in"],["Chhattisgarh Gramin Bank","www.crgb.bank.in"],["Gujarat Gramin Bank","www.ggb.bank.in"],["Haryana Gramin Bank","shgb.bank.in"],["Himachal Pradesh Gramin Bank","www.hpgb.bank.in"],["Jammu and Kashmir Grameen Bank","www.jkgrameen.bank.in"],["Jharkhand Gramin Bank","www.jrgbank.bank.in"],["Karnataka Grameena Bank","karnatakagb.bank.in"],["Kerala Grameena Bank","kgb.bank.in"],["Madhya Pradesh Gramin Bank","mpgb.bank.in"],["Maharashtra Gramin Bank","www.mahagramin.bank.in"],["Manipur Rural Bank","manipurrural.bank.in"],["Meghalaya Rural Bank","meghalayaruralbank.bank.in"],["Mizoram Rural Bank","mrb.bank.in"],["Nagaland Rural Bank","www.nrb.bank.in"],["Odisha Grameen Bank","odishabank.in"],["Punjab Gramin Bank","pgb.bank.in"],["Puducherry Grama Bank","pygb.bank.in"],["Rajasthan Gramin Bank","rgb.bank.in"],["Tamil Nadu Grama Bank","tngb.bank.in"],["Telangana Grameena Bank","tgbhyd.in"],["Tripura Gramin Bank","tripuragramin.bank.in"],["Uttar Pradesh Gramin Bank","upgb.bank.in"],["Uttarakhand Gramin Bank","www.ukgb.bank.in"],["West Bengal Gramin Bank","www.wbgb.bank.in"]]],
-["local","लोकल एरिया बैंक",[
-["Coastal Local Area Bank","coastal.bank.in"],["Krishna Bhima Samruddhi Local Area Bank","www.kbsbank.bank.in"]]]
-];
+ ["public","सरकारी बैंक",[
+ ["State Bank of India (SBI)","sbi.bank.in"],
+ ["Punjab National Bank (PNB)","pnb.bank.in"],
+ ["Bank of Baroda","bankofbaroda.bank.in"],
+ ["Bank of India","bankofindia.bank.in"],
+ ["UCO Bank","www.uco.bank.in"],
+ ["Indian Bank (पूर्ववर्ती Allahabad Bank)","indianbank.bank.in"]]],
+ ["private","प्राइवेट बैंक",[
+ ["Axis Bank","www.axis.bank.in"],
+ ["HDFC Bank","www.hdfc.bank.in"],
+ ["ICICI Bank","www.icici.bank.in"],
+ ["IDFC FIRST Bank","www.idfcfirst.bank.in"]]],
+ ["rrb","क्षेत्रीय ग्रामीण बैंक",[
+ ["Madhya Pradesh Gramin Bank (पूर्ववर्ती झाबुआ-धार क्षेत्रीय ग्रामीण बैंक)","mpgb.bank.in"]]]
+ ];
 const typeDetails={
 public:["सेविंग, करंट, सैलरी, बेसिक/जन-धन, FD और RD खाते (बैंक की उपलब्धता के अनुसार)।","डेबिट कार्ड, चेकबुक, UPI, NEFT/RTGS/IMPS, मोबाइल बैंकिंग, ऋण, लॉकर और सरकारी योजनाओं से जुड़ी सेवाएँ।"],
 private:["रेगुलर/डिजिटल सेविंग, करंट, सैलरी, FD और RD सहित बैंक के अनुसार विशेष खाते।","मोबाइल/इंटरनेट बैंकिंग, UPI, कार्ड, भुगतान, ऋण, निवेश/बीमा वितरण और लॉकर जैसी सेवाएँ (बैंक के अनुसार)।"],
@@ -807,7 +809,7 @@ rrb:["ग्रामीण सेविंग, करंट, बेसिक/�
 local:["सेविंग, करंट और टर्म डिपॉजिट खाते—स्थानीय संचालन क्षेत्र और बैंक के नियमों के अनुसार।","स्थानीय जमा, भुगतान और ऋण सेवाएँ; शाखा/क्षेत्र की उपलब्धता जाँचें।"],
 foreign:["भारत में बैंक की शाखा/व्यवसाय मॉडल के अनुसार कॉर्पोरेट, NRI, ट्रेड फाइनेंस या चुनिंदा व्यक्तिगत खाते।","ट्रेड फाइनेंस, विदेशी मुद्रा, कॉर्पोरेट बैंकिंग, रेमिटेंस और चुनिंदा वेल्थ/रिटेल सेवाएँ; हर बैंक में व्यक्तिगत खाता उपलब्ध होना जरूरी नहीं।"]
 };
-const label={public:"सरकारी बैंक",private:"प्राइवेट बैंक",small:"स्मॉल फाइनेंस बैंक",payment:"पेमेंट बैंक",rrb:"क्षेत्रीय ग्रामीण बैंक",local:"लोकल एरिया बैंक"};
+const label={public:"सरकारी बैंक",private:"प्राइवेट बैंक",rrb:"क्षेत्रीय ग्रामीण बैंक"};
 const all=groups.flatMap(([cat,title,items])=>items.map(([name,domain])=>({cat,title:label[cat],name,domain})));
 const grid=document.getElementById("bankGrid"),search=document.getElementById("bankSearch"),select=document.getElementById("bankCategory"),count=document.getElementById("bankCount"),empty=document.getElementById("bankEmpty");
 function render(){
