@@ -25,8 +25,17 @@ let html = await fs.readFile(htmlPath, "utf8");
 let downloaded = 0;
 
 for (const [url, filename] of images) {
-  const response = await fetch(url, { headers: { "User-Agent": "DevkaranCyberOnline-ImageOptimizer/1.0" } });
-  if (!response.ok) throw new Error(`Image download failed (${response.status}): ${url}`);
+  let response;
+  for (let attempt = 1; attempt <= 6; attempt++) {
+    response = await fetch(url, { headers: { "User-Agent": "DevkaranCyberOnline/1.0 (website image localization)" } });
+    if (response.ok) break;
+    if (![429, 500, 502, 503, 504].includes(response.status) || attempt === 6) {
+      throw new Error(`Image download failed (${response.status}): ${url}`);
+    }
+    const delay = Math.min(30000, 5000 * attempt);
+    console.log(`Temporary Wikimedia response ${response.status}; retrying in ${delay}ms (attempt ${attempt}/6)`);
+    await new Promise(resolve => setTimeout(resolve, delay));
+  }
   const type = response.headers.get("content-type") || "";
   if (!type.startsWith("image/")) throw new Error(`Unexpected content type ${type}: ${url}`);
   const input = Buffer.from(await response.arrayBuffer());
@@ -36,6 +45,7 @@ for (const [url, filename] of images) {
   if (!html.includes(url)) throw new Error(`Source URL not found in ${htmlPath}: ${url}`);
   html = html.replaceAll(url, outputPath);
   downloaded++;
+  await new Promise(resolve => setTimeout(resolve, 1800));
 }
 await fs.writeFile(htmlPath, html);
 console.log(JSON.stringify({ downloaded, assetsDir, attributionLinksPreserved: true }, null, 2));
