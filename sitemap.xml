@@ -5,9 +5,8 @@
   <url><loc>https://devkarancyberonline.com/product-price.html</loc></url>
   <url><loc>https://devkarancyberonline.com/gallery.html</loc></url>
   <url><loc>https://devkarancyberonline.com/inquiry.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/banking.html</loc></url>
   <url><loc>https://devkarancyberonline.com/insurance.html</loc></url>
   <url><loc>https://devkarancyberonline.com/contact.html</loc></url>
   <url><loc>https://devkarancyberonline.com/tour-travels.html</loc></url>
-  <url><loc>https://devkarancyberonline.com/credit-card.html</loc></url>
+  <url><loc>https://devkarancyberonline.com/financial-services.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
