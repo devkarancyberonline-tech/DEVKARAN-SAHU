@@ -343,6 +343,17 @@ body{
 .dco-footer-copy{margin:18px auto 0;color:#465b7c;font-size:13px}
 @media(max-width:760px){.dco-footer{padding:22px 14px 16px!important}.dco-footer-main{grid-template-columns:1fr;gap:16px}.dco-footer-banner{max-height:none}.dco-footer-shop{max-width:420px}.dco-footer-shop img{height:auto;max-height:300px}.dco-footer-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dco-footer-nav a{font-size:13px;min-height:38px;padding:8px 6px}.dco-footer-contact strong{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.dco-footer-nav a{transition:none}}
+
+/* Homepage address card aligned with the Contact Us page */
+.address-map{grid-template-columns:1fr 1fr;gap:28px;align-items:stretch;padding:24px;border:1px solid #dce7fa;border-radius:18px;background:linear-gradient(135deg,#fff,#eef5ff);box-shadow:0 10px 28px #17366f10}
+.address-map .address-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;min-width:0;padding:34px 26px;border:1px solid #d7e3f7;border-radius:24px;background:linear-gradient(145deg,#f1f6ff,#e5edff);box-shadow:inset 0 1px 0 #fff,0 8px 20px #17366f0b;color:#17366f;font-size:clamp(16px,1.65vw,20px);line-height:1.75}
+.address-map .address-business{display:block;margin-bottom:4px;font-size:clamp(19px,2vw,24px);line-height:1.4}
+.address-map .address-card span{display:block}
+.address-map .address-map-button{display:inline-block;margin:18px 0 0;padding:14px 24px;border-radius:7px;background:linear-gradient(110deg,#2052c9,#1768b5);box-shadow:0 6px 16px #1746b533;color:#fff;text-decoration:none;font-family:Georgia,'Times New Roman',serif;font-size:clamp(16px,1.7vw,21px);line-height:1.4}
+.address-map .address-map-button:hover{background:linear-gradient(110deg,#123b8c,#2052c9)}
+.address-map .map{height:100%;min-height:330px;border-radius:18px;border:1px solid #dce7fa}
+@media(max-width:760px){.address-map{grid-template-columns:1fr;gap:18px;padding:16px}.address-map .address-card{padding:26px 18px;gap:10px;font-size:15px;line-height:1.8}.address-map .address-business{font-size:19px}.address-map .address-map-button{margin-top:12px;padding:13px 20px;font-size:17px}.address-map .map{height:280px;min-height:280px}}
+@media(max-width:420px){.address-map .address-card{padding:22px 13px;font-size:13px}.address-map .address-business{font-size:17px}.address-map .address-map-button{font-size:15px}}
 </style>
 </head>
 <body id="home">
@@ -423,15 +434,22 @@ body{
 
 
  
- <section class="address-map anchor" id="contact">
-  <div class="address">95/1, DASHRATH BAG COLONY,<br>BEHIND<br>VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,<br>NR NANDBAG PULIYA, INDORE, M. P. - 452015</div>
+ <section class="address-map anchor" id="contact" aria-label="दुकान का पता और लोकेशन">
+  <div class="address address-card">
+   <strong class="address-business">DEVKARAN CYBER ONLINE</strong>
+   <span>95/1, DASHRATH BAG COLONY,</span>
+   <span>BEHIND VIDHYA VARIDHI BAL VINAY MANDIR SCHOOL,</span>
+   <span>NR NANDBAG PULIYA,</span>
+   <span>INDORE - 452015, MADHYA PRADESH</span>
+   <a class="cta address-map-button" href="https://www.google.com/maps/place/Devkaran+Cyber+Online/@22.7496718,75.8331525,17z/data=!3m1!4b1!4m6!3m5!1s0x396303510125f709:0x2f69bdfd016475fc!8m2!3d22.7496669!4d75.8357274" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+  </div>
   <iframe
-  class="map"
-  title="Devkaran Cyber Online Location"
-  loading="lazy"
-  allowfullscreen
-  src="https://www.google.com/maps?q=Devkaran+Cyber+Online,+Indore&ll=22.7496669,75.8357274&z=17&output=embed">
-</iframe>
+   class="map"
+   title="Devkaran Cyber Online Google Maps location"
+   loading="lazy"
+   allowfullscreen
+   src="https://www.google.com/maps?q=Devkaran+Cyber+Online&ll=22.7496669,75.8357274&z=17&output=embed">
+  </iframe>
  </section>
 </main>
 <footer class="footer dco-footer">
