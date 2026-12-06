@@ -27,6 +27,8 @@ jobs:
         run: npm install --no-save sharp
       - name: Convert and compress site images
         run: node scripts/optimize-images.mjs
+      - name: Generate responsive homepage images and reserve layout space
+        run: node scripts/responsive-home-images.mjs
       - name: Commit optimized assets
         run: |
           git config user.name "github-actions[bot]"
