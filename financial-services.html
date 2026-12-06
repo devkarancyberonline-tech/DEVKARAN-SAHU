@@ -247,8 +247,8 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
 /* Shared shop photo and contact footer */
 .footer-shop-photo{display:block;width:100%;max-width:340px;margin:0 auto;border:2px solid rgba(255,255,255,.35);border-radius:14px;overflow:hidden;background:#101a2d;box-shadow:0 8px 24px rgba(0,0,0,.22)}
 .footer-shop-photo img{display:block;width:100%;height:220px;object-fit:contain;background:#101a2d}
-.footer .footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important;align-items:center}
-@media(max-width:760px){.footer .footer-main{grid-template-columns:1fr!important;gap:16px!important}.footer-shop-photo{max-width:100%;width:min(100%,420px)}.footer-shop-photo img{height:auto;max-height:320px}}
+.footer .dco-footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important;align-items:center}
+@media(max-width:760px){.footer .dco-footer-main{grid-template-columns:1fr!important;gap:16px!important}.footer-shop-photo{max-width:100%;width:min(100%,420px)}.footer-shop-photo img{height:auto;max-height:320px}}
 
 /* Keep the business name white on every page and every link state */
 .header .brand,.header .brand:link,.header .brand:visited,.header .brand:hover,.header .brand:active{
@@ -333,7 +333,7 @@ h2{font-size:clamp(23px,2.4vw,30px)!important;line-height:1.3!important;font-wei
 h3{font-size:clamp(18px,1.8vw,22px)!important;line-height:1.35!important;font-weight:700!important}
 .card{border:1px solid var(--dco-border)!important;border-radius:14px!important;box-shadow:var(--dco-shadow)!important}
 .footer{background:linear-gradient(135deg,#eaf3ff 0%,#f4f8ff 55%,#e5f2ff 100%)!important;color:#31445f!important;padding:26px 0 22px!important;text-align:center!important}
-.footer .footer-main{width:min(calc(100% - 40px),1155px)!important;margin:0 auto!important;display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important;gap:24px!important;align-items:center!important}
+.footer .dco-footer-main{width:min(calc(100% - 40px),1155px)!important;margin:0 auto!important;display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important;gap:24px!important;align-items:center!important}
 .footer .dco-footer-business{min-width:0}
 .footer .dco-footer-banner{display:block;width:100%;height:auto;max-height:260px;object-fit:contain;border-radius:12px}
 .footer .dco-footer-contact{display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 8px;color:#31445f!important}
@@ -342,10 +342,10 @@ h3{font-size:clamp(18px,1.8vw,22px)!important;line-height:1.35!important;font-we
 .footer .dco-footer-contact a{font-size:14px;font-weight:700;color:#1746a5!important;text-decoration:none}
 .footer .dco-footer-shop{width:100%;max-width:360px;margin:0 auto}
 .footer .dco-footer-shop img{display:block;width:100%;height:auto;max-height:260px;object-fit:contain;border:2px solid #d5e2f5;border-radius:14px;box-shadow:var(--dco-shadow)}
-.footer .footer-nav{width:min(calc(100% - 40px),1155px)!important;margin:22px auto 0!important;display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:10px!important}
-.footer .footer-nav a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:8px 6px!important;border:0!important;border-radius:9px!important;background:linear-gradient(105deg,#1746b5,#1685c5)!important;color:#fff!important;font-family:Arial,Roboto,sans-serif!important;font-size:13px!important;font-weight:700!important;text-decoration:none!important;box-shadow:0 4px 12px rgba(23,70,181,.16)}
-.footer .footer-nav a:hover{background:linear-gradient(105deg,#12336f,#2052c9)!important}
-.footer .footer-copy{margin:18px 12px 0!important;font-size:13px!important;color:#536782!important;text-align:center!important}
+.footer .dco-footer-nav{width:min(calc(100% - 40px),1155px)!important;margin:22px auto 0!important;display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:10px!important}
+.footer .dco-footer-nav a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:8px 6px!important;border:0!important;border-radius:9px!important;background:linear-gradient(105deg,#1746b5,#1685c5)!important;color:#fff!important;font-family:Arial,Roboto,sans-serif!important;font-size:13px!important;font-weight:700!important;text-decoration:none!important;box-shadow:0 4px 12px rgba(23,70,181,.16)}
+.footer .dco-footer-nav a:hover{background:linear-gradient(105deg,#12336f,#2052c9)!important}
+.footer .dco-footer-copy{margin:18px 12px 0!important;font-size:13px!important;color:#536782!important;text-align:center!important}
 @media(max-width:900px){
  .header{padding:8px 14px!important}
  .header .nav{gap:10px!important}
@@ -359,12 +359,12 @@ h3{font-size:clamp(18px,1.8vw,22px)!important;line-height:1.35!important;font-we
  .header .nav{display:none!important;order:4!important;flex:0 0 100%!important;width:100%!important;margin:0!important;padding:7px 0 3px!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;overflow:visible!important;white-space:normal!important}
  .header .nav.is-open{display:flex!important}
  .header .nav a{display:block!important;width:100%!important;padding:11px 12px!important;font-size:15px!important;line-height:1.35!important;border-top:1px solid #ffffff24!important}
- .footer .footer-main{grid-template-columns:minmax(0,1fr)!important;width:calc(100% - 28px)!important;gap:16px!important}
+ .footer .dco-footer-main{grid-template-columns:minmax(0,1fr)!important;width:calc(100% - 28px)!important;gap:16px!important}
  .footer .dco-footer-banner{max-height:220px}
  .footer .dco-footer-shop{max-width:420px}
  .footer .dco-footer-shop img{max-height:320px}
- .footer .footer-nav{width:calc(100% - 28px)!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important}
- .footer .footer-nav a{min-height:42px;font-size:12px!important;padding:8px 4px!important}
+ .footer .dco-footer-nav{width:calc(100% - 28px)!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important}
+ .footer .dco-footer-nav a{min-height:42px;font-size:12px!important;padding:8px 4px!important}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
@@ -867,8 +867,8 @@ h3{font-size:clamp(18px,1.8vw,22px)!important;line-height:1.35!important;font-we
 /* Shared shop photo and contact footer */
 .footer-shop-photo{display:block;width:100%;max-width:340px;margin:0 auto;border:2px solid rgba(255,255,255,.35);border-radius:14px;overflow:hidden;background:#101a2d;box-shadow:0 8px 24px rgba(0,0,0,.22)}
 .footer-shop-photo img{display:block;width:100%;height:220px;object-fit:contain;background:#101a2d}
-.footer .footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important;align-items:center}
-@media(max-width:760px){.footer .footer-main{grid-template-columns:1fr!important;gap:16px!important}.footer-shop-photo{max-width:100%;width:min(100%,420px)}.footer-shop-photo img{height:auto;max-height:320px}}
+.footer .dco-footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)!important;gap:20px!important;align-items:center}
+@media(max-width:760px){.footer .dco-footer-main{grid-template-columns:1fr!important;gap:16px!important}.footer-shop-photo{max-width:100%;width:min(100%,420px)}.footer-shop-photo img{height:auto;max-height:320px}}
 
 /* Keep the business name white on every page and every link state */
 .header .brand,.header .brand:link,.header .brand:visited,.header .brand:hover,.header .brand:active{
