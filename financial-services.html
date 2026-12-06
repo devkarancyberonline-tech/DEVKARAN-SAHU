@@ -761,15 +761,15 @@ body{background:var(--cc-bg);color:var(--cc-ink);font-family:Inter,Arial,Roboto,
 <style>
 .bank-directory{margin:24px 0}.bank-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0}
 .bank-tools input,.bank-tools select{font:inherit;padding:12px;border:1px solid #c8ced8;border-radius:7px;min-width:220px;flex:1;background:#fff}
-#bankCount{font-weight:700;color:#1746b5}.bank-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#bankCount{font-weight:700;color:#1746b5}.bank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .bank-item{border:1px solid #dce2ec;border-radius:12px;padding:16px;background:#fff;box-shadow:0 2px 7px #0000000a;min-width:0}
 .bank-head{display:flex;align-items:center;gap:14px;min-height:70px}.bank-logo-wrap{position:relative;width:64px;height:64px;flex:none}.bank-logo-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:1px solid #d7e3f5;border-radius:11px;background:linear-gradient(145deg,#eaf2ff,#d8e7ff);color:#1746a2;font-size:19px;font-weight:800;letter-spacing:-.5px}.bank-logo{position:absolute;inset:0;width:64px;height:64px;object-fit:contain;border:1px solid #eee;border-radius:11px;padding:5px;background:#fff;flex:none}
 .bank-name{font-weight:700;color:#173f94}.bank-type{font-size:12px;color:#667085;margin-top:2px}
 .bank-item details{border-top:1px solid #edf0f4;margin-top:12px;padding-top:9px}.bank-item summary{cursor:pointer;font-weight:700;color:#2052c9}
 .bank-item p{font-size:14px;margin:9px 0}.bank-item ul{font-size:14px;padding-left:20px;margin:6px 0}.bank-official{display:inline-block;color:#1746b5;font-weight:700;font-size:13px;margin-top:6px}
 .bank-general .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:800px){.bank-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bank-general .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:540px){.bank-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.bank-item{padding:8px}.bank-head{gap:9px;min-height:64px}.bank-logo-wrap{width:54px;height:54px}.bank-logo{width:54px;height:54px;padding:4px}.bank-logo-fallback{font-size:16px}.bank-name{font-size:13px;overflow-wrap:anywhere}.bank-type{font-size:10px}.bank-general .cards{grid-template-columns:1fr}.bank-tools input,.bank-tools select{min-width:100%;width:100%}}
+@media(max-width:800px){.bank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bank-general .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.bank-grid{grid-template-columns:1fr;gap:10px}.bank-item{padding:12px}.bank-head{gap:9px;min-height:64px}.bank-logo-wrap{width:54px;height:54px}.bank-logo{width:54px;height:54px;padding:4px}.bank-logo-fallback{font-size:16px}.bank-name{font-size:13px;overflow-wrap:anywhere}.bank-type{font-size:10px}.bank-general .cards{grid-template-columns:1fr}.bank-tools input,.bank-tools select{min-width:100%;width:100%}}
 
 /* Shared shop photo and contact footer */
 .footer-shop-photo{display:block;width:100%;max-width:340px;margin:0 auto;border:2px solid rgba(255,255,255,.35);border-radius:14px;overflow:hidden;background:#101a2d;box-shadow:0 8px 24px rgba(0,0,0,.22)}
