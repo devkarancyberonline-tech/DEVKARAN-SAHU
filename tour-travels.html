@@ -232,7 +232,7 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
 <h1>बस, ट्रेन और फ्लाइट टिकट बुकिंग</h1>
 <p>आपकी यात्रा को आसान और सुविधाजनक बनाने के लिए</p>
 <p><b>Devkaran Cyber Online, Indore</b></p>
-<a class="btn" href="tel:9688888462">Call Now: 96888 88462</a>
+<a class="btn" href="tel:+919688888462">Call Now: 96888 88462</a>
 </section>
 
 <main class="container travel-main">
@@ -346,7 +346,7 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
       <img class="dco-footer-banner" src="online-services-details.webp" alt="Devkaran Cyber Online की सेवाएँ और संपर्क विवरण" loading="lazy" decoding="async">
       <div class="dco-footer-contact">
         <strong>Devkaran Cyber Online</strong>
-        <span>95/1, Dashrath Bagh Colony, Indore, Madhya Pradesh – 452015</span>
+        <span>95/1, Dashrath Bagh, Indore, Madhya Pradesh – 452015</span>
         <a href="tel:+919688888462">📞 96888 88462</a>
         <a href="mailto:devkarancyberonline@gmail.com">✉ devkarancyberonline@gmail.com</a>
       </div>
@@ -375,13 +375,13 @@ body{background:linear-gradient(180deg,#f2f7ff 0%,#fff 42%,#f4f8ff 100%);color:#
   if(!button||!nav)return;
   function closeMenu(){
     button.setAttribute('aria-expanded','false');
-    button.setAttribute('aria-label','Open navigation menu');
+    button.setAttribute('aria-label','मेन्यू खोलें');
     nav.classList.remove('is-open');
   }
   button.addEventListener('click',function(){
     var open=button.getAttribute('aria-expanded')==='true';
     button.setAttribute('aria-expanded',String(!open));
-    button.setAttribute('aria-label',open?'Open navigation menu':'Close navigation menu');
+    button.setAttribute('aria-label',open?'मेन्यू खोलें':'मेन्यू बंद करें');
     nav.classList.toggle('is-open',!open);
   });
   nav.addEventListener('click',function(event){
