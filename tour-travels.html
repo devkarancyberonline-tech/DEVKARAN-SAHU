@@ -795,4 +795,39 @@ input,textarea,select{border-color:#d7b9a3!important}
 :focus-visible{outline-color:#a65f43!important}
 @media(max-width:760px){.nav{background:#75402f!important}.nav a{color:#fff!important}}
 </style>
+
+<style id="dco-tour-image-final-fix">
+/* Restore full-size destination photography in the Darshan and Outstation cards.
+   Earlier legacy rules were shrinking these image frames to 105–116px. */
+.darshan-section .darshan-art{
+  display:block!important;position:relative!important;height:190px!important;
+  overflow:hidden!important;
+}
+.darshan-section .darshan-art img{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;object-position:center!important;
+}
+.darshan-section .darshan-image-credit{
+  position:absolute!important;right:8px!important;bottom:8px!important;z-index:2!important;
+}
+.outstation-section .outstation-visual{
+  display:block!important;position:relative!important;height:184px!important;
+  overflow:hidden!important;
+}
+.outstation-section .outstation-visual img{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;object-position:center!important;
+}
+.outstation-section .outstation-visual-label{
+  position:absolute!important;left:10px!important;top:10px!important;z-index:2!important;
+}
+.outstation-section .outstation-image-credit{
+  position:absolute!important;right:8px!important;bottom:8px!important;z-index:2!important;
+}
+@media(max-width:600px){
+  .darshan-section .darshan-art{height:205px!important}
+  .outstation-section .outstation-visual{height:205px!important}
+}
+</style>
+
 </body></html>
