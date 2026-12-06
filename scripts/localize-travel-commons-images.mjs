@@ -26,6 +26,11 @@ let html = await fs.readFile(htmlPath, "utf8");
 let downloaded = 0;
 
 for (const [url, filename, quality = 84] of images) {
+  const outputPath = path.join(assetsDir, filename);
+  if (!html.includes(url)) {
+    if (html.includes(outputPath)) continue;
+    throw new Error(`Source URL not found in ${htmlPath}: ${url}`);
+  }
   let response;
   for (let attempt = 1; attempt <= 6; attempt++) {
     response = await fetch(url, { headers: { "User-Agent": "DevkaranCyberOnline/1.0 (website image localization)" } });
@@ -41,9 +46,7 @@ for (const [url, filename, quality = 84] of images) {
   if (!type.startsWith("image/")) throw new Error(`Unexpected content type ${type}: ${url}`);
   const input = Buffer.from(await response.arrayBuffer());
   if (input.length < 1000) throw new Error(`Downloaded image is unexpectedly small: ${url}`);
-  const outputPath = path.join(assetsDir, filename);
   await sharp(input).rotate().webp({ quality, effort: 5 }).toFile(outputPath);
-  if (!html.includes(url)) throw new Error(`Source URL not found in ${htmlPath}: ${url}`);
   html = html.replaceAll(url, outputPath);
   downloaded++;
   await new Promise(resolve => setTimeout(resolve, 1800));
