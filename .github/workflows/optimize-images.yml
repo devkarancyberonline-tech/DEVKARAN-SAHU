@@ -25,6 +25,8 @@ jobs:
           node-version: "20"
       - name: Install image processor
         run: npm install --no-save sharp
+      - name: Download and locally optimize Wikimedia travel photos
+        run: node scripts/localize-travel-commons-images.mjs
       - name: Convert and compress site images
         run: node scripts/optimize-images.mjs
       - name: Generate responsive homepage images and reserve layout space
