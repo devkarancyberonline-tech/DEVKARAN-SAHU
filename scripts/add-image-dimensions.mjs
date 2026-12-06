@@ -9,21 +9,21 @@ let skipped = 0;
 
 for (const file of htmlFiles) {
   let html = await fs.readFile(file, "utf8");
-  const tags = [...html.matchAll(/<img\\b[^>]*>/gi)];
+  const tags = [...html.matchAll(/<img\b[^>]*>/gi)];
   for (const match of tags) {
     const tag = match[0];
-    const srcMatch = tag.match(/\\bsrc=["']([^"']+)["']/i);
-    if (!srcMatch || /^https?:|^data:|^\\/\\//i.test(srcMatch[1])) { skipped++; continue; }
+    const srcMatch = tag.match(/\bsrc=["']([^"']+)["']/i);
+    if (!srcMatch || /^https?:|^data:|^\/\//i.test(srcMatch[1])) { skipped++; continue; }
     const cleanSrc = decodeURIComponent(srcMatch[1].split(/[?#]/)[0]);
-    const imagePath = path.normalize(cleanSrc.replace(/^\\//, ""));
+    const imagePath = path.normalize(cleanSrc.replace(/^\//, ""));
     if (imagePath.startsWith("..") || !(await fs.stat(imagePath).catch(() => null))) { skipped++; continue; }
-    if (/\\bwidth=["']\\d+["']/i.test(tag) && /\\bheight=["']\\d+["']/i.test(tag)) continue;
+    if (/\bwidth=["']\d+["']/i.test(tag) && /\bheight=["']\d+["']/i.test(tag)) continue;
     try {
       const meta = await sharp(imagePath).metadata();
       if (!meta.width || !meta.height) { skipped++; continue; }
       let replacement = tag;
-      if (!/\\bwidth=["']\\d+["']/i.test(replacement)) replacement = replacement.replace(/\\s*\\/?>(?=$)/, ` width="${meta.width}"$&`);
-      if (!/\\bheight=["']\\d+["']/i.test(replacement)) replacement = replacement.replace(/\\s*\\/?>(?=$)/, ` height="${meta.height}"$&`);
+      if (!/\bwidth=["']\d+["']/i.test(replacement)) replacement = replacement.replace(/\s*\/?>$/, (ending) => \` width="\${meta.width}"\${ending}\`);
+      if (!/\bheight=["']\d+["']/i.test(replacement)) replacement = replacement.replace(/\s*\/?>$/, (ending) => \` height="\${meta.height}"\${ending}\`);
       html = html.replace(tag, replacement);
       updated++;
     } catch { skipped++; }
