@@ -63,6 +63,21 @@ input:focus,select:focus,textarea:focus{border-color:#2871db;box-shadow:0 0 0 3p
  color:#fff!important;
  text-decoration:none!important;
 }
+
+/* Customer thank-you confirmation modal */
+.thankyou-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:18px;background:#071a3dcc;backdrop-filter:blur(5px)}
+.thankyou-modal.is-visible{display:flex}
+.thankyou-dialog{position:relative;width:min(100%,480px);padding:30px 24px 24px;text-align:center;border:1px solid #d5e4ff;border-radius:22px;background:linear-gradient(145deg,#fff,#eef5ff);box-shadow:0 24px 70px #00163d66;animation:thankyou-pop .22s ease-out}
+@keyframes thankyou-pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.thankyou-mark{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 13px;border-radius:50%;background:#e3efff;color:#2052c9;font-size:27px}
+.thankyou-dialog h2{margin:0 0 10px;color:#17366f;font-size:clamp(22px,5vw,28px)}
+.thankyou-dialog p{margin:9px 0;color:#354d70;line-height:1.75}
+.thankyou-dialog .thankyou-tagline{color:#1746b5;font-weight:800;font-size:16px}
+.thankyou-dialog .thankyou-note{padding:10px 12px;border-radius:10px;background:#fff6df;color:#75520c;font-size:13px}
+.thankyou-actions{display:grid;gap:9px;margin-top:18px}
+.thankyou-send{display:block;width:100%;padding:13px 16px;border:0;border-radius:11px;background:linear-gradient(100deg,#16a05d,#07864d);color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.thankyou-close{display:block;width:100%;padding:10px;border:1px solid #cbdaf0;border-radius:11px;background:#fff;color:#345071;font:inherit;font-weight:700;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.thankyou-dialog{animation:none}}
 </style>
 
 <script type="application/ld+json">
@@ -166,6 +181,17 @@ input:focus,select:focus,textarea:focus{border-color:#2871db;box-shadow:0 0 0 3p
 </form>
 </section>
 </main>
+
+<div class="thankyou-modal" id="thankyou-modal" role="presentation" aria-hidden="true">
+ <section class="thankyou-dialog" role="dialog" aria-modal="true" aria-labelledby="thankyou-title" aria-describedby="thankyou-description">
+  <div class="thankyou-mark" aria-hidden="true">♥</div>
+  <h2 id="thankyou-title">आपका बहुत-बहुत धन्यवाद!</h2>
+  <p id="thankyou-description">देवकरण साइबर ऑनलाइन की सुविधाओं का लाभ लेने और हमसे जुड़ने के लिए आपका हार्दिक धन्यवाद। हमें उम्मीद है कि हमारी सेवाएँ आपके लिए उपयोगी रहेंगी।</p>
+  <p class="thankyou-tagline">“आपका विश्वास, हमारी पहचान — आपकी सेवा का अवसर हमें फिर मिले, यही हमारी कामना है।”</p>
+  <p class="thankyou-note">आपकी इंक्वायरी WhatsApp पर तैयार है। उसे हमें भेजने के लिए नीचे बटन दबाएँ और WhatsApp में <strong>Send</strong> करें।</p>
+  <div class="thankyou-actions"><button class="thankyou-send" id="thankyou-send" type="button">WhatsApp पर इंक्वायरी भेजें ↗</button><button class="thankyou-close" id="thankyou-close" type="button">अभी नहीं</button></div>
+ </section>
+</div>
 <footer class="footer dco-footer">
   <div class="dco-footer-main">
     <div class="dco-footer-business">
@@ -202,6 +228,15 @@ const caption=document.getElementById('service-picker-caption');
 const selectedBox=document.getElementById('selected-services');
 const error=document.getElementById('service-error');
 const otherField=document.getElementById('other-service-field');
+const thankyouModal=document.getElementById('thankyou-modal');
+const thankyouSend=document.getElementById('thankyou-send');
+const thankyouClose=document.getElementById('thankyou-close');
+let pendingWhatsAppUrl='';
+function closeThankyou(){thankyouModal.classList.remove('is-visible');thankyouModal.setAttribute('aria-hidden','true');}
+thankyouClose.addEventListener('click',closeThankyou);
+thankyouModal.addEventListener('click',function(event){if(event.target===thankyouModal)closeThankyou();});
+document.addEventListener('keydown',function(event){if(event.key==='Escape'&&thankyouModal.classList.contains('is-visible'))closeThankyou();});
+thankyouSend.addEventListener('click',function(){if(!pendingWhatsAppUrl)return;window.open(pendingWhatsAppUrl,'_blank','noopener,noreferrer');closeThankyou();});
 const boxes=Array.from(menu.querySelectorAll('input[name="services"]'));
 function selectedServices(){return boxes.filter(box=>box.checked).map(box=>box.value);}
 function closeMenu(){menu.hidden=true;trigger.setAttribute('aria-expanded','false');}
@@ -231,9 +266,11 @@ form.addEventListener('submit',function(event){
  const details=document.getElementById('details').value.trim();
  const time=document.getElementById('time').value||'कोई भी समय';
  const message='नई Customer Enquiry - Devkaran Cyber Online\n\nग्राहक का नाम: '+name+'\nमोबाइल नंबर: '+phone+'\nचुनी गई सेवाएँ: '+service+(service.includes('Other Services')&&otherService?'\nअन्य सेवा का विवरण: '+otherService:'')+'\nशहर / क्षेत्र: '+city+'\nकाम की जानकारी: '+details+'\nसंपर्क का पसंदीदा समय: '+time;
- document.getElementById('success-message').style.display='block';
  const url='https://wa.me/919688888462?text='+encodeURIComponent(message);
- window.open(url,'_blank','noopener,noreferrer');
+ pendingWhatsAppUrl=url;
+ thankyouModal.classList.add('is-visible');
+ thankyouModal.setAttribute('aria-hidden','false');
+ thankyouSend.focus();
 });
 renderSelection();
 })();
