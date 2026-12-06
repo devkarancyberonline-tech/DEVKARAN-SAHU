@@ -5,6 +5,7 @@ import sharp from "sharp";
 const htmlPath = "tour-travels.html";
 const assetsDir = "images/travel-commons";
 const images = [
+  ["https://pbs.twimg.com/media/G3yYO4yWMAA4kck.jpg", "csc-safar-partner-logo.webp", 90],
   ["https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/The_Flute_Player-Krishna.jpg/960px-The_Flute_Player-Krishna.jpg", "krishna-flute.webp"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/960px-Mahakaleshwar_Temple%2C_Ujjain.jpg", "mahakaleshwar-ujjain.webp"],
   ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Omkareshwar_Temple_06.jpg/960px-Omkareshwar_Temple_06.jpg", "omkareshwar-temple.webp"],
@@ -24,7 +25,7 @@ await fs.mkdir(assetsDir, { recursive: true });
 let html = await fs.readFile(htmlPath, "utf8");
 let downloaded = 0;
 
-for (const [url, filename] of images) {
+for (const [url, filename, quality = 84] of images) {
   let response;
   for (let attempt = 1; attempt <= 6; attempt++) {
     response = await fetch(url, { headers: { "User-Agent": "DevkaranCyberOnline/1.0 (website image localization)" } });
@@ -41,7 +42,7 @@ for (const [url, filename] of images) {
   const input = Buffer.from(await response.arrayBuffer());
   if (input.length < 1000) throw new Error(`Downloaded image is unexpectedly small: ${url}`);
   const outputPath = path.join(assetsDir, filename);
-  await sharp(input).rotate().webp({ quality: 84, effort: 5 }).toFile(outputPath);
+  await sharp(input).rotate().webp({ quality, effort: 5 }).toFile(outputPath);
   if (!html.includes(url)) throw new Error(`Source URL not found in ${htmlPath}: ${url}`);
   html = html.replaceAll(url, outputPath);
   downloaded++;
