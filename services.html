@@ -1077,4 +1077,39 @@ input,textarea,select{border-color:#d7b9a3!important}
 :focus-visible{outline-color:#a65f43!important}
 @media(max-width:760px){.nav{background:#75402f!important}.nav a{color:#fff!important}}
 </style>
+
+<style id="services-mobile-contrast-final">
+/* Restore a dark hero so white heading and trust tags remain readable */
+.page-hero{
+  background:radial-gradient(ellipse at 12% 12%,rgba(92,171,255,.30),transparent 34%),
+             radial-gradient(ellipse at 88% 88%,rgba(54,211,190,.18),transparent 30%),
+             linear-gradient(125deg,#102653 0%,#1746a5 52%,#246ed0 100%)!important;
+  color:#fff!important;
+}
+.page-hero h1,.page-hero p{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.22)!important}
+.page-hero .hero-kicker,.page-hero .hero-points span{color:#fff!important}
+.page-hero .hero-kicker{background:rgba(255,255,255,.13)!important}
+.page-hero .hero-points span{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.28)!important}
+/* Improve poster gallery spacing without cropping poster artwork */
+.official-posters .poster-card{padding:6px!important}
+.official-posters .poster-card a{background:#fff!important}
+.official-posters .poster-card img{object-fit:contain!important}
+/* White title on the dark service-price contact panel */
+.price-contact h2{color:#fff!important;text-shadow:0 1px 3px #10264d!important}
+/* Correct the second contact number printed in the footer banner */
+.dco-footer-business{position:relative!important}
+.dco-footer-business:after{
+  content:"99266-66152";
+  position:absolute;top:14%;right:3%;width:26%;height:5.5%;
+  display:flex;align-items:center;justify-content:center;
+  box-sizing:border-box;padding:0 2px;border-radius:2px;
+  background:#fff2c7;color:#17366f;
+  font-family:Arial,Roboto,sans-serif;font-size:clamp(8px,1.35vw,13px);
+  line-height:1;font-weight:800;white-space:nowrap;z-index:2;
+}
+@media(max-width:760px){
+  .dco-footer-business:after{font-size:clamp(8px,2vw,12px);top:14%;right:3%;width:27%;height:5.5%}
+}
+</style>
+
 </body></html>
