@@ -337,6 +337,30 @@ header.header > a.brand:hover,
 header.header > a.brand:active,
 .header .brand { color:#ffffff !important; }
 </style>
+
+<style id="dco-enquiry-menu-highlight">
+/* Make the Enquiry menu item unmistakable across the website */
+header nav a[href="/inquiry"], header .nav a[href="/inquiry"], nav#main-navigation a[href="/inquiry"]{
+  position:relative!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  padding:9px 16px!important;margin:0 2px!important;border:2px solid #fff4c2!important;border-radius:999px!important;
+  background:linear-gradient(135deg,#ffe36b 0%,#ffc928 55%,#f4a900 100%)!important;
+  color:#39200d!important;font-weight:900!important;font-size:14px!important;letter-spacing:.2px!important;
+  text-decoration:none!important;text-shadow:none!important;box-shadow:0 0 0 2px #8b552c,0 4px 14px #24100055!important;
+  animation:dco-enquiry-pulse 2s ease-in-out infinite;
+}
+header nav a[href="/inquiry"]::before, header .nav a[href="/inquiry"]::before, nav#main-navigation a[href="/inquiry"]::before{content:"✦";font-size:15px;color:#75402f}
+header nav a[href="/inquiry"]:hover, header .nav a[href="/inquiry"]:hover, nav#main-navigation a[href="/inquiry"]:hover{
+  background:linear-gradient(135deg,#fff0a3,#ffd34e)!important;transform:translateY(-2px) scale(1.03)!important;box-shadow:0 0 0 2px #8b552c,0 7px 18px #24100066!important;
+}
+@keyframes dco-enquiry-pulse{0%,100%{box-shadow:0 0 0 2px #8b552c,0 4px 14px #24100055}50%{box-shadow:0 0 0 4px #ffe58a,0 0 20px #ffcb35}}
+@media(max-width:760px){
+ header nav a[href="/inquiry"],header .nav a[href="/inquiry"],nav#main-navigation a[href="/inquiry"]{
+  display:flex!important;width:100%!important;min-height:46px!important;margin:7px 0!important;padding:12px 16px!important;border-radius:10px!important;
+  justify-content:flex-start!important;font-size:16px!important;box-shadow:inset 0 0 0 1px #fff8d9,0 4px 12px #24100044!important;
+ }
+}
+@media(prefers-reduced-motion:reduce){header nav a[href="/inquiry"],header .nav a[href="/inquiry"],nav#main-navigation a[href="/inquiry"]{animation:none!important}}
+</style>
 </head><body><header class="header">
 <a href="/" aria-label="होम पेज"><img class="logo" src="dco-logo.webp" alt="Devkaran Cyber Online logo" width="42" height="42" decoding="async" fetchpriority="high" loading="eager"></a>
 <a class="brand" href="/">Devkaran Cyber Online</a>
