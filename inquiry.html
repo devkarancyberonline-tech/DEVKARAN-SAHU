@@ -449,7 +449,7 @@ form.addEventListener('submit',function(event){
  const allowedTypes=['application/pdf','image/jpeg','image/png'];
  if(files.some(file=>!allowedTypes.includes(file.type))){alert('कृपया केवल PDF, JPG या PNG फाइल अपलोड करें।');return;}
  if(totalBytes>10*1024*1024){alert('सभी दस्तावेजों का कुल आकार 10 MB से कम रखें।');return;}
- const message='नई Customer Enquiry - Devkaran Cyber Online\\n\\nग्राहक का नाम: '+name+'\\nमोबाइल नंबर: '+phone+'\\nचुनी गई सेवाएँ: '+service+(service.includes('Other Services')&&otherService?'\\nअन्य सेवा का विवरण: '+otherService:'')+'\\nशहर / क्षेत्र: '+city+'\\nकाम की जानकारी: '+details+'\\nसंपर्क का पसंदीदा समय: '+time+'\\nअपलोड किए गए दस्तावेज: '+(files.length?files.map(file=>file.name).join(', '):'कोई दस्तावेज नहीं');
+ const message='नई Customer Enquiry - Devkaran Cyber Online\n\nग्राहक का नाम: '+name+'\nमोबाइल नंबर: '+phone+'\nचुनी गई सेवाएँ: '+service+(service.includes('Other Services')&&otherService?'\nअन्य सेवा का विवरण: '+otherService:'')+'\nशहर / क्षेत्र: '+city+'\nकाम की जानकारी: '+details+'\nसंपर्क का पसंदीदा समय: '+time+'\nअपलोड किए गए दस्तावेज: '+(files.length?files.map(file=>file.name).join(', '):'कोई दस्तावेज नहीं');
  document.getElementById('email-enquiry-message').value=message;
  const url='https://wa.me/919688888462?text='+encodeURIComponent(message);
  pendingWhatsAppUrl=url;
