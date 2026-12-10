@@ -303,7 +303,7 @@ header.header > a.brand:active,
 <section class="hero"><div class="eyebrow">आपकी सुविधा, हमारी प्राथमिकता</div><h1>Online Service Enquiry in Indore</h1><p>जिस सेवा का काम करवाना है, उसकी जानकारी नीचे भरें। आपकी इंक्वायरी WhatsApp पर भेजने के लिए मैसेज तैयार हो जाएगा।</p><a class="home-btn" href="/">← होम पेज पर वापस जाएँ</a></section>
 <section class="panel">
 <div class="intro-note">कृपया सही जानकारी भरें ताकि हम आपसे संपर्क करके आपकी सेवा के बारे में मार्गदर्शन कर सकें। <strong>यह फॉर्म सीधे आपके WhatsApp पर मैसेज तैयार करेगा।</strong></div>
-<form id="enquiry-form" action="https://formsubmit.co/devkarancyberonline@gmail.com" method="POST" enctype="multipart/form-data" target="formsubmit-frame">
+<form id="enquiry-form" action="https://formsubmit.co/devkarancyberonline@gmail.com" method="POST" enctype="multipart/form-data" target="_blank">
 <input type="hidden" name="_subject" value="New Enquiry + Documents | Devkaran Cyber Online">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_url" value="https://devkarancyberonline.com/inquiry">
@@ -349,8 +349,8 @@ header.header > a.brand:active,
 <div class="field wide"><label for="details">काम की पूरी जानकारी *</label><textarea id="details" name="details" placeholder="आपको क्या काम करवाना है? जरूरी जानकारी लिखें..." required maxlength="1500"></textarea></div>
 <div class="field wide"><label for="time">संपर्क करने का पसंदीदा समय (वैकल्पिक)</label><select id="time" name="time"><option value="">कोई भी समय</option><option>सुबह 9 बजे से दोपहर 12 बजे</option><option>दोपहर 12 बजे से शाम 4 बजे</option><option>शाम 4 बजे से रात 9 बजे</option></select></div>
 <div class="field wide"><label for="customer-documents">जरूरी दस्तावेज अपलोड करें (एक या अधिक)</label><div class="document-upload-list"><label for="customer-document-1">दस्तावेज 1</label><input class="customer-document-input" id="customer-document-1" name="document_1" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-2">दस्तावेज 2</label><input class="customer-document-input" id="customer-document-2" name="document_2" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-3">दस्तावेज 3</label><input class="customer-document-input" id="customer-document-3" name="document_3" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-4">दस्तावेज 4</label><input class="customer-document-input" id="customer-document-4" name="document_4" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-5">दस्तावेज 5</label><input class="customer-document-input" id="customer-document-5" name="document_5" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"></div><span class="hint">अधिकतम 5 दस्तावेज • PDF, JPG या PNG • सभी फाइलों का कुल आकार 10 MB तक। केवल जरूरी दस्तावेज अपलोड करें। OTP, पासवर्ड, ATM PIN, CVV या बैंकिंग गोपनीय जानकारी अपलोड न करें।</span><span class="hint" id="upload-size-status" aria-live="polite">आप चाहें तो बिना दस्तावेज के भी enquiry भेज सकते हैं।</span></div>
-<iframe name="formsubmit-frame" title="Enquiry submission" style="display:none" aria-hidden="true"></iframe>
-<div class="success" id="success-message" role="status">आपकी enquiry ईमेल पर भेजने के लिए जमा की जा रही है। WhatsApp पर भी संदेश भेजने के लिए नीचे बटन दबाएँ।</div>
+
+<div class="success" id="success-message" role="status">ईमेल भेजने का परिणाम नए टैब में दिखाई देगा। वहाँ सफलता या त्रुटि का संदेश जरूर देखें। WhatsApp पर भी संदेश भेजने के लिए नीचे बटन दबाएँ।</div>
 <p class="privacy">गोपनीयता और सुरक्षा: अपलोड की गई फाइलें FormSubmit सेवा के माध्यम से आपके ईमेल पर अटैचमेंट के रूप में भेजी जाएँगी। केवल सेवा के लिए जरूरी दस्तावेज भेजें। OTP, UPI PIN, ATM PIN, CVV या पासवर्ड कभी साझा न करें। WhatsApp संदेश भेजने के लिए आपको स्वयं Send दबाना होगा।</p>
 <button class="submit" type="submit">ईमेल पर इंक्वायरी और दस्तावेज भेजें ↗</button>
 </form>
@@ -363,7 +363,7 @@ header.header > a.brand:active,
   <h2 id="thankyou-title">आपका बहुत-बहुत धन्यवाद!</h2>
   <p id="thankyou-description">देवकरण साइबर ऑनलाइन की सुविधाओं का लाभ लेने और हमसे जुड़ने के लिए आपका हार्दिक धन्यवाद। हमें उम्मीद है कि हमारी सेवाएँ आपके लिए उपयोगी रहेंगी।</p>
   <p class="thankyou-tagline">“आपका विश्वास, हमारी पहचान — आपकी सेवा का अवसर हमें फिर मिले, यही हमारी कामना है।”</p>
-  <p class="thankyou-note">आपकी enquiry और चुने हुए दस्तावेज ईमेल पर भेजने के लिए submit किए जा रहे हैं। अतिरिक्त रूप से WhatsApp पर भी संदेश भेजने के लिए नीचे बटन दबाएँ और वहाँ <strong>Send</strong> करें।</p>
+  <p class="thankyou-note">ईमेल भेजने का परिणाम नए टैब में दिखाई देगा। वहाँ सफलता या त्रुटि का संदेश जरूर देखें। अतिरिक्त रूप से WhatsApp पर भी संदेश भेजने के लिए नीचे बटन दबाएँ और वहाँ <strong>Send</strong> करें।</p>
   <div class="thankyou-actions"><button class="thankyou-send" id="thankyou-send" type="button">WhatsApp पर इंक्वायरी भेजें ↗</button><button class="thankyou-close" id="thankyou-close" type="button">अभी नहीं</button></div>
  </section>
 </div>
