@@ -348,7 +348,7 @@ header.header > a.brand:active,
 <div class="field"><label for="city">शहर / क्षेत्र</label><input id="city" name="city" placeholder="जैसे: इंदौर" maxlength="100"></div>
 <div class="field wide"><label for="details">काम की पूरी जानकारी *</label><textarea id="details" name="details" placeholder="आपको क्या काम करवाना है? जरूरी जानकारी लिखें..." required maxlength="1500"></textarea></div>
 <div class="field wide"><label for="time">संपर्क करने का पसंदीदा समय (वैकल्पिक)</label><select id="time" name="time"><option value="">कोई भी समय</option><option>सुबह 9 बजे से दोपहर 12 बजे</option><option>दोपहर 12 बजे से शाम 4 बजे</option><option>शाम 4 बजे से रात 9 बजे</option></select></div>
-<div class="field wide"><label for="customer-documents">जरूरी दस्तावेज अपलोड करें (एक या अधिक)</label><input id="customer-documents" name="attachment" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" multiple><span class="hint">PDF, JPG या PNG • सभी फाइलों का कुल आकार 10 MB तक। केवल जरूरी दस्तावेज अपलोड करें। OTP, पासवर्ड, ATM PIN, CVV या बैंकिंग गोपनीय जानकारी अपलोड न करें।</span><span class="hint" id="upload-size-status" aria-live="polite">आप चाहें तो बिना दस्तावेज के भी enquiry भेज सकते हैं।</span></div>
+<div class="field wide"><label for="customer-documents">जरूरी दस्तावेज अपलोड करें (एक या अधिक)</label><div class="document-upload-list"><label for="customer-document-1">दस्तावेज 1</label><input class="customer-document-input" id="customer-document-1" name="document_1" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-2">दस्तावेज 2</label><input class="customer-document-input" id="customer-document-2" name="document_2" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-3">दस्तावेज 3</label><input class="customer-document-input" id="customer-document-3" name="document_3" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-4">दस्तावेज 4</label><input class="customer-document-input" id="customer-document-4" name="document_4" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"><label for="customer-document-5">दस्तावेज 5</label><input class="customer-document-input" id="customer-document-5" name="document_5" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"></div><span class="hint">अधिकतम 5 दस्तावेज • PDF, JPG या PNG • सभी फाइलों का कुल आकार 10 MB तक। केवल जरूरी दस्तावेज अपलोड करें। OTP, पासवर्ड, ATM PIN, CVV या बैंकिंग गोपनीय जानकारी अपलोड न करें।</span><span class="hint" id="upload-size-status" aria-live="polite">आप चाहें तो बिना दस्तावेज के भी enquiry भेज सकते हैं।</span></div>
 <iframe name="formsubmit-frame" title="Enquiry submission" style="display:none" aria-hidden="true"></iframe>
 <div class="success" id="success-message" role="status">आपकी enquiry ईमेल पर भेजने के लिए जमा की जा रही है। WhatsApp पर भी संदेश भेजने के लिए नीचे बटन दबाएँ।</div>
 <p class="privacy">गोपनीयता और सुरक्षा: अपलोड की गई फाइलें FormSubmit सेवा के माध्यम से आपके ईमेल पर अटैचमेंट के रूप में भेजी जाएँगी। केवल सेवा के लिए जरूरी दस्तावेज भेजें। OTP, UPI PIN, ATM PIN, CVV या पासवर्ड कभी साझा न करें। WhatsApp संदेश भेजने के लिए आपको स्वयं Send दबाना होगा।</p>
@@ -413,9 +413,11 @@ thankyouModal.addEventListener('click',function(event){if(event.target===thankyo
 document.addEventListener('keydown',function(event){if(event.key==='Escape'&&thankyouModal.classList.contains('is-visible'))closeThankyou();});
 thankyouSend.addEventListener('click',function(){if(!pendingWhatsAppUrl)return;window.open(pendingWhatsAppUrl,'_blank','noopener,noreferrer');closeThankyou();});
 const boxes=Array.from(menu.querySelectorAll('input[name="services"]'));
-const documentInput=document.getElementById('customer-documents');
+const documentInputs=Array.from(document.querySelectorAll('.customer-document-input'));
 const uploadStatus=document.getElementById('upload-size-status');
-documentInput.addEventListener('change',function(){const files=Array.from(documentInput.files||[]);const bytes=files.reduce((sum,file)=>sum+file.size,0);uploadStatus.textContent=files.length?files.length+' फाइल चुनी गईं • कुल आकार '+(bytes/1024/1024).toFixed(2)+' MB':'आप चाहें तो बिना दस्तावेज के भी enquiry भेज सकते हैं।';uploadStatus.style.color=bytes>10*1024*1024?'#b42318':'';});
+function allSelectedFiles(){return documentInputs.flatMap(input=>Array.from(input.files||[]));}
+function updateUploadStatus(){const files=allSelectedFiles();const bytes=files.reduce((sum,file)=>sum+file.size,0);uploadStatus.textContent=files.length?files.length+' फाइल चुनी गईं • कुल आकार '+(bytes/1024/1024).toFixed(2)+' MB':'आप चाहें तो बिना दस्तावेज के भी enquiry भेज सकते हैं।';uploadStatus.style.color=bytes>10*1024*1024?'#b42318':'';}
+documentInputs.forEach(input=>input.addEventListener('change',updateUploadStatus));
 function selectedServices(){return boxes.filter(box=>box.checked).map(box=>box.value);}
 function closeMenu(){menu.hidden=true;trigger.setAttribute('aria-expanded','false');}
 function renderSelection(){
@@ -443,8 +445,7 @@ form.addEventListener('submit',function(event){
  const city=document.getElementById('city').value.trim()||'नहीं बताया';
  const details=document.getElementById('details').value.trim();
  const time=document.getElementById('time').value||'कोई भी समय';
- const fileInput=document.getElementById('customer-documents');
- const files=Array.from(fileInput.files||[]);
+ const files=allSelectedFiles();
  const totalBytes=files.reduce((sum,file)=>sum+file.size,0);
  const allowedTypes=['application/pdf','image/jpeg','image/png'];
  if(files.some(file=>!allowedTypes.includes(file.type))){alert('कृपया केवल PDF, JPG या PNG फाइल अपलोड करें।');return;}
