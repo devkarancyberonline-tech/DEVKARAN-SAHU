@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <meta name="theme-color" content="#75402f">
+<meta http-equiv="refresh" content="8;url=https://devkarancyberonline.com/">
 <title>Enquiry Successfully Received | Devkaran Cyber Online</title>
 <style>
 *{box-sizing:border-box}
@@ -31,7 +32,19 @@ small{display:block;margin-top:24px;color:#765e4e}
 <a href="/">होम पेज पर जाएँ</a>
 <a class="secondary" href="/inquiry">नई Enquiry भेजें</a>
 </div>
+<small id="redirect-countdown" aria-live="polite">8 सेकंड बाद आप अपने आप होम पेज पर पहुँच जाएँगे।</small>
 <small>Devkaran Cyber Online • Indore, Madhya Pradesh</small>
+<script>
+(function(){
+  var remaining=8;
+  var label=document.getElementById("redirect-countdown");
+  var timer=setInterval(function(){
+    remaining--;
+    if(remaining<=0){clearInterval(timer);window.location.replace("https://devkarancyberonline.com/");return;}
+    label.textContent=remaining+" सेकंड बाद आप अपने आप होम पेज पर पहुँच जाएँगे।";
+  },1000);
+})();
+</script>
 </main>
 </body>
 </html>
